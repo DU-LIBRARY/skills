@@ -32,7 +32,19 @@
   "qalam",
   "sunnah",
   "bedouin",
-  "askself"
+  "askself",
+  "society",
+  "hujurat",
+  "dignity",
+  "actions",
+  "justice",
+  "coffee",
+  "service",
+  "qasas",
+  "aid",
+  "ithar",
+  "civilisation",
+  "shepherd"
  ],
  "sections": {
   "s1": {
@@ -58,6 +70,14 @@
   "s6": {
    "description": "Pillar three: Noble in Character, our identity of adab and akhlāq.",
    "start": "character"
+  },
+  "s7": {
+   "description": "Pillar four: Confident in Society, our identity as British Muslims.",
+   "start": "society"
+  },
+  "s8": {
+   "description": "Pillar five: Committed to Service, our identity of khidmah.",
+   "start": "service"
   }
  },
  "faces": {

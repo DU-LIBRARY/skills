@@ -388,3 +388,22 @@ section.askx .folio { left: 1185px; }
 
 /* ==== Slides 13 and 14: the darker Iman green on their panels ==== */
 section.herit .hp { background: #102F29; }
+
+/* ==== Section 3 additions ==== */
+.gv-foot { position: absolute; left: 360px; top: 836px; width: 1200px; text-align: center; font-size: 32px; font-style: italic; line-height: 1.35; color: var(--on); padding-top: 22px; border-top: 1px solid rgba(227, 195, 126, 0.4); }
+.gv-foot i, .gv-foot b { color: var(--gold-l); font-weight: 500; }
+.cf-top { top: 236px; }
+.cf-line { position: absolute; left: 330px; top: 506px; width: 1260px; height: 2px; background: var(--ink); }
+.cf-route { position: absolute; left: 150px; top: 490px; width: 1620px; display: grid; grid-template-columns: repeat(4, 1fr); }
+.cf-s { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 20px; }
+.cf-dot { width: 30px; height: 30px; background: var(--gold); transform: rotate(45deg); box-shadow: 0 0 0 8px var(--paper); }
+.cf-k { font-size: 24px; letter-spacing: 5px; color: var(--acc); margin-top: 34px; }
+.cf-v { font-size: 36px; line-height: 1.25; color: var(--ink); margin-top: 10px; }
+.cf-v i { color: var(--acc); }
+section.herit .cv-grid .ht { height: 220px; justify-content: space-between; }
+.cv-grid .ht-n { font-size: 52px; }
+.cv-note { position: absolute; left: 150px; top: 880px; width: 1060px; font-size: 32px; font-style: italic; color: var(--soft); }
+.cv-place { font-size: 24px; letter-spacing: 5px; color: var(--gold-l); margin-top: 18px; }
+.cv-rule { width: 100px; height: 2px; background: var(--gold-l); margin: 40px 0 30px; }
+.cv-p { font-size: 36px; font-style: italic; line-height: 1.35; color: var(--on); }
+section.hasfoot .gv { top: 140px; height: 640px; }
