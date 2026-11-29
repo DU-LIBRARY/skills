@@ -430,3 +430,16 @@ section.recap .t-en { margin-top: 6px; }
 .fq-q { font-size: 62px; line-height: 1.22; color: var(--paper); margin-top: 30px; }
 .fq-q i { color: var(--gold-l); }
 .fq-s { font-size: 36px; font-style: italic; color: var(--on); }
+
+/* ==== Slide 37 reworked: deep panel + guided-by and responsibility ==== */
+.fu-h { font-size: 76px; font-weight: 500; line-height: 1.05; color: var(--paper); margin-top: 18px; }
+.fu-h i { color: var(--gold-l); }
+.fu-right { position: absolute; left: 800px; top: 232px; width: 970px; }
+.fu-g { font-size: 58px; font-style: italic; color: var(--acc); margin-top: 10px; padding-bottom: 30px; border-bottom: 2px solid var(--ink); }
+.fu-g span { font-style: normal; font-size: 28px; color: var(--gold); vertical-align: middle; }
+.fu-k2 { margin-top: 44px; }
+.fu-list { margin-top: 4px; }
+.fu-r { display: grid; grid-template-columns: 250px 1fr; align-items: baseline; padding: 22px 0; border-bottom: 2px solid var(--rule); }
+.fu-k { font-size: 26px; letter-spacing: 4px; color: var(--gold); }
+.fu-v { font-size: 38px; line-height: 1.25; color: var(--ink); }
+.fu-v i { color: var(--acc); }
