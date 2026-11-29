@@ -443,3 +443,6 @@ section.recap .t-en { margin-top: 6px; }
 .fu-k { font-size: 26px; letter-spacing: 4px; color: var(--gold); }
 .fu-v { font-size: 38px; line-height: 1.25; color: var(--ink); }
 .fu-v i { color: var(--acc); }
+
+.fv-trio { top: 500px; }
+.fv-trio .qs-q { font-size: 64px; }
