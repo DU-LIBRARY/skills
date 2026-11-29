@@ -407,3 +407,26 @@ section.herit .cv-grid .ht { height: 220px; justify-content: space-between; }
 .cv-rule { width: 100px; height: 2px; background: var(--gold-l); margin: 40px 0 30px; }
 .cv-p { font-size: 36px; font-style: italic; line-height: 1.35; color: var(--on); }
 section.hasfoot .gv { top: 140px; height: 640px; }
+
+/* ==== Section 4 additions ==== */
+.lg-grid .ht-d { font-size: 26px; font-style: italic; color: var(--on); }
+.mk-big { font-size: 64px; line-height: 1.08; font-weight: 500; color: var(--paper); margin-top: 18px; }
+.mk-big i { color: var(--gold-l); }
+.ft { position: absolute; left: 160px; top: 190px; width: 1600px; text-align: center; }
+.ft-a { font-size: 64px; font-weight: 500; line-height: 1.15; color: var(--paper); margin-top: 26px; }
+.ft-r { font-size: 64px; font-style: italic; color: var(--gold-l); margin-top: 22px; padding: 18px 0; border-top: 1px solid rgba(227, 195, 126, 0.45); border-bottom: 1px solid rgba(227, 195, 126, 0.45); }
+.ft-r span { font-style: normal; font-size: 30px; vertical-align: middle; }
+.ft-trio { position: absolute; left: 160px; top: 680px; width: 1600px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.ft-c { text-align: center; padding: 0 30px; border-left: 1px solid rgba(227, 195, 126, 0.4); }
+.ft-c:first-child { border-left: none; }
+.ft-k { font-size: 24px; letter-spacing: 5px; color: var(--gold-l); }
+.ft-v { font-size: 36px; line-height: 1.25; color: var(--paper); margin-top: 10px; }
+.ft-v i { color: var(--gold-l); }
+section.recap .tile { height: 250px; justify-content: flex-end; }
+section.recap .t-ar { font-size: 60px; line-height: 1.5; }
+.t-d { font-size: 25px; font-style: italic; line-height: 1.25; color: var(--on); margin-top: 8px; }
+section.recap .t-en { margin-top: 6px; }
+.fq { position: absolute; left: 260px; top: 200px; width: 1400px; height: 700px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.fq-q { font-size: 62px; line-height: 1.22; color: var(--paper); margin-top: 30px; }
+.fq-q i { color: var(--gold-l); }
+.fq-s { font-size: 36px; font-style: italic; color: var(--on); }

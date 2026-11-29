@@ -44,7 +44,16 @@
   "aid",
   "ithar",
   "civilisation",
-  "shepherd"
+  "shepherd",
+  "excellence",
+  "ihsan",
+  "legacy",
+  "malik",
+  "mistakes",
+  "future",
+  "recap",
+  "final",
+  "closing"
  ],
  "sections": {
   "s1": {
@@ -78,6 +87,14 @@
   "s8": {
    "description": "Pillar five: Committed to Service, our identity of khidmah.",
    "start": "service"
+  },
+  "s9": {
+   "description": "Pillar six: Striving for Excellence, our identity of iḥsān.",
+   "start": "excellence"
+  },
+  "s10": {
+   "description": "Our heritage and future, the six pillars, and a final thought.",
+   "start": "future"
   }
  },
  "faces": {
