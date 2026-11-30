@@ -448,3 +448,25 @@ section.recap .t-en { margin-top: 4px; }
 
 .fv-trio { top: 500px; }
 .fv-trio .qs-q { font-size: 64px; }
+
+/* ==== Pillar rail: the six pillars across the top, the current one highlighted ==== */
+.prail { position: absolute; left: 150px; top: 88px; width: 1620px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 30px; }
+.pr-i { border-top: 2px solid var(--rule); padding-top: 10px; text-align: center; opacity: 0.6; }
+.pr-ar { font-size: 30px; line-height: 1.35; color: var(--mute); }
+.pr-en { font-size: 18px; font-weight: 700; letter-spacing: 4px; color: var(--mute); margin-top: 21px; }
+.pr-i.on { opacity: 1; border-top: 5px solid var(--acc); padding-top: 7px; }
+.pr-i.on .pr-ar { color: var(--gold); font-weight: 700; }
+.pr-i.on .pr-en { color: var(--acc); }
+.prail.dk .pr-i { border-top-color: rgba(227, 195, 126, 0.4); opacity: 0.55; }
+.prail.dk .pr-ar, .prail.dk .pr-en { color: var(--on); }
+.prail.dk .pr-i.on { opacity: 1; border-top-color: var(--gold-l); }
+.prail.dk .pr-i.on .pr-ar { color: var(--gold-l); }
+.prail.dk .pr-i.on .pr-en { color: var(--paper); }
+.prail.cl { left: 150px; width: 1080px; gap: 16px; }
+.prail.cr { left: 790px; width: 980px; gap: 16px; }
+.prail.cl .pr-en, .prail.cr .pr-en { font-size: 16px; letter-spacing: 2px; }
+/* make room for the rail on the dark slides */
+section.pillar .pd-c { margin-top: 56px; }
+section.pillar:not(.hasfoot) .gv { margin-top: 50px; }
+section.hasfoot .gv, section.hasfoot .gv-foot { margin-top: 45px; }
+section[data-flat] > div[style*="top:140px"] { margin-top: 40px; }
