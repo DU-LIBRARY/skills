@@ -173,7 +173,7 @@ section.musab .folio { left: 515px; }
 section.cover { background: #102F29; }
 .cv-frame { position: absolute; left: 56px; top: 56px; width: 1808px; height: 968px; box-sizing: border-box; border: 2px solid #C9A85F; }
 .cv-logo { position: absolute; left: 130px; top: 120px; width: 170px; height: 155px; }
-.cv-ttl { position: absolute; left: 140px; top: 330px; width: 1600px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 176px; line-height: 1; letter-spacing: -1.5px; color: #F3EDE0; }
+.cv-ttl { position: absolute; left: 136px; top: 360px; width: 1660px; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 132px; line-height: 1.08; letter-spacing: 8px; color: #F3EDE0; }
 .cv-base { position: absolute; left: 130px; top: 838px; width: 1660px; height: 2px; background: #C9A85F; }
 .cv-cal { position: absolute; left: 140px; top: 870px; width: 440px; height: 84px; }
 .cv-slo { position: absolute; left: 1100px; top: 902px; width: 690px; text-align: right; font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 7px; color: #D4B26A; }
@@ -422,10 +422,12 @@ section.hasfoot .gv { top: 140px; height: 640px; }
 .ft-k { font-size: 24px; letter-spacing: 5px; color: var(--gold-l); }
 .ft-v { font-size: 36px; line-height: 1.25; color: var(--paper); margin-top: 10px; }
 .ft-v i { color: var(--gold-l); }
-section.recap .tile { height: 250px; justify-content: flex-end; }
+section.recap .tiles { top: 372px; }
+section.recap .tile { height: 274px; justify-content: flex-start; padding: 24px 36px 22px; }
 section.recap .t-ar { font-size: 60px; line-height: 1.5; }
 .t-d { font-size: 25px; font-style: italic; line-height: 1.25; color: var(--on); margin-top: 8px; }
-section.recap .t-en { margin-top: 6px; }
+section.recap .t-d { font-size: 31px; line-height: 1.22; margin-top: 10px; }
+section.recap .t-en { margin-top: 4px; }
 .fq { position: absolute; left: 260px; top: 200px; width: 1400px; height: 700px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
 .fq-q { font-size: 62px; line-height: 1.22; color: var(--paper); margin-top: 30px; }
 .fq-q i { color: var(--gold-l); }
