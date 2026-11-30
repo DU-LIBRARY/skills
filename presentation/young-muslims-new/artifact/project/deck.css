@@ -465,8 +465,3 @@ section.recap .t-en { margin-top: 4px; }
 .prail.cl { left: 150px; width: 1080px; gap: 16px; }
 .prail.cr { left: 790px; width: 980px; gap: 16px; }
 .prail.cl .pr-en, .prail.cr .pr-en { font-size: 16px; letter-spacing: 2px; }
-/* make room for the rail on the dark slides */
-section.pillar .pd-c { margin-top: 56px; }
-section.pillar:not(.hasfoot) .gv { margin-top: 50px; }
-section.hasfoot .gv, section.hasfoot .gv-foot { margin-top: 45px; }
-section[data-flat] > div[style*="top:140px"] { margin-top: 40px; }
