@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Darul Uloom Winter League — team sheets</title>
+<link rel="stylesheet" href="common.css">
+<style>
+/* One A4 page: the four squads, each on its own card. Same look as the standings PDF. */
+@page { size: A4; margin: 0; background: #f2ebdd; }
+html, body { height: auto; overflow: visible; }
+html { background: var(--cream); }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; width: 210mm; background: var(--cream); }
+.logofield { position: fixed; inset: -20mm 0; z-index: 0; }
+.bgimg { position: fixed; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.doc { position: relative; z-index: 1; }
+.band { background: var(--ink); color: var(--cream); border-bottom: 1.1vw solid var(--crimson); height: 9vw; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 6vw; font-weight: 700; letter-spacing: .4vw; text-transform: uppercase; font-size: 2.6vw; }
+.band b { color: var(--crimson-lt); font-weight: 800; }
+.body { padding: 2.4vw 6vw 0; }
+.bism { text-align: center; color: var(--crimson); font-size: 3vw; line-height: 1.4; padding-bottom: 1vw; }
+.l1 { text-align: center; font-weight: 800; text-transform: uppercase; letter-spacing: .9vw; color: var(--crimson); font-size: 4.2vw; line-height: 1.05; }
+.l2 { text-align: center; font-weight: 800; text-transform: uppercase; letter-spacing: .2vw; font-size: 6.4vw; line-height: .95; }
+.rule { margin: 1.2vw 0 1vw; }
+.meta { text-align: center; font-size: 3.4vw; color: var(--ink2); letter-spacing: .1vw; }
+.meta b { color: var(--ink); font-weight: 700; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3em; margin-top: 3em; align-items: start; font-size: 1vw; }
+/* card sizes are in em of the grid's font-size, so init() can shrink the squads to fit one page */
+.card { background: var(--paper); border: .2em solid var(--line); border-radius: .8em; overflow: hidden; break-inside: avoid; }
+.head { background: var(--ink); color: var(--cream); border-bottom: .8em solid var(--crimson); display: flex; align-items: center; gap: 2em; padding: 1.6em 2.4em; }
+.head svg { width: 8.4em; flex: none; }
+.head .nm { font-weight: 800; font-size: 4.6em; line-height: 1; letter-spacing: .02em; white-space: nowrap; }
+.head .arn { color: var(--crimson-lt); font-size: 3.2em; line-height: 1.25; margin-top: .12em; direction: rtl; text-align: left; }
+.head .ct { margin-left: auto; text-align: right; font-weight: 700; font-size: 2.1em; letter-spacing: .12em; text-transform: uppercase; color: #a89d8c; }
+.head .ct b { display: block; color: var(--cream); font-weight: 800; font-size: 2.1em; letter-spacing: 0; line-height: 1; }
+ol { list-style: none; padding: .6em 2.4em .9em; }
+li { display: grid; grid-template-columns: 4.4em 1fr; align-items: baseline; padding: .8em 0; border-bottom: .15em solid var(--line); }
+li:last-child { border-bottom: none; }
+li span { font-size: 3.3em; font-weight: 700; line-height: 1.1; white-space: nowrap; }
+li i { font-style: normal; font-weight: 800; color: var(--crimson); font-size: 2.6em; }
+.mgr { padding: .9em 2.4em 1.1em; border-top: .3em solid var(--ink); color: var(--ink2); font-weight: 700; }
+.mgr > span { font-size: 2.3em; letter-spacing: .09em; text-transform: uppercase; }
+.mgr b { color: var(--ink); font-weight: 800; font-size: 2.9em; margin-left: .4em; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="common.js"></script>
+<script>
+window.background = (R) => {
+  applyBrand(R.brand);
+  document.getElementById('stage').replaceChildren(...[logoField(R.logo, R.brand?.watermark_opacity ?? .07)].filter(Boolean));
+  return true;
+};
+window.init = (R) => {
+  applyBrand(R.brand);
+  const stage = document.getElementById('stage');
+  const doc = el('div', 'doc'), band = el('div', 'band'), body = el('div', 'body');
+  const right = el('span'); right.append('Season '); right.append(el('b', null, String(R.season || '')));
+  band.append(el('span', null, 'Team sheets'), right);
+  const lines = R.title_lines?.length ? R.title_lines : [R.league];
+  body.append(el('div', 'ar bism', R.brand?.bismillah || ''));
+  if (lines.length > 1) body.append(el('div', 'l1', lines[0]));
+  body.append(el('div', 'l2', lines.at(-1)), starRule());
+  const meta = el('div', 'meta');
+  meta.append(el('b', null, R.week ? `Squads after matchweek ${R.week}` : 'Squads'));
+  meta.append(`  ·  ${R.teams.length} teams  ·  ${R.teams.reduce((n, t) => n + t.players.length, 0)} players`);
+  body.append(meta);
+  const grid = el('div', 'grid');
+  for (const t of R.teams) {
+    const card = el('div', 'card'), head = el('div', 'head'), names = el('div');
+    names.append(el('div', 'nm', t.name), el('div', 'ar arn', plainAr(t.arabic)));
+    const ct = el('div', 'ct'); ct.append(el('b', 'num', String(t.players.length)), 'players');
+    head.append(crest(t), names, ct);
+    const ol = el('ol');
+    t.players.forEach((p, i) => { const li = el('li'); li.append(el('i', 'num', String(i + 1)), el('span', null, p.player)); ol.append(li); });
+    card.append(head, ol);
+    if (t.manager) { const m = el('div', 'mgr'); m.append(el('span', null, 'Manager'), el('b', null, t.manager)); card.append(m); }
+    grid.append(card);
+  }
+  body.append(grid);
+  doc.append(band, body);
+  let bg = null;
+  if (R.bg) { bg = document.createElement('img'); bg.className = 'bgimg'; bg.src = R.bg; }
+  else bg = logoField(R.logo, R.brand?.watermark_opacity ?? .07);
+  stage.replaceChildren(...[bg, doc].filter(Boolean));
+  // keep it to one A4 page: shrink the squad cards until everything fits (page height = 297/210 of the width)
+  const pageH = window.innerWidth * 297 / 210 * .975;
+  for (let f = 1; f > .6 && doc.getBoundingClientRect().height > pageH; f -= .01) grid.style.fontSize = `${f}vw`;
+  return true;
+};
+</script>
+</body>
+</html>

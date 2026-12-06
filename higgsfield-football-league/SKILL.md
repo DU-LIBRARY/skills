@@ -47,6 +47,7 @@ higgsfield-football-league/
   scripts/graphic.mjs           fulltime | potw | fixtures | announcement
   scripts/transfers.mjs         squad changes video (transfers, new signings)
   scripts/fixtures.mjs          weekly fixture list PDFs (rotating round-robin)
+  scripts/teamsheets.mjs        team sheets PDF (the four squads on one A4 page)
   scripts/report.mjs            weekly overview / standings PDF (table, scorer and assist lists, the week's scores)
   templates/                    weekly.html, graphic.html, common.{css,js}: the house style
   assets/fonts/                 Barlow Condensed and Amiri (bundled, OFL)
@@ -152,6 +153,7 @@ available. Mention anything you assumed (e.g. "no assists given for the 2nd goal
 | "I entered the results on the dashboard" | Pull them into the repo: [dashboard-sync.md](references/dashboard-sync.md) → "Dashboard → repo", then render, commit. |
 | "New player joined X" / "the teams have changed" | Diff the new team sheet against `data/squads.json`. Mid-season, give each moved or new row `from_week: N` (first week it applies) and, for a move, `before: "<old team>"`, so earlier weeks keep their old line-ups in the fantasy app. Mirror it in the fantasy repo's `players.json` (team, plus pos/price for new players), sync squads to the dashboard, commit with `[skip render]`. |
 | "Make a video of the team change" | `transfers.mjs --spec changes.json` (+ `--whatsapp`): ~5s "Squad changes" story video and a feed card in `league/graphics/`. No fantasy prices or positions; a transfer `fee` (e.g. "100 dinaar") only if the user gives one ([video-and-graphics.md](references/video-and-graphics.md)) |
+| "Team sheets PDF" / "PDF of the squads" | `teamsheets.mjs`: one A4 page, `league/graphics/team-sheets.pdf`: the four squads from `data/squads.json`, each on its own card with crest, Arabic name and manager, shrunk to fit one page. |
 | "Show the table" | `league.mjs status` |
 | "Weekly overview PDF" / "PDF of the table, scorers, assists, scores" | `report.mjs [--week N]`: A4 PDF `weeks/week-NN/week-NN-standings.pdf`: table, then the full scorer and assist lists on their own page, then that week's scores with scorers and assists (earlier weeks are left off), in fixture order. Missed penalties show from the match sheets' `penMissed` in `data/appearances.json`. Players level on goals or assists share a place and the next place is the next number, never a gap (1, 1, 1, 2, 2, 3: user's instruction, Week 3). The scores follow `fixtures/week-NN.json`, so if the rounds were played in a different order, fix that file first. Make it every week with the results. |
 
