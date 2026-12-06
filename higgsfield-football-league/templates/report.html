@@ -130,8 +130,9 @@ window.init = (R) => {
   const td = (text, cls) => el('td', cls, text);
   const th = (text, cls) => el('th', cls, text);
   const withCrest = (name, cls) => { const c = el('td', cls); c.append(crest(team(name)), document.createTextNode(disp(name))); return c; };
-  // shared positions: players level on the count share a place (2, 2, 2, 1 -> 1, 1, 1, 4)
-  const places = (rows, key) => rows.map((r) => 1 + rows.filter((x) => x[key] > r[key]).length);
+  // shared positions: players level on the count share a place, and the next place is the
+  // next number, with no gaps (3, 3, 3, 2, 2, 1 -> 1, 1, 1, 2, 2, 3)
+  const places = (rows, key) => rows.map((r) => 1 + new Set(rows.filter((x) => x[key] > r[key]).map((x) => x[key])).size);
 
   // ---- league table ----
   const st = section('League table'), tbl = el('table', 'tbl');

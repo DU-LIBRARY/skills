@@ -22,8 +22,11 @@ const snap = snapshot(L, week);
 
 // season totals count every match so far; the scores pages show only this week's matches
 const allMatches = L.matches.filter((m) => Number(m.week) <= week);
-// in fixture order (round 1 pitch 1, round 1 pitch 2, round 2 …); a match not in the fixtures goes last
-const slots = weekFixtures(L, week).flatMap((r) => r.games.map((g) => [...g.teams].sort().join('|')));
+// in fixture order (round 1 pitch 1, round 1 pitch 2, round 2 …); a match not in the fixtures goes last.
+// The week's saved fixture file wins (it holds the order the rounds were really played in), as in render.mjs.
+const fxPath = path.join(root, 'fixtures', `week-${pad2(week)}.json`);
+let rounds; try { rounds = fs.existsSync(fxPath) ? JSON.parse(fs.readFileSync(fxPath, 'utf8')).rounds : null; } catch { rounds = null; }
+const slots = (rounds || weekFixtures(L, week)).flatMap((r) => r.games.map((g) => [...g.teams].sort().join('|')));
 const slotOf = (m) => { const i = slots.indexOf([m.home, m.away].sort().join('|')); return i < 0 ? 99 : i; };
 // missed penalties come from the fantasy match sheets (data/appearances.json, keyed w<week>-<SHORT>-<SHORT>)
 const sheets = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data', 'appearances.json'), 'utf8')); } catch { return []; } })();
