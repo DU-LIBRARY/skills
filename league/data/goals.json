@@ -315,5 +315,194 @@
   "scorer": "Haizam Jiffry",
   "assist": "Abdullah Patel",
   "own_goal": false
+ },
+ {
+  "match": 13,
+  "team": "As-Sābiqūn",
+  "scorer": "Yusuf Kassam",
+  "assist": "Zaid Shamim",
+  "own_goal": false
+ },
+ {
+  "match": 13,
+  "team": "As-Sābiqūn",
+  "scorer": "Bilal Anees",
+  "assist": "Yusuf Kassam",
+  "own_goal": false
+ },
+ {
+  "match": 13,
+  "team": "As-Sābiqūn",
+  "scorer": "Zaid Shamim",
+  "assist": "Yusuf Kassam",
+  "own_goal": false
+ },
+ {
+  "match": 13,
+  "team": "As-Sābiqūn",
+  "scorer": "Saifullah Salloo",
+  "assist": "Zaid Shamim",
+  "own_goal": false
+ },
+ {
+  "match": 13,
+  "team": "An-Nāṣirūn",
+  "scorer": "Asjad Patel",
+  "assist": "Muhammad Furqan",
+  "own_goal": false
+ },
+ {
+  "match": 14,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Adam Sayani",
+  "assist": "Hamza Yousofzai",
+  "own_goal": false
+ },
+ {
+  "match": 15,
+  "team": "As-Sābiqūn",
+  "scorer": "Huzayfah Qureshi",
+  "assist": "Yusuf Kassam",
+  "own_goal": false
+ },
+ {
+  "match": 15,
+  "team": "As-Sābiqūn",
+  "scorer": "Huzayfah Qureshi",
+  "assist": "Muhammad Suriya",
+  "own_goal": false
+ },
+ {
+  "match": 15,
+  "team": "As-Sābiqūn",
+  "scorer": "Bilal Anees",
+  "assist": "Yusuf Kassam",
+  "own_goal": false
+ },
+ {
+  "match": 15,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Hamza Yousofzai",
+  "assist": "Ismail Daudi",
+  "own_goal": false
+ },
+ {
+  "match": 15,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Hamza Yousofzai",
+  "assist": "Ismail Daudi",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Haizam Jiffry",
+  "assist": "Salahuddeen Patel",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Haizam Jiffry",
+  "assist": "Abdullah Patel",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Haizam Jiffry",
+  "assist": "Muhammad Y Macci",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Salahuddeen Patel",
+  "assist": "Abdullah Patel",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Salahuddeen Patel",
+  "assist": "Abdullah Patel",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Salahuddeen Patel",
+  "assist": "Haizam Jiffry",
+  "own_goal": false
+ },
+ {
+  "match": 16,
+  "team": "An-Nāṣirūn",
+  "scorer": "Salahuddeen Patel",
+  "assist": null,
+  "own_goal": true
+ },
+ {
+  "match": 16,
+  "team": "An-Nāṣirūn",
+  "scorer": "Asjad Patel",
+  "assist": "Umar Anees",
+  "own_goal": false
+ },
+ {
+  "match": 17,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Haizam Jiffry",
+  "assist": "Abdullah Patel",
+  "own_goal": false
+ },
+ {
+  "match": 17,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Haizam Jiffry",
+  "assist": "Salahuddeen Patel",
+  "own_goal": false
+ },
+ {
+  "match": 17,
+  "team": "Al-Mufliḥūn",
+  "scorer": "Salahuddeen Patel",
+  "assist": "Haizam Jiffry",
+  "own_goal": false
+ },
+ {
+  "match": 18,
+  "team": "An-Nāṣirūn",
+  "scorer": "Hanzala Salloo",
+  "assist": "Asjad Patel",
+  "own_goal": false
+ },
+ {
+  "match": 18,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Jameel Bholat",
+  "assist": "Ismail Daudi",
+  "own_goal": false
+ },
+ {
+  "match": 18,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Jameel Bholat",
+  "assist": "Abdullah Lunat",
+  "own_goal": false
+ },
+ {
+  "match": 18,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Hamza Yousofzai",
+  "assist": "Ismail Daudi",
+  "own_goal": false
+ },
+ {
+  "match": 18,
+  "team": "Al-Fāʾizūn",
+  "scorer": "Ismail Daudi",
+  "assist": "Hamza Yousofzai",
+  "own_goal": false
  }
 ]

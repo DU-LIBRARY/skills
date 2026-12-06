@@ -1,6 +1,6 @@
 {
  "week": 3,
- "date": "2026-11-29",
+ "date": "2026-12-06",
  "venue": null,
  "rounds": [
   {
@@ -30,15 +30,15 @@
     {
      "pitch": "Pitch 1",
      "teams": [
-      "An-Nāṣirūn",
-      "Al-Fāʾizūn"
+      "Al-Fāʾizūn",
+      "As-Sābiqūn"
      ]
     },
     {
      "pitch": "Pitch 2",
      "teams": [
-      "Al-Mufliḥūn",
-      "As-Sābiqūn"
+      "An-Nāṣirūn",
+      "Al-Mufliḥūn"
      ]
     }
    ]
@@ -50,15 +50,15 @@
     {
      "pitch": "Pitch 1",
      "teams": [
-      "Al-Fāʾizūn",
-      "As-Sābiqūn"
+      "An-Nāṣirūn",
+      "Al-Fāʾizūn"
      ]
     },
     {
      "pitch": "Pitch 2",
      "teams": [
-      "An-Nāṣirūn",
-      "Al-Mufliḥūn"
+      "Al-Mufliḥūn",
+      "As-Sābiqūn"
      ]
     }
    ]

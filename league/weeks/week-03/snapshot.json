@@ -1,0 +1,794 @@
+{
+ "league": "Darul Uloom Winter League",
+ "title_lines": [
+  "Darul Uloom",
+  "Winter League"
+ ],
+ "arabic_name": "دار العلوم",
+ "season": "2026",
+ "week": 3,
+ "date": "2026-12-06",
+ "first_week": false,
+ "stats": {
+  "matches_played": 18,
+  "total_goals": 72,
+  "week_goals": 27,
+  "assists_recorded": true
+ },
+ "results": [
+  {
+   "match": 13,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "As-Sābiqūn",
+   "away": "An-Nāṣirūn",
+   "home_goals": 4,
+   "away_goals": 1,
+   "goals": [
+    {
+     "match": 13,
+     "team": "As-Sābiqūn",
+     "scorer": "Yusuf Kassam",
+     "assist": "Zaid Shamim",
+     "own_goal": false
+    },
+    {
+     "match": 13,
+     "team": "As-Sābiqūn",
+     "scorer": "Bilal Anees",
+     "assist": "Yusuf Kassam",
+     "own_goal": false
+    },
+    {
+     "match": 13,
+     "team": "As-Sābiqūn",
+     "scorer": "Zaid Shamim",
+     "assist": "Yusuf Kassam",
+     "own_goal": false
+    },
+    {
+     "match": 13,
+     "team": "As-Sābiqūn",
+     "scorer": "Saifullah Salloo",
+     "assist": "Zaid Shamim",
+     "own_goal": false
+    },
+    {
+     "match": 13,
+     "team": "An-Nāṣirūn",
+     "scorer": "Asjad Patel",
+     "assist": "Muhammad Furqan",
+     "own_goal": false
+    }
+   ]
+  },
+  {
+   "match": 14,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "Al-Mufliḥūn",
+   "away": "Al-Fāʾizūn",
+   "home_goals": 0,
+   "away_goals": 1,
+   "goals": [
+    {
+     "match": 14,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Adam Sayani",
+     "assist": "Hamza Yousofzai",
+     "own_goal": false
+    }
+   ]
+  },
+  {
+   "match": 15,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "As-Sābiqūn",
+   "away": "Al-Fāʾizūn",
+   "home_goals": 3,
+   "away_goals": 2,
+   "goals": [
+    {
+     "match": 15,
+     "team": "As-Sābiqūn",
+     "scorer": "Huzayfah Qureshi",
+     "assist": "Yusuf Kassam",
+     "own_goal": false
+    },
+    {
+     "match": 15,
+     "team": "As-Sābiqūn",
+     "scorer": "Huzayfah Qureshi",
+     "assist": "Muhammad Suriya",
+     "own_goal": false
+    },
+    {
+     "match": 15,
+     "team": "As-Sābiqūn",
+     "scorer": "Bilal Anees",
+     "assist": "Yusuf Kassam",
+     "own_goal": false
+    },
+    {
+     "match": 15,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Hamza Yousofzai",
+     "assist": "Ismail Daudi",
+     "own_goal": false
+    },
+    {
+     "match": 15,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Hamza Yousofzai",
+     "assist": "Ismail Daudi",
+     "own_goal": false
+    }
+   ]
+  },
+  {
+   "match": 16,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "Al-Mufliḥūn",
+   "away": "An-Nāṣirūn",
+   "home_goals": 6,
+   "away_goals": 2,
+   "goals": [
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Haizam Jiffry",
+     "assist": "Salahuddeen Patel",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Haizam Jiffry",
+     "assist": "Abdullah Patel",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Haizam Jiffry",
+     "assist": "Muhammad Y Macci",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Salahuddeen Patel",
+     "assist": "Abdullah Patel",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Salahuddeen Patel",
+     "assist": "Abdullah Patel",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Salahuddeen Patel",
+     "assist": "Haizam Jiffry",
+     "own_goal": false
+    },
+    {
+     "match": 16,
+     "team": "An-Nāṣirūn",
+     "scorer": "Salahuddeen Patel",
+     "assist": null,
+     "own_goal": true
+    },
+    {
+     "match": 16,
+     "team": "An-Nāṣirūn",
+     "scorer": "Asjad Patel",
+     "assist": "Umar Anees",
+     "own_goal": false
+    }
+   ]
+  },
+  {
+   "match": 17,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "Al-Mufliḥūn",
+   "away": "As-Sābiqūn",
+   "home_goals": 3,
+   "away_goals": 0,
+   "goals": [
+    {
+     "match": 17,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Haizam Jiffry",
+     "assist": "Abdullah Patel",
+     "own_goal": false
+    },
+    {
+     "match": 17,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Haizam Jiffry",
+     "assist": "Salahuddeen Patel",
+     "own_goal": false
+    },
+    {
+     "match": 17,
+     "team": "Al-Mufliḥūn",
+     "scorer": "Salahuddeen Patel",
+     "assist": "Haizam Jiffry",
+     "own_goal": false
+    }
+   ]
+  },
+  {
+   "match": 18,
+   "week": 3,
+   "date": "2026-12-06",
+   "home": "An-Nāṣirūn",
+   "away": "Al-Fāʾizūn",
+   "home_goals": 1,
+   "away_goals": 4,
+   "goals": [
+    {
+     "match": 18,
+     "team": "An-Nāṣirūn",
+     "scorer": "Hanzala Salloo",
+     "assist": "Asjad Patel",
+     "own_goal": false
+    },
+    {
+     "match": 18,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Jameel Bholat",
+     "assist": "Ismail Daudi",
+     "own_goal": false
+    },
+    {
+     "match": 18,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Jameel Bholat",
+     "assist": "Abdullah Lunat",
+     "own_goal": false
+    },
+    {
+     "match": 18,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Hamza Yousofzai",
+     "assist": "Ismail Daudi",
+     "own_goal": false
+    },
+    {
+     "match": 18,
+     "team": "Al-Fāʾizūn",
+     "scorer": "Ismail Daudi",
+     "assist": "Hamza Yousofzai",
+     "own_goal": false
+    }
+   ]
+  }
+ ],
+ "table": [
+  {
+   "pos": 1,
+   "team": "Al-Fāʾizūn",
+   "played": 9,
+   "won": 4,
+   "drawn": 3,
+   "lost": 2,
+   "gf": 15,
+   "ga": 9,
+   "gd": 6,
+   "points": 15,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "W"
+   ],
+   "prev_pos": 1,
+   "prev_points": 9,
+   "move": 0
+  },
+  {
+   "pos": 2,
+   "team": "Al-Mufliḥūn",
+   "played": 9,
+   "won": 4,
+   "drawn": 2,
+   "lost": 3,
+   "gf": 24,
+   "ga": 13,
+   "gd": 11,
+   "points": 14,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "W",
+    "W"
+   ],
+   "prev_pos": 3,
+   "prev_points": 8,
+   "move": 1
+  },
+  {
+   "pos": 3,
+   "team": "As-Sābiqūn",
+   "played": 9,
+   "won": 4,
+   "drawn": 1,
+   "lost": 4,
+   "gf": 16,
+   "ga": 22,
+   "gd": -6,
+   "points": 13,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "W",
+    "L"
+   ],
+   "prev_pos": 4,
+   "prev_points": 7,
+   "move": 1
+  },
+  {
+   "pos": 4,
+   "team": "An-Nāṣirūn",
+   "played": 9,
+   "won": 3,
+   "drawn": 0,
+   "lost": 6,
+   "gf": 17,
+   "ga": 28,
+   "gd": -11,
+   "points": 9,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "L",
+    "L"
+   ],
+   "prev_pos": 2,
+   "prev_points": 9,
+   "move": -2
+  }
+ ],
+ "scorers": [
+  {
+   "rank": 1,
+   "player": "Salahuddeen Patel",
+   "team": "Al-Mufliḥūn",
+   "goals": 11,
+   "prev": 7,
+   "prev_rank": 1
+  },
+  {
+   "rank": 2,
+   "player": "Haizam Jiffry",
+   "team": "Al-Mufliḥūn",
+   "goals": 9,
+   "prev": 4,
+   "prev_rank": 5
+  },
+  {
+   "rank": 3,
+   "player": "Hamza Yousofzai",
+   "team": "Al-Fāʾizūn",
+   "goals": 9,
+   "prev": 6,
+   "prev_rank": 3
+  },
+  {
+   "rank": 4,
+   "player": "Asjad Patel",
+   "team": "An-Nāṣirūn",
+   "goals": 8,
+   "prev": 6,
+   "prev_rank": 2
+  },
+  {
+   "rank": 5,
+   "player": "Yusuf Kassam",
+   "team": "As-Sābiqūn",
+   "goals": 6,
+   "prev": 5,
+   "prev_rank": 4
+  },
+  {
+   "rank": 6,
+   "player": "Jameel Bholat",
+   "team": "Al-Fāʾizūn",
+   "goals": 4,
+   "prev": 2,
+   "prev_rank": 9
+  },
+  {
+   "rank": 7,
+   "player": "Abdullah Patel",
+   "team": "Al-Mufliḥūn",
+   "goals": 3,
+   "prev": 3,
+   "prev_rank": 6
+  },
+  {
+   "rank": 8,
+   "player": "Muhammad Owais",
+   "team": "An-Nāṣirūn",
+   "goals": 3,
+   "prev": 3,
+   "prev_rank": 7
+  },
+  {
+   "rank": 9,
+   "player": "Muhammad Talati",
+   "team": "As-Sābiqūn",
+   "goals": 3,
+   "prev": 3,
+   "prev_rank": 8
+  },
+  {
+   "rank": 10,
+   "player": "Bilal Anees",
+   "team": "As-Sābiqūn",
+   "goals": 2,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 11,
+   "player": "Hanzala Salloo",
+   "team": "An-Nāṣirūn",
+   "goals": 2,
+   "prev": 1,
+   "prev_rank": 11
+  },
+  {
+   "rank": 12,
+   "player": "Huzayfah Qureshi",
+   "team": "As-Sābiqūn",
+   "goals": 2,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 13,
+   "player": "Muhammad Furqan",
+   "team": "An-Nāṣirūn",
+   "goals": 2,
+   "prev": 2,
+   "prev_rank": 10
+  },
+  {
+   "rank": 14,
+   "player": "Saifullah Salloo",
+   "team": "As-Sābiqūn",
+   "goals": 2,
+   "prev": 1,
+   "prev_rank": 12
+  },
+  {
+   "rank": 15,
+   "player": "Adam Sayani",
+   "team": "Al-Fāʾizūn",
+   "goals": 1,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 16,
+   "player": "Ismail Daudi",
+   "team": "Al-Fāʾizūn",
+   "goals": 1,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 17,
+   "player": "Umar Anees",
+   "team": "An-Nāṣirūn",
+   "goals": 1,
+   "prev": 1,
+   "prev_rank": 13
+  },
+  {
+   "rank": 18,
+   "player": "Zaid Shamim",
+   "team": "As-Sābiqūn",
+   "goals": 1,
+   "prev": 0,
+   "prev_rank": null
+  }
+ ],
+ "assists": [
+  {
+   "rank": 1,
+   "player": "Haizam Jiffry",
+   "team": "Al-Mufliḥūn",
+   "assists": 10,
+   "prev": 8,
+   "prev_rank": 1
+  },
+  {
+   "rank": 2,
+   "player": "Abdullah Patel",
+   "team": "Al-Mufliḥūn",
+   "assists": 8,
+   "prev": 4,
+   "prev_rank": 2
+  },
+  {
+   "rank": 3,
+   "player": "Ismail Daudi",
+   "team": "Al-Fāʾizūn",
+   "assists": 7,
+   "prev": 3,
+   "prev_rank": 5
+  },
+  {
+   "rank": 4,
+   "player": "Yusuf Kassam",
+   "team": "As-Sābiqūn",
+   "assists": 7,
+   "prev": 3,
+   "prev_rank": 7
+  },
+  {
+   "rank": 5,
+   "player": "Muhammad Furqan",
+   "team": "An-Nāṣirūn",
+   "assists": 5,
+   "prev": 4,
+   "prev_rank": 3
+  },
+  {
+   "rank": 6,
+   "player": "Hamza Yousofzai",
+   "team": "Al-Fāʾizūn",
+   "assists": 4,
+   "prev": 2,
+   "prev_rank": 9
+  },
+  {
+   "rank": 7,
+   "player": "Muhammad Talati",
+   "team": "As-Sābiqūn",
+   "assists": 4,
+   "prev": 4,
+   "prev_rank": 4
+  },
+  {
+   "rank": 8,
+   "player": "Salahuddeen Patel",
+   "team": "Al-Mufliḥūn",
+   "assists": 4,
+   "prev": 2,
+   "prev_rank": 10
+  },
+  {
+   "rank": 9,
+   "player": "Asjad Patel",
+   "team": "An-Nāṣirūn",
+   "assists": 3,
+   "prev": 2,
+   "prev_rank": 8
+  },
+  {
+   "rank": 10,
+   "player": "Muhammad Sharaf",
+   "team": "An-Nāṣirūn",
+   "assists": 3,
+   "prev": 3,
+   "prev_rank": 6
+  },
+  {
+   "rank": 11,
+   "player": "Zaid Shamim",
+   "team": "As-Sābiqūn",
+   "assists": 2,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 12,
+   "player": "Abdullah Lunat",
+   "team": "Al-Fāʾizūn",
+   "assists": 1,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 13,
+   "player": "AbdurRahman Ghori",
+   "team": "As-Sābiqūn",
+   "assists": 1,
+   "prev": 1,
+   "prev_rank": 11
+  },
+  {
+   "rank": 14,
+   "player": "Bilal Anees",
+   "team": "As-Sābiqūn",
+   "assists": 1,
+   "prev": 1,
+   "prev_rank": 12
+  },
+  {
+   "rank": 15,
+   "player": "Hanzala Salloo",
+   "team": "An-Nāṣirūn",
+   "assists": 1,
+   "prev": 1,
+   "prev_rank": 13
+  },
+  {
+   "rank": 16,
+   "player": "Muhammad Owais",
+   "team": "An-Nāṣirūn",
+   "assists": 1,
+   "prev": 1,
+   "prev_rank": 14
+  },
+  {
+   "rank": 17,
+   "player": "Muhammad Suriya",
+   "team": "As-Sābiqūn",
+   "assists": 1,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 18,
+   "player": "Muhammad Y Macci",
+   "team": "Al-Mufliḥūn",
+   "assists": 1,
+   "prev": 0,
+   "prev_rank": null
+  },
+  {
+   "rank": 19,
+   "player": "Shahid Omarmia",
+   "team": "Al-Fāʾizūn",
+   "assists": 1,
+   "prev": 1,
+   "prev_rank": 15
+  },
+  {
+   "rank": 20,
+   "player": "Umar Anees",
+   "team": "An-Nāṣirūn",
+   "assists": 1,
+   "prev": 0,
+   "prev_rank": null
+  }
+ ],
+ "defence": [
+  {
+   "team": "Al-Fāʾizūn",
+   "played": 9,
+   "conceded": 9,
+   "clean_sheets": 4
+  },
+  {
+   "team": "Al-Mufliḥūn",
+   "played": 9,
+   "conceded": 13,
+   "clean_sheets": 2
+  },
+  {
+   "team": "As-Sābiqūn",
+   "played": 9,
+   "conceded": 22,
+   "clean_sheets": 1
+  },
+  {
+   "team": "An-Nāṣirūn",
+   "played": 9,
+   "conceded": 28,
+   "clean_sheets": 1
+  }
+ ],
+ "highlights": {
+  "leader": "Al-Fāʾizūn",
+  "leader_changed": false,
+  "previous_leader": "Al-Fāʾizūn",
+  "top_scorer": {
+   "player": "Salahuddeen Patel",
+   "team": "Al-Mufliḥūn",
+   "goals": 11
+  },
+  "top_assist": {
+   "player": "Haizam Jiffry",
+   "team": "Al-Mufliḥūn",
+   "assists": 10
+  },
+  "week_top_scorer": {
+   "player": "Haizam Jiffry",
+   "team": "Al-Mufliḥūn",
+   "goals": 5
+  },
+  "week_top_scorers": [
+   {
+    "player": "Haizam Jiffry",
+    "team": "Al-Mufliḥūn",
+    "goals": 5
+   }
+  ],
+  "hat_tricks": [
+   {
+    "player": "Haizam Jiffry",
+    "team": "Al-Mufliḥūn",
+    "goals": 3,
+    "match": 16,
+    "opponent": "An-Nāṣirūn"
+   },
+   {
+    "player": "Salahuddeen Patel",
+    "team": "Al-Mufliḥūn",
+    "goals": 3,
+    "match": 16,
+    "opponent": "An-Nāṣirūn"
+   }
+  ],
+  "biggest_win": {
+   "match": 16,
+   "margin": 4,
+   "home": "Al-Mufliḥūn",
+   "away": "An-Nāṣirūn",
+   "home_goals": 6,
+   "away_goals": 2
+  }
+ },
+ "teams": [
+  {
+   "name": "An-Nāṣirūn",
+   "arabic": "الناصرون",
+   "crest_text": "الناصرون",
+   "crest": "shield",
+   "short": "NAS"
+  },
+  {
+   "name": "Al-Fāʾizūn",
+   "arabic": "الفائزون",
+   "crest_text": "الفائزون",
+   "crest": "roundel",
+   "short": "FAI"
+  },
+  {
+   "name": "Al-Mufliḥūn",
+   "arabic": "المفلحون",
+   "crest_text": "المفلحون",
+   "crest": "octagon",
+   "short": "MUF"
+  },
+  {
+   "name": "As-Sābiqūn",
+   "arabic": "السابقون",
+   "crest_text": "السابقون",
+   "crest": "arch",
+   "short": "SAB",
+   "manager": "Ismail Kassam"
+  }
+ ],
+ "brand": {
+  "cream": "#f2ebdd",
+  "paper": "#faf6ee",
+  "ink": "#171412",
+  "ink2": "#5d5650",
+  "crimson": "#9b1b30",
+  "crimsonLight": "#d75b6e",
+  "up": "#2f8f5b",
+  "down": "#c0392b",
+  "logo": "assets/logo.jpg",
+  "watermark_opacity": 0.07,
+  "bismillah": "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+ }
+}
