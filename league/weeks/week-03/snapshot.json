@@ -100,7 +100,7 @@
      "match": 15,
      "team": "As-Sābiqūn",
      "scorer": "Huzayfah Qureshi",
-     "assist": "Muhammad Suriya",
+     "assist": "Bilal Anees",
      "own_goal": false
     },
     {
@@ -591,6 +591,14 @@
   },
   {
    "rank": 11,
+   "player": "Bilal Anees",
+   "team": "As-Sābiqūn",
+   "assists": 2,
+   "prev": 1,
+   "prev_rank": 12
+  },
+  {
+   "rank": 12,
    "player": "Zaid Shamim",
    "team": "As-Sābiqūn",
    "assists": 2,
@@ -598,7 +606,7 @@
    "prev_rank": null
   },
   {
-   "rank": 12,
+   "rank": 13,
    "player": "Abdullah Lunat",
    "team": "Al-Fāʾizūn",
    "assists": 1,
@@ -606,20 +614,12 @@
    "prev_rank": null
   },
   {
-   "rank": 13,
+   "rank": 14,
    "player": "AbdurRahman Ghori",
    "team": "As-Sābiqūn",
    "assists": 1,
    "prev": 1,
    "prev_rank": 11
-  },
-  {
-   "rank": 14,
-   "player": "Bilal Anees",
-   "team": "As-Sābiqūn",
-   "assists": 1,
-   "prev": 1,
-   "prev_rank": 12
   },
   {
    "rank": 15,
@@ -639,14 +639,6 @@
   },
   {
    "rank": 17,
-   "player": "Muhammad Suriya",
-   "team": "As-Sābiqūn",
-   "assists": 1,
-   "prev": 0,
-   "prev_rank": null
-  },
-  {
-   "rank": 18,
    "player": "Muhammad Y Macci",
    "team": "Al-Mufliḥūn",
    "assists": 1,
@@ -654,7 +646,7 @@
    "prev_rank": null
   },
   {
-   "rank": 19,
+   "rank": 18,
    "player": "Shahid Omarmia",
    "team": "Al-Fāʾizūn",
    "assists": 1,
@@ -662,7 +654,7 @@
    "prev_rank": 15
   },
   {
-   "rank": 20,
+   "rank": 19,
    "player": "Umar Anees",
    "team": "An-Nāṣirūn",
    "assists": 1,
