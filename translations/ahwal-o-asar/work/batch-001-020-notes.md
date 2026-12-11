@@ -74,9 +74,9 @@
 - p002: no printed page number (presumed p. 4).
 - p003: misprint معاومات; doubled اور.
 - p006: hadith verified (al-Nasa'i 1305–1306), (Tr.) footnote added.
-- p007: Hijri/Gregorian dates of letter (6) disagree (25 January 1992 vs 29 Jumada al-Thaniya 1413); کلمہ وحق'' punctuation.
+- p007: Hijri/Gregorian dates of letter (6) disagree (25 January 1992 vs 29 Jumada al-Thaniya 1413); confirmed in image at verification, (Tr.) footnote added; کلمہ وحق'' punctuation.
 - p009: "Chief" Rampuri; Tirhuti.
-- p012: عبدالوحید (possibly عبدالحمید); Abjad gap.
+- p012: عبدالوحید (possibly عبدالحمید); Abjad gap (resolved at verification: English letters now mirror the gap, with (Tr.) footnote).
 - p016: Quranic formula with prefixed و; (Tr.) footnote.
 - p019: sentence bridge to p020.
 - p020: Hali attribution of the verse line (from memory, not verified; not in the English).

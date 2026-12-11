@@ -63,11 +63,11 @@ Harmonised with batch 001–020: Zayd Abu al-Hasan Faruqi; Maulvi Abd al-Qadir "
 - Chronology table runs pp. 22–25 (PDF 026–029), items (1)–(41). The printed list has no item (25): an unnumbered line stands between (24) and (26). Item dates contain some inconsistencies (see uncertain readings).
 - p. 26 (PDF 030): new section "A Brief Account of the Life of Shah Muhammad Ismail", with boxed side-headings rendered as `###` headings on pp. 27, 28, 29, 31, 32, 33, 34, 36.
 - Sir Sayyid's quotation from *Athar al-Sanadid* spans pp. 28–29. Zulfiqar Ali's report of Mufti Azurda spans pp. 30–31.
-- Persian quotations with the author's Urdu rendering on the following page: Abd al-Qadir Chief (Persian p. 32, Urdu p. 33); Muhammad Jafar's *Rudad* (Persian pp. 33–34, Urdu p. 34). On p. 33 the Persian is translated directly; on p. 34 the author's Urdu is translated, with a (Tr.) footnote where it differs from the Persian.
+- Persian quotations with the author's Urdu rendering on the following page: Abd al-Qadir Chief (Persian p. 32, Urdu p. 33); Muhammad Jafar's *Rudad* (Persian pp. 33–34, Urdu p. 34). On p. 33 the Persian is translated directly; on p. 34 the author's Urdu is translated (verification: the Urdu follows the Persian; the earlier (Tr.) note on p. 34 was a misparse and has been removed).
 - Mufti Azurda's testimony spans pp. 35–36 (Quran quotations on p. 35).
 - p. 36 (PDF 040): section on Tirhuti begins; its last sentence continues on p. 37.
 - Combined footnotes: p. 28 "(1-2-3-4)" and p. 31 "(2-3)" are single footnotes serving several markers; rendered once with "see note N" pointers.
-- Footnote numbering in English is keyed by printed page (`[^p17-1]` etc.); translator's footnotes are `[^p27-tr1]`, `[^p27-tr2]`, `[^p34-tr1]`.
+- Footnote numbering in English is keyed by printed page (`[^p17-1]` etc.); translator's footnotes are `[^p27-tr1]`, `[^p27-tr2]`, `[^p36-tr1]` (Husain/Muhsin heading).
 
 ## 3. Pages with uncertain readings
 
@@ -86,8 +86,8 @@ Harmonised with batch 001–020: Zayd Abu al-Hasan Faruqi; Maulvi Abd al-Qadir "
 - p. 31 (PDF 035): "22–23 years/age" ambiguity; unclosed parenthesis in footnote.
 - p. 32 (PDF 036): interpretive rendering of half-verse.
 - p. 33 (PDF 037): "مشحوں", "البواری"; elliptical sentence about forty scholars.
-- p. 34 (PDF 038): Persian vs Urdu difference (Tr. note).
-- p. 35 (PDF 039): Quran verses checked from memory only (no Quran tool lookup).
+- p. 34 (PDF 038): resolved in verification (no Persian/Urdu difference).
+- p. 35 (PDF 039): Quran verses verified with lookup tool in verification.
 - p. 36 (PDF 040): heading "محمد حسین" vs body "محمد محسن"; "فقیر بنتی" reading.
 
 Printed pp. 29–30 (PDF 033–034) have only minor notes (idioms, transliteration of new names).
