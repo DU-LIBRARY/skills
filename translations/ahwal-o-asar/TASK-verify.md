@@ -40,3 +40,16 @@ Write /home/user/skills/translations/ahwal-o-asar/work/verify-<first>-<last>.md:
 
 Final reply: 3–6 lines: pages checked, number of fixes by type, the most serious
 error found, remaining doubts. Do not paste translations.
+
+## Footnote policy (applies to every page)
+
+This issue often prints footnotes one or two pages away from their markers. The
+finished book shows each footnote at the bottom of the page where it is PRINTED,
+labelled with its printed number, e.g. "(1)". So:
+- Leave every footnote's text on the page where it is printed.
+- On the page with the marker, the marker stays where it is in the text, and if the
+  footnote is printed elsewhere, put right after it: `[(Tr.): footnote (n) is printed on p. X]`.
+- On the page where a displaced footnote is printed, start its text with
+  `[(Tr.): belongs to marker (n) on p. Y]`.
+- Footnote markup can stay as `[^key]` references and `[^key]: text` definitions;
+  the build turns them into page-bottom notes and does not need them to match.

@@ -41,7 +41,7 @@
 | کشف | spiritual unveiling (kashf) |
 | اثر ابن عباسؓ | the report (athar) of Ibn Abbas |
 
-Book titles: *Taqrir-e I'tiraz bar Taqwiyat al-Iman*; *Risala-e Yak Rozi* [The One-Day Treatise]; *Ibtal al-Taghwa fi Tahqiq al-Fatwa* (order as printed; usually *Tahqiq al-Fatwa fi Ibtal al-Taghwa*); *al-Kalam al-Fazil al-Kabir 'ala Ahl al-Takfir*; *Imtina' al-Nazir*; *Maulana Ismail Dihlawi aur Taqwiyat al-Iman* (Faruqi); *Maulana Muhammad Ahsan Nanautawi* (Ayyub Qadiri); *Makatib-e Mashahir ba-Nam-e Sprenger*; Ghalib's masnavi *Namuddari-e Shan-e Nubuwwat wa Risalat* (as printed); *Mitraq al-Hadid 'ala Sahib al-Tahqiq al-Jadid*; *al-Furqan* (Lucknow monthly); *al-Abaqat* (= locked *Abaqat*).
+Book titles: *Taqrir-e I'tiraz bar Taqwiyat al-Iman*; *Risala-e Yak Rozi* [The One-Day Treatise]; *Ibtal al-Taghwa fi Tahqiq al-Fatwa* (order as printed; usually *Tahqiq al-Fatwa fi Ibtal al-Taghwa*); *al-Kalam al-Fazil al-Kabir 'ala Ahl al-Takfir*; *Imtina' al-Nazir*; *Maulana Ismail Dihlawi aur Taqwiyat al-Iman* (Faruqi); *Maulana Muhammad Ahsan Nanautawi* (Ayyub Qadiri); *Maktubat-e [Ma]shahir ba-Nam-e Sprenger* (as printed: مکتوبات شاہیر); Ghalib's masnavi *Namudari-e Shan-e Nubuwwat wa Risalat* (as printed); *Mitraq al-Hadid 'ala Sahib al-Tahqiq al-Jadid*; *al-Furqan* (Lucknow monthly); *al-Abaqat* (= locked *Abaqat*).
 
 ## 2. Structural notes
 

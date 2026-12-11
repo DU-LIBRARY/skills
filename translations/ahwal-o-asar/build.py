@@ -55,6 +55,34 @@ def load_pages() -> list[tuple[int, dict[str, str]]]:
     return pages
 
 
+FN_DEF = re.compile(r"^\[\^([^\]]+)\]:[ \t]*(.*(?:\n(?:    |\t).*)*)", re.M)
+FN_REF = re.compile(r"\[\^([^\]]+)\]")
+
+
+def fn_label(key: str) -> str:
+    m = re.search(r"(\d+)$", key)
+    return m.group(1) if m else key
+
+
+def page_notes(text: str) -> str:
+    """Footnotes are shown at the bottom of the page where they are printed.
+
+    This issue often prints a footnote a page or two away from its marker, so markers
+    and notes are not linked; both carry the printed number, and the translation's
+    (Tr.) remarks say where a displaced note belongs.
+    """
+    defs = []
+    def take(m: re.Match) -> str:
+        body = re.sub(r"\n(?:    |\t)", " ", m.group(2)).strip()
+        defs.append(f"({fn_label(m.group(1))}) {body}")
+        return ""
+    text = FN_DEF.sub(take, text)
+    text = FN_REF.sub(lambda m: f"^({fn_label(m.group(1))})^", text).rstrip()
+    if defs:
+        text += "\n\n::: {.footnotes}\n" + "\n\n".join(defs) + "\n:::\n"
+    return text
+
+
 def check_footnotes(md: str) -> list[str]:
     problems = []
     refs = re.findall(r"\[\^([^\]]+)\](?!:)", md)
@@ -104,7 +132,7 @@ td, th { border: 1px solid #999; padding: 3pt 5pt; vertical-align: top; }
 
 
 def build_html(md_path: Path, html_path: Path, title: str, front: str = "", rtl_doc: bool = False) -> None:
-    frag = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", str(md_path)],
+    frag = subprocess.run(["pandoc", "-f", "markdown-yaml_metadata_block", "-t", "html5", str(md_path)],
                           check=True, capture_output=True, text=True).stdout
     frag = mark_rtl(frag)
     frag = re.sub(r"\[(PDF )?p\. ([0-9a-zA-Z]+)\]", r'<span class="pagemark">[\1p. \2]</span>', frag)
@@ -131,11 +159,7 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     pages = load_pages()
 
-    # Printed page numbers restart in later articles, so footnote keys are made unique
-    # by prefixing the PDF page number.
-    def rekey(n: int, text: str) -> str:
-        return re.sub(r"\[\^([^\]]+)\]", lambda m: f"[^{n:03d}-{m.group(1)}]", text)
-    en = "\n\n".join(rekey(n, s.get("English", f"[PDF p. {n}: English missing]")) for n, s in pages)
+    en = "\n\n".join(page_notes(s.get("English", f"[PDF p. {n}: English missing]")) for n, s in pages)
     ur = "\n\n".join(f"**[PDF p. {n}]**\n\n" + s.get("Urdu", "[missing]") for n, s in pages)
     notes = "\n\n".join(f"## PDF p. {n}\n\n{s['Notes']}" for n, s in pages
                         if s.get("Notes") and s["Notes"].strip().lower().rstrip(".") not in {"none", "-", ""})
@@ -145,8 +169,6 @@ def main() -> None:
     ur_md.write_text(f"# احوال و آثار، شمارہ ۲۰–۲۱ — اردو متن (پڑھائی کی جانچ کے لیے)\n\n{ur}\n", encoding="utf-8")
     (OUT / "open-notes.md").write_text(f"# Open notes left on pages\n\n{notes or 'None.'}\n", encoding="utf-8")
 
-    for p in check_footnotes(en):
-        print("FOOTNOTES:", p, file=sys.stderr)
 
     words = len(re.findall(r"[A-Za-z]+", en))
     print(f"pages: {len(pages)}  English words: {words}")
@@ -160,7 +182,7 @@ def main() -> None:
     build_html(ur_md, OUT / f"{SLUG}-ur.html", "Urdu transcription", rtl_doc=True)
     body_md.unlink()
 
-    subprocess.run(["pandoc", "-f", "markdown", str(en_md), "-o", str(OUT / f"{SLUG}-en.docx")], check=True)
+    subprocess.run(["pandoc", "-f", "markdown-yaml_metadata_block", str(en_md), "-o", str(OUT / f"{SLUG}-en.docx")], check=True)
     # Not RTL-hardened: the book is English with Arabic-script quotations, and hardening
     # would make every paragraph right-to-left.
 
