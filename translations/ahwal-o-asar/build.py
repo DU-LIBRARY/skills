@@ -4,7 +4,6 @@ Reads work/pNNN.md (sections: ### Urdu / ### English / ### Notes) and writes:
   out/ahwal-o-athar-20-21-en.md      English translation
   out/ahwal-o-athar-20-21-en.html    styled HTML (input for the PDF)
   out/ahwal-o-athar-20-21-en.pdf     English PDF (Chromium)
-  out/ahwal-o-athar-20-21-en.docx    Word (pandoc)
   out/ahwal-o-athar-20-21-ur.md/.pdf Urdu transcription, for checking the reading
   out/open-notes.md                  unresolved notes left on any page
 
@@ -192,9 +191,6 @@ def main() -> None:
     build_html(ur_md, OUT / f"{SLUG}-ur.html", "Urdu transcription", rtl_doc=True)
     body_md.unlink()
 
-    subprocess.run(["pandoc", "-f", "markdown-yaml_metadata_block", str(en_md), "-o", str(OUT / f"{SLUG}-en.docx")], check=True)
-    # Not RTL-hardened: the book is English with Arabic-script quotations, and hardening
-    # would make every paragraph right-to-left.
 
     if "--no-pdf" not in sys.argv:
         to_pdf(OUT / f"{SLUG}-en.html", OUT / f"{SLUG}-en.pdf")
