@@ -66,12 +66,12 @@
 - 188: grammatically incomplete sentence; doubled lead-in to the letter.
 - 189: date of letter (9 March 1990).
 - 190: dittography "جن لوگ لوگوں"; Persian hemistich "یک مرد خدا آگاہے".
-- 191: "اک"; hadith reference given from memory in a (Tr.) note (collections only, numbers not verified).
-- 194: Persian "شب پنجشنبہ" vs Urdu "روز پنجشنبہ" ((Tr.) footnote added).
+- 191: "اک". (Hadith reference now verified with the hadith lookup tool: Abu Dawud 3641, al-Tirmidhi 2682, Ibn Majah 223.)
+- 194: Persian "شب پنجشنبہ" vs Urdu "روز پنجشنبہ" ((Tr.) footnote added). Verification added further (Tr.) footnotes where the author's Urdu departs from the Persian: p. 195 (three notes: himma, omitted plea for help, second appearance within the mirror), p. 199 (ارادت / موقوف ومسدود in Shah Ghulam Ali's interpretation), p. 200 (استشہاد).
 - 197: "اگرچہ" used as "اگر"; "قریب یا دور یا قریب".
 - 200: stray "۰" for "(" in fn 3; "ب:" in fn 3.
 
 ## 4. Cross-batch consistency
 
-- p. 185 "پائے والوں شیش محل" rendered "Shish Mahal in Paiwalan"; batch 161–180 rendered the parallel passage on p. 180 ("پالوں کے پاس") as "near the Palon". Probably both = Paiwalan near the Jami Masjid; harmonise on merge.
+- p. 185 "پائے والوں شیش محل" and p. 180 "پالوں کے پاس" (the same Mulla Wahidi passage): both are now rendered "Paiwalan", with (Tr.) footnotes on both pages (done in verification, see verify-181-190.md).
 - p. 181 English begins "he took to task" to continue p. 180's English, which ends "Allama Shibli Nomani".

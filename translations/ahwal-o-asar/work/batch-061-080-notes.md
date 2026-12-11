@@ -46,6 +46,7 @@
 - PDF 061–062 both carry printed page number 57 (misprint; PDF 062 should be 58). Both English sections start [p. 57]; no footnotes on either, so no key clash.
 - Running article: Shah Ismail's diagnosis of Muslim decline → three methods of reform (p. 64) → *Radd al-Ishrak* (from p. 66): its importance, its opening and closing, the Persian chronogram verses giving 1213 AH (pp. 68–72), and its manuscript copies (list numbered 1–10, starting p. 73, continuing beyond p. 75; item 10 about Zaid Abul Hasan Faruqi's "forged" copy continues on PDF 081).
 - **Footnotes in this article are systematically displaced**: footnote texts are printed one or two pages before (sometimes after) their markers, and the numbering at the foot of a page often does not match the markers on that page. I kept every footnote on the page where it is printed, and where a marker has no note I added a (Tr.) note keyed `[^pNN-a]` etc. pointing to the page where the matching note is printed. Mapping I found:
+  - [verifier, pp. 58–65] p. 58 fn (1) (*Tazkira* p. 270) → marker (1) on p. 59 (Azad quotation, which is from Azad's *Tazkira*); p. 59 fn (1) (Nadwi, *Tarikh-e Da'wat*) → marker (1) on p. 61 (indented quotation); p. 61 fn (1) ("Ahmad without mim") → marker on p. 62; p. 63 fn (1) → marker on p. 65. Markers carry `[^pNN-a]` (Tr.) notes naming the page of their note; unanchored printed notes are referenced from a bracketed (Tr.) line on their own page.
   - p. 61 fn (1) ("Ahmad without mim") → marker on p. 62.
   - p. 63 fn (1) (hadith "ma ana 'alayhi wa-ashabi") → marker on p. 65.
   - p. 67 fn (1) (Shams ed. / al-Idrak) → marker on p. 68 ("al-Idrak"); p. 67 fn (2) (Faridi) → marker (2) on p. 69 (verses).
@@ -54,7 +55,7 @@
   - p. 72 fn (1) (Faridi *Tazkira* p. 35) is printed with marker after 1213; probably also the note for marker (1) on p. 73 (seal). p. 72 fn (2) (Nadwa catalogue) unanchored.
   - p. 73 fn (1) (Nadwa copies) → marker (2) on p. 74; p. 73 fns (2)–(4) (Shams pp. 4–5) → markers (2)–(4) on p. 75.
   - p. 74 fn "(1-2-3)" and p. 75 fns "(1-2)", (3)–(5) belong to pages after the batch (Faruqi discussion, PDF 081+).
-  - p. 58 fn (1) (*Tazkira* p. 270, Sahitya Akademi 1968) has no visible marker; attached to the end of the paragraph.
+  - p. 58 fn (1) (*Tazkira* p. 270, Sahitya Akademi 1968) has no visible marker; [verifier] its marker is on p. 59 (see above), the invented marker on p. 58 was removed.
 - Chronogram arithmetic (pp. 70–72): printed errors noted in p077.md (طرفہ 289 vs 294; total 1615 vs computed 1612; بقول printed 38 for 138).
 - Tables of abjad values reproduced as Markdown tables in both sections.
 - *Radd al-Ishrak* and *Taqwiyat al-Iman* were glossed at p. 64; the article begins before p. 61, so remove the gloss if they were glossed earlier in the article.

@@ -60,6 +60,10 @@ FN_REF = re.compile(r"\[\^([^\]]+)\]")
 
 
 def fn_label(key: str) -> str:
+    """Author's notes keep their printed number; translator's notes are labelled Tr."""
+    if re.search(r"(?i)(^|[-_])tr\d*$|tr\d+$", key):
+        n = re.search(r"(\d+)$", key)
+        return f"Tr.{n.group(1)}" if n else "Tr."
     m = re.search(r"(\d+)$", key)
     return m.group(1) if m else key
 
@@ -69,15 +73,21 @@ def page_notes(text: str) -> str:
 
     This issue often prints a footnote a page or two away from its marker, so markers
     and notes are not linked; both carry the printed number, and the translation's
-    (Tr.) remarks say where a displaced note belongs.
+    (Tr.) remarks say where a displaced note belongs. Translator's notes (text starting
+    "(Tr.)" or a Tr-style key) are labelled Tr.1, Tr.2 ... on each page.
     """
-    defs = []
-    def take(m: re.Match) -> str:
-        body = re.sub(r"\n(?:    |\t)", " ", m.group(2)).strip()
-        defs.append(f"({fn_label(m.group(1))}) {body}")
-        return ""
-    text = FN_DEF.sub(take, text)
-    text = FN_REF.sub(lambda m: f"^({fn_label(m.group(1))})^", text).rstrip()
+    labels, defs, tr = {}, [], 0
+    for m in FN_DEF.finditer(text):
+        key, body = m.group(1), re.sub(r"\n(?:    |\t)", " ", m.group(2)).strip()
+        if body.startswith("(Tr.)") or fn_label(key).startswith("Tr") or not re.search(r"\d+$", key):
+            tr += 1
+            labels[key] = f"Tr.{tr}"
+            body = re.sub(r"^\(Tr\.\)\s*", "", body)
+        else:
+            labels[key] = fn_label(key)
+        defs.append(f"({labels[key]}) {body}")
+    text = FN_DEF.sub("", text)
+    text = FN_REF.sub(lambda m: f"^({labels.get(m.group(1), fn_label(m.group(1)))})^", text).rstrip()
     if defs:
         text += "\n\n::: {.footnotes}\n" + "\n\n".join(defs) + "\n:::\n"
     return text
