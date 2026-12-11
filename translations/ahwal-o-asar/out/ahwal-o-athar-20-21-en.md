@@ -1439,7 +1439,7 @@ This opening agrees with the Lucknow copy and with *al-Idrak*,^(Tr.1)^ but the o
 Although the discussions as they stand are complete on both sides, one feels that the author still intended something more but did not get the opportunity, which is why the last discussions, and especially the very last pages and lines, are incomplete. If the author had ended his book on these very lines, which are the last lines of the known copies, then it would have needed the kind of words or indications that authors usually place at the end of a book, from which it becomes plain that the book is ending here. Despite the absence of these words, although each chapter of the book is satisfactory in its own place,
 
 ::: {.footnotes}
-(Tr.1) No footnote is printed at the foot of this page. The note for this marker (1) is footnote (1) printed at the foot of p. 67 (*Radd al-Ishrak*, ed. Muhammad Aziz Shams; Nawab Siddiq Hasan Khan's *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*); see [^p67-1].
+(Tr.1) No footnote is printed at the foot of this page. The note for this marker (1) is footnote (1) printed at the foot of p. 67 (*Radd al-Ishrak*, ed. Muhammad Aziz Shams; Nawab Siddiq Hasan Khan's *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*).
 :::
 
 
@@ -1463,7 +1463,7 @@ So far as my humble knowledge goes, no historian or biographer has mentioned whe
 The verses quoted above have been reproduced again and again in many articles and writings, but none of those who quoted them paid any attention to their significance. It was something to think about that every single letter of *Radd al-Ishrak*, from beginning to end, is in Arabic; that its subject is the refutation of shirk and innovations with reference to the Quran and hadith; and that the work has no connection at all with Persian language and literature. If, in spite of this, the author of *Radd al-Ishrak* writes something in Persian in this Arabic book of his, it needed to be read with attention. On such occasions, even if such entries were by someone other than the author of the book, it would not be right to ignore their meaning; and when the author departs from his own manner, and against the common custom and practice of authors, writes Persian verses on a book of hadith and creed written in Arabic, this was of extraordinary importance. In this way the author certainly wishes to point to some aspect of the book that is not mentioned in the book itself. If the purpose of these verses were [only] the scholarly and useful side of the book, or its
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (2), and no footnote is printed at the foot of this page. Its note is footnote (2) printed at the foot of p. 67: *Shah Muhammad Ismail Shahid*, ed. Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE); see [^p67-2].
+(Tr.1) This marker is printed as (2), and no footnote is printed at the foot of this page. Its note is footnote (2) printed at the foot of p. 67: *Shah Muhammad Ismail Shahid*, ed. Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE).
 
 (Tr.2) The author's Urdu rendering is free. The Persian reads literally: "Thus says this weak and lowly servant, whose name is the helpless Ismail: These few hadiths have been gathered, by which the root of shirk has been uprooted. More remarkable still, this hadith of the Prophet has been confirmed by the word of the Mighty Lord. What I first put forward, I have made, in brief, a refutation of associationism (*radd-e ishrak*)."
 :::
@@ -1516,7 +1516,7 @@ In the last couplet of this chronogram, "آنچہ تقدیم اولاً کردم
 | کہ | ازاں^(Tr.1)^ | اصل | شرک | قمع | شدہ |
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (on Shahid Nuhi) but footnote (1) printed at the foot of p. 70: "Here too one hundred and nine [109, the 'spoken' (malfuzi) letter values] are intended"; see [^p70-1]. The value 109 for ازاں appears in the table on p. 72.
+(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (on Shahid Nuhi) but footnote (1) printed at the foot of p. 70: "Here too one hundred and nine [109, the 'spoken' (malfuzi) letter values] are intended". The value 109 for ازاں appears in the table on p. 72.
 
 (1) My respected Shahid Nuhi Muzaffarnagari (who was among the pupils of Nuh Narwi) guided me to this last aspect or artifice; I am obliged and grateful to him. جزاہ اللّٰہ تعالیٰ خیر الجزاء [May Allah Most High give him the best reward]. (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 72, after the final sum "230 + 794 + 189 = 1213 AH" that completes method C.
 
@@ -1554,7 +1554,7 @@ Now put together these differences of the three couplets, and here is the result
 After this analysis no doubt remains that *Radd al-Ishrak* is a work of 1213 AH / 1797–98 CE. At that time Shah Muhammad Ismail was only nineteen or twenty years old (born 1193 AH). That is to say, even in his early youth Shah Muhammad Ismail Shahid's vision was so lofty, his thought so sound and his observation so astonishing that he had already at that time correctly grasped the disease of the Muslims, and had also chosen the one means of treating and curing it, the unfailing means of rising out of this decline and degradation, and the straight path by walking on which they could bring their boat to shore and make their journey to their destination easy and sure. It is this very excellence and this very depth of insight of Shah Shahid that has made him the imam and leader of his own age, of his contemporaries and of later times. و ذلك فضل اللّٰه [And that is the bounty of Allah].^(Tr.3)^
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (Faridi's *Tazkira*, p. 35) but footnote (1) printed at the foot of p. 71, in which the author thanks Shahid Nuhi Muzaffarnagari for pointing out "this last aspect or artifice", i.e. method C, which ends here; see [^p71-1].
+(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (Faridi's *Tazkira*, p. 35) but footnote (1) printed at the foot of p. 71, in which the author thanks Shahid Nuhi Muzaffarnagari for pointing out "this last aspect or artifice", i.e. method C, which ends here.
 
 (Tr.2) The figures in these tables are given as printed, but four of the word values contain printing errors. Recomputed: طرفہ (ط 9, ر 200, ف 80, ہ 5) = 294, not 289; حدیث (ح 8, د 4, ی 10, ث 500) = 522, not 524 (524 is the value of احادیث in the previous table); بقول (ب 2, ق 100, و 6, ل 30) = 138, not 38; and کردم in the third couplet (ک 20, ر 200, د 4, م 40) = 264, as printed on p. 71, not 364. The two errors in the first line cancel out, and the row totals are correct: 294 + 600 + 76 + 61 + 522 + 62 = 1615; 304 + 61 + 138 + 202 + 116 = 821; 59 + 554 + 38 + 264 = 915. The differences (1294 − 1064 = 230; 1615 − 821 = 794; 1104 − 915 = 189) and the final sum 1213 are therefore correct. As on p. 70, the hamza is counted as 1 (مؤئید = 61), آ as 1 (آں کہ = 76), and ازاں is taken as 109 (see footnote (1) on p. 70). The author's "first, second, third couplet" here are the second, third and fourth couplets of the poem.
 
@@ -1576,28 +1576,30 @@ Although *Radd al-Ishrak* was extremely popular and well known in the time of th
 
 This copy passed under the eyes of Maulana Nasim Ahmad Faridi in a madrasa in Meerut, and the Maulana has given a short description of it. According to the Maulana's information, this copy is the oldest copy of *Radd al-Ishrak*, probably written in the author's lifetime, and is one of the few remaining books from the library of the famous physician of Meerut, Hakim Ghulam Muhyi al-Din. In its day the library of Hakim Ghulam Muhyi al-Din was distinguished for its size and for certain special features.^(Tr.1)^ Maulana Faridi has written:
 
-I had occasion to see a manuscript copy of it in the library of an old Islamic madrasa in Meerut, on whose title page these words are written:
+"I had occasion to see a manuscript copy of it in the library of an old Islamic madrasa in Meerut, on whose title page these words are written:
 
-> "*Radd al-Ishrak fi 'Ilm al-Hadith*, composed by Maulvi Muhammad Ismail, nephew of Hazrat Shah Abd al-Aziz, the late Dihlawi, the hadith scholar; from the library of Hakim Ghulam Muhyi al-Din Tabib, resident of Meerut."
+> "*Radd al-Ishrak fi 'Ilm al-Hadith*, composed by Maulvi Muhammad Ismail, nephew of the late Hazrat Shah Abd al-Aziz Dihlawi, the hadith scholar; from the library of Hakim Ghulam Muhyi al-Din Tabib, resident of Meerut."
 
-It also bears the seal of the said Hakim Sahib, in which 1243 AH is probably engraved.^(Tr.2)^ According to my information this copy still exists. But unfortunately, because of certain disputes, this collection lies closed, so it was not possible for me to consult it directly. It is on this very copy that those verses are written which bear witness to the date of composition of *Radd al-Ishrak* and are a rare poetic memento of Shah Ismail.
+It also bears the seal of the said Hakim Sahib, in which 1243 AH is probably engraved."^(Tr.2)^
+
+According to my information this copy still exists. But unfortunately, because of certain disputes, this collection lies closed, so it was not possible for me to consult it directly. It is on this very copy that those verses are written which bear witness to the date of composition of *Radd al-Ishrak* and are a rare poetic memento of Shah Ismail.
 
 **2. The copy of Madrasa Saulatiyya, Makka al-Mukarrama**
 
 In the library of Madrasa Saulatiyya a clean, neat copy of *Radd al-Ishrak* written in naskh script is preserved. This copy was written by "Hasan"(?), but the scribe has not [given] his nisba or any identifying suffix
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (2). The note that fits is footnote (2) at the foot of p. 71, on the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi (Imtiyaz Ali Arshi, *Maqalat-e Arshi*); see [^p71-2].
+(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 71, on the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi (Imtiyaz Ali Arshi, *Maqalat-e Arshi*).
 
-(Tr.2) This marker is printed as (1). Footnote (1) at the foot of this page (on the Nadwa copies) does not fit here; the matching source is probably footnote (1) at the foot of p. 72 (Faridi's *Tazkira-e Shah Muhammad Ismail*, p. 35), from which Faridi's words are quoted; see [^p72-1].
+(Tr.2) This marker is printed as (1). Its note is not this page's footnote (1) (on the Nadwa copies) but footnote (1) printed at the foot of p. 72: Faridi's *Tazkira-e Shah Muhammad Ismail*, p. 35, the source of the passage just quoted.
 
-(1) By His grace I have also had the opportunity to leaf through the above-mentioned copies at Nadwa; a facsimile of the first and last pages of the first-mentioned is in our collection. Both these copies are mentioned in *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Dar al-Ulum Nadwat al-Ulama*, Idara-e Tahqiqat-e Farsi, Iran (Delhi, 1406 AH). Janab Muhammad Shams has also described it in the introduction to *Radd al-Ishrak*, p. 1 (Lahore: 1404 AH).
+(1) By His grace I have also had the opportunity to leaf through the above-mentioned copies at Nadwa; a facsimile of the first and last pages of the first-mentioned is in our collection. Both these copies are mentioned in *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Dar al-Ulum Nadwat al-Ulama*, Idara-e Tahqiqat-e Farsi, Iran (Delhi, 1406 AH). Janab Muhammad Shams has also described it in the introduction to *Radd al-Ishrak*, p. 1 (Lahore: 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 74, at the end of the description of the second Nadwa copy ("...it has eighteen pages").
 
-(2) Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH).
+(2) Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 75, at the end of item 6 (the Dyal Singh Library copy), after "fewer miscopyings and corruptions".
 
-(3) The same book, p. 5.
+(3) The same book, p. 5. (Tr.) No marker for this note is printed on this page; its marker (3) stands on p. 75, at the end of item 7 (the Khuda Bakhsh copy).
 
-(4) The same reference.
+(4) The same reference. (Tr.) No marker for this note is printed on this page; its marker (4) stands on p. 75, at the end of item 8 (the Ghosi, Azamgarh copy).
 :::
 
 
@@ -1612,7 +1614,7 @@ In the Allama Shibli Library of Dar al-Ulum Nadwat al-Ulama, Lucknow, there are 
 > تمّت ھذہ الرِّسالة بید الضعیف الرّاجی رحمة اللّٰہ عبد العلی غفر اللّٰہ له ولوالدیه وأحسن إلیھا وإلیه، ضحوة یوم الخمیس، ثالث وعشرین من محرم، سنة ألف ومائتین وسبعین من الھجرة النبویة، صلی اللّٰہ علیه وسلم فی مقام موضع.....؟
 > وقد انستخ من النّسخة الممسوخة التی کان لدی الفاضل الجلیل، حاجی الحرمین الشَّریفین، مولوی عبد الباسط، جائسی زید مجدھم
 > "This treatise was completed by the hand of the weak one who hopes for the mercy of Allah, Abd al-Ali (may Allah forgive him and his parents, and do good to them and to him), in the forenoon of Thursday, the twenty-third of Muharram, in the year one thousand two hundred and seventy of the Prophetic Hijra ﷺ, at the place .....?
-> It was copied from the copied exemplar that was in the possession of the eminent and distinguished scholar, pilgrim to the Two Noble Sanctuaries, Maulvi Abd al-Basit Ja'isi, may his glory increase."
+> It was copied from the copy [*al-mamsukha*, as printed; probably for *al-mansukha*, "copied"] that was in the possession of the eminent and distinguished scholar, pilgrim to the Two Noble Sanctuaries, Maulvi Abd al-Basit Ja'isi, may his glory increase."
 
 **4. The second Nadwat al-Ulama copy, Lucknow**
 
@@ -1627,11 +1629,11 @@ In the library of Madrasa Husainiyya, Rander, there is also a copy of *Radd al-I
 A copy of it is also preserved in the Dyal Singh Library. Written in nasta'liq script, this copy was completed on 5 Muharram al-Haram 1257 AH / 28 February 1841 CE. This copy
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (2). The matching note appears to be footnote (1) at the foot of p. 73, on the two Nadwa copies and their catalogue; see [^p73-1].
+(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 72: the catalogue of Arabic manuscripts of Nadwat al-Ulama, p. 325 (Delhi, 1406 AH).
 
-(Tr.2) This marker is printed as (1); no separate note for it is printed on this page. Possibly covered by footnote (1) at the foot of p. 73 (Nadwa copies); see [^p73-1].
+(Tr.2) This marker is printed as (1). Its note is footnote (1) printed at the foot of p. 73, in which the author says he has leafed through both the Nadwa copies described above.
 
-(1) (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
+(1) (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64. (Tr.) No markers for this note are printed on this page; its markers (1), (2) and (3) stand on p. 76, after the first three passages quoted from Maulana Zaid Abul Hasan Faruqi's book.
 :::
 
 
@@ -1656,19 +1658,19 @@ In the handwritten catalogue of the Naziriyya Collection of Jamia Hamdard, New D
 In his work *Shah Muhammad Ismail aur Taqwiyat al-Iman*, Maulana Zaid Abul Hasan Faruqi has laid special emphasis on the claim that the movement of Sayyid Ahmad Shahid, or Shah Muhammad Ismail's message of righteousness and welfare, was in reality an extension of the reformist movement and struggle of Shaykh Muhammad ibn Abd al-Wahhab Najdi, and that Shah Muhammad Ismail's work *Taqwiyat al-Iman* is a copy of Shaykh Muhammad ibn Abd al-Wahhab's book *Radd al-Ishrak*. In support of this view, Maulana Zaid, with reference to a manuscript copy of *Radd al-Ishrak* (held in his own personal collection) on which neither the scribe's name nor a date of copying is recorded, has tried to find uniformity in the chapters, headings and topics of *Taqwiyat al-Iman* and *Radd al-Ishrak*, and through quotations and contents from both has sought to show that *Taqwiyat al-Iman*, after partial alteration,
 
 ::: {.footnotes}
-(Tr.1) This marker is printed as (2). The matching note appears to be footnote (2) at the foot of p. 73: Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH); see [^p73-2].
+(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 73: Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH).
 
-(Tr.2) This marker is printed as (3); the matching note appears to be footnote (3) at the foot of p. 73 ("The same book, p. 5"); see [^p73-3].
+(Tr.2) This marker is printed as (3). Its note is footnote (3) printed at the foot of p. 73 ("The same book, p. 5").
 
-(Tr.3) This marker is printed as (4); the matching note appears to be footnote (4) at the foot of p. 73 ("The same reference"); see [^p73-4].
+(Tr.3) This marker is printed as (4). Its note is footnote (4) printed at the foot of p. 73 ("The same reference").
 
-(1) (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
+(1) (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64. (Tr.) No markers for this note are printed on this page; its markers (1) and (2) stand on p. 76, after the fourth and fifth passages quoted from Maulana Zaid Abul Hasan Faruqi (the second series of markers numbered (1) and (2) on that page).
 
-(3) *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc.
+(3) *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc. (Tr.) No marker for this note is printed on this page; its marker (3) stands on p. 77, after the statement that several important sources naming Shah Muhammad Ismail as the author of *Radd al-Ishrak* were before Maulana Zaid.
 
-(4) *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH).
+(4) *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (4) stands on p. 77, after the statement that Maulana Zaid reproduced the list of Shah Muhammad Ismail's works on Faridi's authority.
 
-(5) *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE).
+(5) *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE). (Tr.) No marker for this note is printed on this page; its marker (5) stands on p. 77, after the quotation from Maulana Faridi ("The base text of this book ... is *Radd al-Ishrak*").
 :::
 
 
@@ -1724,16 +1726,16 @@ To find out the truth of this would-be revelation of Maulana Zayd's, Hazrat Maul
 
 not correct. Hazrat Maulana Nomani has written:
 
-"All the works of Shaykh Muhammad b. Abd al-Wahhab on various subjects, small and large, were published some four or five years ago by Jami'at al-Imam Muhammad b. Sa'ud al-Islamiyya, Riyadh, in 12 bulky volumes. Among them is one bulky collection in which all his treatises, small and large, relating to tawhid and shirk have been gathered. These include his well-known books *Kitab al-Tawhid*, *Kashf al-Shubuhat* and others, and besides them there are several treatises, small and large, on this subject. Among them there is no treatise by the name of *Radd al-Ishrak*."(1)
+"All the works of Shaykh Muhammad b. Abd al-Wahhab on various subjects, small and large, were published some four or five years ago by Jami'at al-Imam Muhammad b. Sa'ud al-Islamiyya, Riyadh, in 12 bulky volumes. Among them is one bulky collection in which all his treatises, small and large, relating to tawhid and shirk have been gathered. These include his well-known books *Kitab al-Tawhid*, *Kashf al-Shubuhat* and others, and besides them there are several treatises, small and large, on this subject. Among them there is no treatise by the name of *Radd al-Ishrak*."(1) [(Tr.): footnote (1) is printed on p. 76]
 
-This extract makes the fact entirely plain that the book Maulana Zayd has cited under the name *Radd al-Ishrak*, and the extracts he has quoted from it, are not included among the works of Shaykh Muhammad b. Abd al-Wahhab at all. I have not had the opportunity to consult Maulana Zayd's manuscript, so it is difficult to say anything conclusive about it. It may be surmised, however, that this treatise is a corrupted, or rather a forged, copy of the Maulana Shahid's *Radd al-Ishrak*. Although on the face of it it appears to be the Maulana Shahid's work, the copyist, either out of ignorance or deliberately, has made omissions and additions in its contents and matter, and, to bring this misunderstanding to completion, has attributed it to Shaykh Muhammad b. Abd al-Wahhab. At one time, when a circle opposed to Shah Shahid was very active, it is possible that some opponent and enemy of Shah Muhammad Ismail Shahid did this deed.
+This extract makes the fact entirely plain that the book Maulana Zayd has cited under the name *Radd al-Ishrak*, and the extracts he has quoted from it, are not included among the works of Shaykh Muhammad b. Abd al-Wahhab at all. I have not had the opportunity to consult Maulana Zayd's manuscript, so it is difficult to say anything conclusive about it. It may be surmised, however, that this treatise is a corrupted, or rather a forged, copy of Maulana Shahid's *Radd al-Ishrak*. Although on the face of it it appears to be Maulana Shahid's work, the copyist, either out of ignorance or deliberately, has made omissions and additions in its contents and matter, and, to bring this misunderstanding to completion, has attributed it to Shaykh Muhammad b. Abd al-Wahhab. At one time, when a circle opposed to Shah Shahid was very active, it is possible that some opponent and enemy of Shah Muhammad Ismail Shahid did this deed.
 
 Although Maulana Zayd Sahib has not reproduced the particulars of this manuscript, such as the date of copying and the name of the scribe, it can be gathered from the Maulana's manner of description that it is a fairly old copy. In any case, it is right to regard it as a forged copy of *Radd al-Ishrak*.
 
-To call *Taqwiyat al-Iman* a plagiarised imitation of the books of Shaykh Muhammad b. Abd al-Wahhab is an old habit and practice of the people of bid'a. Maulvi Fazl-e Rasul Badayuni(1) and the scholars who echoed him(2) had also declared *Taqwiyat al-Iman* to be a translation or imitation of Muhammad b. Abd al-Wahhab's well-known work *Kitab al-Tawhid*. At the time this was said, Shaykh Muhammad b. Abd al-Wahhab's *Kitab al-Tawhid* was not generally available in India at all. Now that the text of *Kitab al-Tawhid*, its translations...
+To call *Taqwiyat al-Iman* a plagiarised imitation of the books of Shaykh Muhammad b. Abd al-Wahhab is an old habit and practice of the people of bid'a. Maulvi Fazl-e Rasul Badayuni(1) [(Tr.): footnote (1) is printed on p. 77] and the scholars who echoed him(2) [(Tr.): footnote (2) is printed on p. 77] had also declared *Taqwiyat al-Iman* to be a translation or imitation of Muhammad b. Abd al-Wahhab's well-known work *Kitab al-Tawhid*. At the time this was said, Shaykh Muhammad b. Abd al-Wahhab's *Kitab al-Tawhid* was not generally available in India at all. Now that the text of *Kitab al-Tawhid*, together with its translations...
 
 ::: {.footnotes}
-(1) *Arwah-e Thalatha*, p. 80, Maktaba Talifat-e Ashrafiyya (Thana Bhawan: n.d.).
+(1) [(Tr.): belongs to the first marker (1) on p. 80] *Arwah-e Thalatha*, p. 80, Maktaba Talifat-e Ashrafiyya (Thana Bhawan: n.d.).
 :::
 
 
@@ -1747,24 +1749,24 @@ The first and most important of these is the copy made by Maulana Aulad Hasan Qa
 
 > ’’ایں ہر دو رسالہ ردالاشراک و تقویۃ الایمان، بخط والد ماجد فقیر، نزد فقیر موجود اند‘‘
 
-"Both these treatises, *Radd al-Ishrak* and *Taqwiyat al-Iman*, written in the hand of my revered father, are with me."(3)
+"Both these treatises, *Radd al-Ishrak* and *Taqwiyat al-Iman*, written in the hand of my revered father, are with me."(3) [(Tr.): footnote (3) is printed on p. 77]
 
-What became of this copy afterwards is not known, but it seems that it was lost or went missing in the Nawab Sahib's own lifetime. For the fairly long catalogue of the Nawab Sahib's library that is included at the end of his own work *Silsilat al-Asjad fi Zikr Masha'ikh al-Sanad*(4) does not record the name of *Radd al-Ishrak*, although it does record the manuscript of *Taqwiyat al-Iman*, and also lists the name of the Nawab Sahib's work *al-Idrak*, on the sources of the hadiths of *Radd al-Ishrak*. Because *Radd al-Ishrak* is not entered in this catalogue, the view gains strength that the copy of *Radd al-Ishrak* written by Maulana Aulad Hasan Qannauji was lost or went missing, while the manuscript of *Taqwiyat al-Iman* survived until later. If this copy of *Radd al-Ishrak* were found, it would be placed at the head of all the available copies of *Radd al-Ishrak*, for its scribe was a pupil of Shah Abd al-Aziz and Shah Rafi al-Din, a khalifa of Sayyid Ahmad Shahid, and one who knew the author of *Radd al-Ishrak*, Shah Muhammad Ismail, at close quarters.
+What became of this copy afterwards is not known, but it seems that it was lost or went missing in the Nawab Sahib's own lifetime. For the fairly long catalogue of the Nawab Sahib's library that is included at the end of his own work *Silsilat al-Asjad fi Zikr Masha'ikh al-Sanad*(4) [(Tr.): footnote (4) is printed on p. 77] does not record the name of *Radd al-Ishrak*, although it does record the manuscript of *Taqwiyat al-Iman*, and also lists the name of the Nawab Sahib's work *al-Idrak*, on the sources of the hadiths of *Radd al-Ishrak*. Because *Radd al-Ishrak* is not entered in this catalogue, the view gains strength that the copy of *Radd al-Ishrak* written by Maulana Aulad Hasan Qannauji was lost or went missing, while the manuscript of *Taqwiyat al-Iman* survived until later. If this copy of *Radd al-Ishrak* were found, it would be placed at the head of all the available copies of *Radd al-Ishrak*, for its scribe was a pupil of Shah Abd al-Aziz and Shah Rafi al-Din, a khalifa of Sayyid Ahmad Shahid, and one who knew the author of *Radd al-Ishrak*, Shah Muhammad Ismail, at close quarters.
 
 ### Mention of three more copies
 
 Three more copies of *Radd al-Ishrak* are known from *Arwah-e Thalatha*. Amir Shah Khurjawi says in the course of a conversation:
 
-"Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it is with me, one copy with Maulana Gangohi, and one copy with Maulvi Nasr Allah Khan Khurjawi...
+"Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it was with me, one copy with Maulana Gangohi, and one copy was in Maulvi Nasr Allah Khan Khurjawi...
 
 ::: {.footnotes}
-(1) *Al-Tahqiq al-Jadid 'ala al-Tasannuf al-Shahid*, p. 28 (Matba'-e Majidi, Kanpur: 1931 CE).
+(1) [(Tr.): belongs to the second marker (1) on p. 80] *Al-Tahqiq al-Jadid 'ala al-Tasannuf al-Shahid*, p. 28 (Matba'-e Majidi, Kanpur: 1931 CE).
 :::
 
 
 [p. 80]
 
-...(Khweshgi)."(1)
+...(Khweshgi)'s library as well."(1) [(Tr.): footnote (1) is printed on p. 78]
 
 Plainly these three were highly reliable copies, but it is a pity that not one of the three can be traced. What befell Amir Shah Khan's collection we do not know, though there is very little hope that it has survived. Part of Hazrat Gangohi's library was transferred to Dar al-Ulum Deoband and Mazahir-e Ulum Saharanpur, but no copy of *Radd al-Ishrak* is to be found in the collections there. The large and important part of Hazrat Maulana Gangohi's library had been handed over to the custody of a local madrasa in Gangoh. The present writer visited it several years ago. At that time it still held several hundred books owned by Hazrat [Gangohi], writings and works in Hazrat Maulana Gangohi's own hand, books adorned with the notes and annotations of his revered forefathers, and a rare and precious holding of manuscripts and printed books on hadith, fiqh and other subjects. But when I went there again last year, that precious collection had been embezzled and dispersed; not even a tenth of the former books remained.
 
@@ -1782,16 +1784,16 @@ Nasr Allah Khan Khweshgi's collection was moved to Pakistan; it is somewhere in 
 
 ### The copy of Hakim Abd al-Shakur Mirzapuri
 
-The Hakim Sahib wrote that "a copy of *Radd al-Ishrak* is in his personal collection."(1) We do not know what became of that collection or where this copy went.
+The Hakim Sahib wrote that "a copy of *Radd al-Ishrak* is in his personal collection."(1) [(Tr.): footnote (1) is printed on p. 79] We do not know what became of that collection or where this copy went.
 
 ### Takhrij and annotation of *Radd al-Ishrak*
 
 Two pieces of work have been done on the takhrij (tracing of sources) of the narrations of *Radd al-Ishrak*. First of all, Nawab Siddiq Hasan Khan made a brief takhrij of its hadiths under the title *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*. *Al-Idrak*, which is in Arabic in keeping with the original book, was published together with another work of Nawab Siddiq Hasan Khan, *Qatf al-Thamar fi 'Aqidat Ahl al-Athar*, by Matba'-e Nizami, Kanpur, in 1290 AH / 1873–74 CE, in large format and in nasta'liq calligraphy. The combined volume of *Qatf al-Thamar* and *al-Idrak* consists of sixty-five (65) pages...
 
 ::: {.footnotes}
-(1) *Ithaf al-Nubala'*, p. 44 (Nizami, Kanpur, 1288 AH).
+(1) [(Tr.): belongs to marker (1) on p. 81] *Ithaf al-Nubala'*, p. 44 (Nizami, Kanpur, 1288 AH).
 
-(2) *Radd al-Ishrak*, p. 16 (first edition, Lahore: 1404 AH).
+(2) [(Tr.): belongs to marker (2) on p. 82] *Radd al-Ishrak*, p. 16 (first edition, Lahore: 1404 AH).
 :::
 
 
@@ -1805,16 +1807,16 @@ Even after the publication of *al-Idrak*, the task of a complete takhrij and ann
 
 ### The arrangement and composition of *Taqwiyat al-Iman*
 
-The prescription for healing that was compiled for the Indian Muslim community in the form of *Radd al-Ishrak* consisted entirely of a selection from the Glorious Quran and the noble hadiths. Its being written in Arabic was therefore fitting and apt in every respect. Indeed, writing it in Arabic was necessary also so that scholars and those directly acquainted with religion and the Shari'a could verify the parts of this prescription and their soundness, and their agreement with [the community's] circumstances and with the sources, and so that, in the light of this book's indications, they might set out and become active for the reform and welfare of the community. At the same time it was also necessary that this prescription for healing be explained and set out in detail in Urdu as well, so that people of ordinary ability and ordinary Muslims too might study it directly and become acquainted with the essential teaching of religion and with the path of the Sunna. To fulfil this purpose a plain translation of these hadiths and verses, with some explanation of them, was made in Urdu. This work was carried out by the honoured author himself, and it is this service that is famous and known as *Taqwiyat al-Iman*.
+The prescription for healing that was compiled for the Indian Muslim community in the form of *Radd al-Ishrak* consisted entirely of a selection from the Glorious Quran and the noble hadiths. Its being written in Arabic was therefore fitting and apt in every respect. Indeed, writing it in Arabic was necessary also so that scholars and those directly acquainted with religion and the Shari'a could verify the components of this prescription, their soundness, and their agreement with [the community's] circumstances and with the sources, and so that, in the light of this book's indications, they might set out and become active for the reform and welfare of the community. At the same time it was also necessary that this prescription for healing be explained and set out in detail in Urdu as well, so that people of ordinary ability and ordinary Muslims too might study it directly and become acquainted with the essential teaching of religion and with the path of the Sunna. To fulfil this purpose a plain translation of these hadiths and verses, with some explanation of them, was made in Urdu. This work was carried out by the honoured author himself, and it is this service that is famous and known as *Taqwiyat al-Iman*.
 
 ### *Radd al-Ishrak* and *Taqwiyat al-Iman*: translation or original?
 
-It is widely held that *Taqwiyat al-Iman* is a translation of *Radd al-Ishrak*. This was probably first written by Nawab Siddiq Hasan Khan.(1) After that, whenever *Radd al-Ishrak* and *Taqwiyat al-Iman* were mentioned, the same thing was repeated. This may be partly right, but it is not wholly correct. The fact is that *Taqwiyat al-Iman* is not a literal translation of *Radd al-Ishrak*; rather it is a comprehensive explanation, with emendations and additions, of its first chapter. And this first chapter, which is explained in *Taqwiyat al-Iman*, is, even compared with a quarter of *Radd al-Ishrak*,
+It is widely held that *Taqwiyat al-Iman* is a translation of *Radd al-Ishrak*. This was probably first written by Nawab Siddiq Hasan Khan.(1) [(Tr.): footnote (1) is printed on p. 80] After that, whenever *Radd al-Ishrak* and *Taqwiyat al-Iman* were mentioned, the same thing was repeated. This may be partly right, but it is not wholly correct: The fact is that *Taqwiyat al-Iman* is not a literal translation of *Radd al-Ishrak*; rather it is a comprehensive explanation, with emendations and additions, of its first chapter. And this first chapter, which is explained in *Taqwiyat al-Iman*, is, even compared with a quarter of *Radd al-Ishrak*,
 
 ::: {.footnotes}
-(1) *Taqwiyat al-Iman*, p. 25 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.); Lucknow edition, pp. 43–42 (1412 AH).
+(1) [(Tr.): belongs to marker (1) on p. 82] *Taqwiyat al-Iman*, p. 25 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.); Lucknow edition, pp. 42–43 (1412 AH).
 
-(2) *Al-Idrak [li-]Takhrij Ahadith Radd al-Ishrak* (included in *Qatf al-Thamar*), pp. 33–32 (Nizami, Kanpur: 1290 AH).
+(2) [(Tr.): belongs to marker (2) on p. 83] *Al-Idrak [li-]Takhrij Ahadith Radd al-Ishrak* (included in *Qatf al-Thamar*), pp. 32–33 (Nizami, Kanpur: 1290 AH).
 :::
 
 
@@ -1822,32 +1824,32 @@ It is widely held that *Taqwiyat al-Iman* is a translation of *Radd al-Ishrak*. 
 
 ...less.
 
-The contents of *Radd al-Ishrak* and *Taqwiyat al-Iman*, and the arrangement of their chapters and narrations, are not letter-for-letter copies of each other either. In places there is complete agreement as far as the order of verses and hadiths is concerned, but in places there is also difference. There are several verses and hadiths in *Taqwiyat al-Iman* that are not mentioned in *Radd al-Ishrak*; and in the verses and narrations common to both there is also some difference of order: they are not entered in *Taqwiyat al-Iman* in the order they have in *Radd al-Ishrak*. In *Radd al-Ishrak* Shah Shahid quotes only the narrations and hadiths. He neither specifies the sura for the verses nor points to the sources of the hadiths; he simply records the name of the last narrator of the hadith and quotes the narration. But when he quotes the same narrations in *Taqwiyat al-Iman*, each narration comes with an explicit statement of where, and under which chapter, the hadith is recorded in *Mishkat* [*al-Masabih*]. Although all these same narrations are in *Radd al-Ishrak* too, *Mishkat* is not mentioned there. The difference in arrangement between the two can be judged from the following extracts. For example, in *Radd al-Ishrak* this narration comes in this way and in these words:
+The contents of *Radd al-Ishrak* and *Taqwiyat al-Iman*, and the arrangement of their chapters and narrations, are not letter-for-letter copies of each other either. In places there is complete agreement as far as the order of verses and hadiths is concerned, but in places there is also difference. There are several verses and hadiths in *Taqwiyat al-Iman* that are not mentioned in *Radd al-Ishrak*; and in the verses and narrations common to both there is also some difference of order: they are not entered in *Taqwiyat al-Iman* in the order they have in *Radd al-Ishrak*. In *Radd al-Ishrak* Shah Shahid quotes only the narrations and hadiths. He neither specifies the sura for the verses nor points to the sources of the hadiths; he simply records the name of the last narrator of the hadith and quotes the narration. But when he quotes the same narrations in *Taqwiyat al-Iman*, each narration comes with an explicit statement of where, and under which chapter, the hadith is recorded in *Mishkat* [*al-Masabih*]. Although all these same narrations are in *Radd al-Ishrak* too, *Mishkat* is not mentioned there. The difference between the two in arrangement can be judged from the following extracts. For example, in *Radd al-Ishrak* this narration comes in this way and in these words:
 
 > ’’عن ابی هریرة رضی الله عنه قال: قال رسول الله صلی الله علیه وسلم ’’قال الله تعالیٰ: أنا أغنی الشرکاء عن الشرك، من عمل عملاً أشرك فیه معی غیری ترکته، وشرکه وأنا منه بریء‘‘
 
-"From Abu Hurayra (Allah be pleased with him), who said: The Messenger of Allah ﷺ said: 'Allah Most High said: I am the most free of all partners from need of a partner. Whoever does a deed in which he associates another with Me, I abandon him and his association, and I am quit of him.'"(2) (Muslim, no. 2985.)
+"From Abu Hurayra (Allah be pleased with him), who said: The Messenger of Allah ﷺ said: 'Allah Most High said: Of all partners, I am the one most free of any need of partnership. Whoever does a deed in which he associates another with Me, I abandon him and his shirk, and I am clear of him.'"(2) [(Tr.): footnote (2) is printed on p. 80] [Sahih Muslim, no. 2985.]
 
 But when this narration came in *Taqwiyat al-Iman*, it carries only the reference that the narration is from *Sahih Muslim*, and also where in *Mishkat* this hadith is quoted:
 
 > ’’أخرج مسلم: عن أبی هریرة رضی الله تعالیٰ عنه، قال: قال رسول الله صلی الله علیه وسلم، قال الله أنا أغنی الشرکاء عن الشرك من عمل عملاً أشرك فیه معی غیری ترکته، وشرکه وأنا منه بریء‘‘. (مشکوۃ: باب الریاء)
 
-"Muslim recorded: From Abu Hurayra (Allah be pleased with him), who said: The Messenger of Allah ﷺ said: Allah said: I am the most free of all partners from need of a partner. Whoever does a deed in which he associates another with Me, I abandon him and his association, and I am quit of him." (*Mishkat*: Bab al-Riya' [Chapter on Ostentation].)
+"Muslim recorded: From Abu Hurayra (Allah be pleased with him), who said: The Messenger of Allah ﷺ said: Allah said: Of all partners, I am the one most free of any need of partnership. Whoever does a deed in which he associates another with Me, I abandon him and his shirk, and I am clear of him." (*Mishkat*: Bab al-Riya' [Chapter on Ostentation].)
 
-**Translation:** "In *Mishkat*, in the Chapter on Ostentation, it is written that Muslim recorded [that] Abu Hurayra narrated that the Messenger of Allah ﷺ said that Allah Most High said:"(1)
+**Translation:** "In *Mishkat*, in the Chapter on Ostentation, it is written that Muslim recorded [that] Abu Hurayra narrated that the Messenger of Allah ﷺ said that Allah Most High said:"(1) [(Tr.): footnote (1) is printed on p. 81]
 
 Moreover, in most copies of *Radd al-Ishrak* there is no preface or introduction. Only in one copy, which is defective at the end,...
 
 ::: {.footnotes}
-(1) *Takmil al-Iman*, p. 1, Matba'-e Ahmadi, under the management of Amujan [?], Delhi: n.d.
+(1) [(Tr.): belongs to marker (1) on p. 84] *Takmil al-Iman*, p. 1, Matba'-e Ahmadi, under the management of Amujan [?], Delhi: n.d.
 :::
 
 
 [p. 83]
 
-...a short introduction to the book is included. This introduction is in the copy held at Nadwat al-Ulama, and Nawab Siddiq Hasan Khan too reproduced this introduction exactly as it is.(2) It explains what the reality of shirk is, in what forms it appears and takes effect, and how many kinds of it there are. In *Taqwiyat al-Iman*, however, there is first an introduction, in which the purpose of writing the book is made clear. After that the first chapter begins. This is a fairly detailed discussion, in which the prevalent forms of shirk, in which Muslims were commonly caught up, and their effects are particularly described. At the end a very brief reference is made to the kinds of shirk. After this, with the explicit statement that this chapter has five sections (*al-Ijtinab 'an al-Ishrak*, *shirk fi al-'ilm*, *shirk fi al-taqarrub*, *shirk fi al-'ibada*, *shirk fi al-'ada* [avoidance of associationism; shirk in knowledge; shirk in acts of drawing near; shirk in worship; shirk in custom]), the preface comes to an end.
+...a short introduction to the book is included. This introduction is in the copy held at Nadwat al-Ulama, and Nawab Siddiq Hasan Khan too reproduced this introduction exactly as it is.(2) [(Tr.): footnote (2) is printed on p. 81] It explains what the reality of shirk is, in what forms it appears and takes effect, and how many kinds of it there are. In *Taqwiyat al-Iman*, however, there is first an introduction, in which the purpose of writing the book is made clear. After that the first chapter begins. This is a fairly detailed discussion, which particularly describes the prevalent forms of shirk in which Muslims were commonly caught up, and their effects. At the end a very brief reference is made to the kinds of shirk. After this, with the explicit statement that this chapter has five sections (*al-Ijtinab 'an al-Ishrak*, *shirk fi al-'ilm*, *shirk fi al-taqarrub*, *shirk fi al-'ibada*, *shirk fi al-'ada* [avoidance of associationism; shirk in knowledge; shirk in acts of drawing near; shirk in worship; shirk in custom]), the preface comes to an end.
 
-In keeping with this arrangement, [the first section] consists of "*al-Fasl al-Awwal fi al-Ijtinab 'an al-Ishrak*" [The first section: on avoiding associationism]; *Radd al-Ishrak* also begins with this same heading. But the points made in the preface of *Taqwiyat al-Iman* find no mention in *Radd al-Ishrak*. In *Taqwiyat al-Iman* every verse and hadith is fully translated and its meanings and lessons are set out in very effective words, and in several places the reality of the innovations and customs spread through society is made clear in the light of the hadiths.
+In keeping with this arrangement, [the chapter then opens with] "*al-Fasl al-Awwal fi al-Ijtinab 'an al-Ishrak*" [The first section: on avoiding associationism]; *Radd al-Ishrak* also begins with this same heading. But the points made in the preface of *Taqwiyat al-Iman* find no mention in *Radd al-Ishrak*. In *Taqwiyat al-Iman* every verse and hadith is fully translated and its meanings and lessons are set out in very effective words, and in several places the reality of the innovations and customs spread through society is made clear in the light of the hadiths.
 
 ### The name *Taqwiyat al-Iman*
 
@@ -1856,11 +1858,11 @@ In my view, the name of this book, *Taqwiyat al-Iman*, is taken from *Takmil al-
 Moreover, Shaykh Abd al-Haqq and Shah Muhammad Ismail also share a common purpose; both works, *Taqwiyat al-Iman* and *Takmil al-Iman*...
 
 ::: {.footnotes}
-(1) *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, pp. 67–57 (Rampur: 1967 CE).
+(1) [(Tr.): belongs to marker (1) on p. 85] *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, pp. 57–67 (Rampur: 1967 CE).
 
-(2) See *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 120 (Lahore: 1979 CE); also *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, Ayyub Qadiri, p. 125 (Lahore, 1988 CE).
+(2) [(Tr.): belongs to marker (2) on p. 85] See *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 120 (Lahore: 1979 CE); also *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, Ayyub Qadiri, p. 125 (Lahore, 1988 CE).
 
-(3) *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, the same page (citing the introduction to *Taqwiyat al-Iman*, ed. Mihr, p. 121 (Ahl-e Hadith Academy, Lahore, 1971 CE)).
+(3) [(Tr.): belongs to marker (3) on p. 85] *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, the same page (citing the introduction to *Taqwiyat al-Iman*, ed. Mihr, p. 121 (Ahl-e Hadith Academy, Lahore, 1971 CE)).
 :::
 
 
@@ -1870,16 +1872,16 @@ Moreover, Shaykh Abd al-Haqq and Shah Muhammad Ismail also share a common purpos
 
 > نوشتم آں را برائے ہر مومن طالب و طالب صادق، و اقتصار کردم دروے بر اثبات مذہب حق و بیان قول صحیح، و تعرض نہ کردم بہ ذکر مذاہب زایغہ، و ایراد اقوال باطلہ و نرفتم براہ بحث و جدال و طریقۂ قیل و قال، و تجرید کردم از دلائل کلامیہ و تدقیقات فلسفیہ، تا طالب را در ورطۂ حیرت و تذبذب نیفگند، و از وصول مقصد و حصول مطلب باز ندارد۔
 
-"I have written it for every Muslim who seeks the truth and for every person whose seeking is sound. I have confined it to setting out the true school and the correct view only. I have paid no attention to false schools or to absurd and false opinions; I have taken neither the road of debate and disputation nor the way of 'it is said' and 'he said'. Rather, I have also avoided theological proofs and philosophical hair-splitting, so as not to throw the reader into bewilderment and conflict, lest, because of rational and theological discussions and irrelevant matters, they be left unable and falling short of reaching the real aim and of fulfilling their purpose."(1)
+"I have written it for every Muslim who seeks the truth and for every person whose seeking is sound. I have confined it to setting out the true school and the correct view only. I have paid no attention to false schools or to absurd and false opinions; I have taken neither the road of debate and disputation nor the way of 'it is said' and 'he said'. Rather, I have also avoided theological proofs and philosophical hair-splitting, so as not to throw the reader into bewilderment and inner conflict, and so that rational and theological discussions and irrelevant matters do not leave him unable to reach the real aim and fulfil his purpose."(1) [(Tr.): footnote (1) is printed on p. 82]
 
-Shah Shahid too is seen to act on this same principle in *Taqwiyat al-Iman*. In *Taqwiyat al-Iman* too he has contented himself with the correct view alone; in it too, disregarding pointless discussions, debate and disputation, irrelevant topics and philosophical subtleties, care has been taken only to establish the true school. This sameness of method indicates that when *Taqwiyat al-Iman* was being written, this book of the Shaykh was probably before Shah Shahid?
+Shah Shahid too is seen to act on this same principle in *Taqwiyat al-Iman*. In *Taqwiyat al-Iman* too he has contented himself with the correct view alone; in it too, disregarding pointless discussions, debate and disputation, irrelevant topics and philosophical subtleties, care has been taken only to establish the true school. This sameness of method indicates that when *Taqwiyat al-Iman* was being written, this book of the Shaykh was probably before Shah Shahid.
 
 ### Different reports of the date of composition of *Taqwiyat al-Iman*
 
 When was *Taqwiyat al-Iman* written? What is its date of composition? This question is most important and calls for attention. Neither *Taqwiyat al-Iman* nor Shah Shahid's other writings and works contain any statement or hint that could give some guidance in this direction. On the basis of various sources, historians and cataloguers have expressed various views. In this connection the greatest acceptance [has been gained by the view of] Maulana Imtiyaz Ali...
 
 ::: {.footnotes}
-(1) *Arwah-e Thalatha*, pp. 81–80 (Thana Bhawan: n.d.).
+(1) [(Tr.): belongs to marker (1) on p. 86] *Arwah-e Thalatha*, pp. 80–81 (Thana Bhawan: n.d.).
 :::
 
 
@@ -2627,7 +2629,7 @@ Maulvi Aziz al-Din Sahib has made a detailed examination of all the objections a
 
 ## Abridgements of *Taqwiyat al-Iman*
 
-On the one hand, the idea of detailed commentaries on *Taqwiyat al-Iman* was a cause of joy for some people; on the other hand, some persons were concerned with producing abridgements and summaries of it. One of these abridgements was made by Aziz Ahmad Siddiqi of Karachi under the title *Armughan-e Arab*, printed in Karachi in 1966 CE. I have not had the opportunity to consult *Armughan-e Arab*, but the other writings and works of Aziz Ahmad Siddiqi that have come before me^(1)^ give the impression of Aziz Ahmad Sahib's self-opinionatedness, of irreligion of the highest degree, indeed of misguidance. He seems to have deviated from the very fundamental principles of religion and the Shari'a: he neither believes in the truthfulness and authority of hadith, nor do the statements of the early generations (salaf) and the opinions of the hadith scholars and the scholars carry any weight in his eyes. Hence it is difficult to rely on this abridgement. Apparently the defect in the compiler's thinking and the corruption of his belief arose after *Armughan-e Arab* was compiled and published; otherwise he would not have taken the trouble of abridging *Taqwiyat al-Iman*.
+On the one hand, the idea of detailed commentaries on *Taqwiyat al-Iman* was a cause of joy for some people; on the other hand, some persons were concerned with producing abridgements and summaries of it. One of these abridgements was made by Aziz Ahmad Siddiqi of Karachi under the title *Armughan-e Arab*, printed in Karachi in 1966 CE. I have not had the opportunity to consult *Armughan-e Arab*, but the other writings and works of Aziz Ahmad Siddiqi that have come before me^(1)^ [(Tr.): footnote (1) is printed on p. 117] give the impression of Aziz Ahmad Sahib's self-opinionatedness, of irreligion of the highest degree, indeed of misguidance. He seems to have deviated from the very fundamental principles of religion and the Shari'a: he neither believes in the truthfulness and authority of hadith, nor do the statements of the early generations (salaf) and the opinions of the hadith scholars and the scholars carry any weight in his eyes. Hence it is difficult to rely on this abridgement. Apparently the defect in the compiler's thinking and the corruption of his belief arose after *Armughan-e Arab* was compiled and published; otherwise he would not have taken the trouble of abridging *Taqwiyat al-Iman*.
 
 ## Translations of *Taqwiyat al-Iman* into Various Languages
 
@@ -2635,30 +2637,24 @@ The message and call of a book of so high a rank, and so illuminating of faith, 
 
 ### Arabic Translations
 
-Although *Taqwiyat al-Iman* was a representative [rendering], explanation and interpretation of an Arabic book, *Radd al-Ishrak* [Refutation of Associationism], because *Radd al-Ishrak* had not been published and sound manuscript copies of it were also rare, the need for an Arabic translation of *Taqwiyat al-Iman* was felt at almost the same time in those circles (the Ahl-e Hadith and the scholars of Deoband) that are attached to Shah Shahid and are devotees and heirs of his method of preaching and reform. Accordingly, the most distinguished scholars of both circles turned their attention to this, and from each of the two circles one translation of *Taqwiyat al-Iman* into Arabic was made.
+Although *Taqwiyat al-Iman* represented, explained and interpreted an Arabic book, *Radd al-Ishrak* [Refutation of Associationism], yet because *Radd al-Ishrak* had not been published and sound manuscript copies of it were also rare, the need for an Arabic translation of *Taqwiyat al-Iman* was felt at almost the same time in those circles (the Ahl-e Hadith and the scholars of Deoband) that are attached to Shah Shahid and are devotees and heirs of his method of preaching and reform. Accordingly, the most distinguished scholars of both circles turned their attention to this, and from each of the two circles one translation of *Taqwiyat al-Iman* into Arabic was made.
 
 ### Translation by Maulana Abd al-Wahid Rahmani, Benares, 1392 AH / 1972 CE
 
-The first translation of *Taqwiyat al-Iman*, which, by the scholars of ...
-
-
-
-
-
-(Tr.) The footnotes printed on this page concern Persian manuscript catalogues and do not fit this page's text; footnote (2) has no marker here. The footnote printed at the foot of PDF p. 123 (printed p. 117), "For example, *Aziz al-Hadith*", fits the marker (1) on this page (Aziz Ahmad Siddiqi's other writings). These two catalogue footnotes probably belong to the section on Persian translations two pages later.
+The first translation of *Taqwiyat al-Iman*, the one that speaks for the scholars of ...
 
 ::: {.footnotes}
-(1) *Fihrist-e Mushtarak-e Nuskhaha-e Khatti-e Farsi-e Pakistan* [Union Catalogue of Persian Manuscripts in Pakistan], compiled by Ahmad Munzawi, pp. 1067/1068, vol. 2 (Islamabad: 1405 AH / 1984 CE).
+(1) [(Tr.): belongs to marker (1) on p. 121] *Fihrist-e Mushtarak-e Nuskhaha-e Khatti-e Farsi-e Pakistan* [Union Catalogue of Persian Manuscripts in Pakistan], compiled by Ahmad Munzawi [printed "Fanzawi"], pp. 1067/1068, vol. 2 (Islamabad: 1405 AH / 1984 CE).
 
-(2) *Fihrist-e Nuskhaha-e Khatti-e Farsi* [Catalogue of Persian Manuscripts], under the auspices of the Markaz-e Tahqiqat-e Farsi dar Hind [Centre for Persian Research in India], p. 138 (Delhi, 1986 CE).
+(2) [(Tr.): belongs to marker (2) on p. 121] *Fihrist-e Nuskhaha-e Khatti-e Farsi* [Catalogue of Persian Manuscripts], under the auspices of the Markaz-e Tahqiqat-e Farsi dar Hind [Centre for Persian Research in India], p. 138 (Delhi, 1986 CE).
 :::
 
 
 [p. 120]
 
-... represents the Ahl-e Hadith, was made by Maulana Abd al-Wahid Rahmani. Maulana Sa'id Ahmad Sahib Akbarabadi, reviewing it, wrote:
+... of the Ahl-e Hadith, was made by Maulana Abd al-Wahid Rahmani. Maulana Sa'id Ahmad Sahib Akbarabadi, reviewing it, wrote:
 
-> "*Taqwiyat al-Iman*, [translated by] Maulana Abd al-Wahid Rahmani Sahib; small format; Jami'a Salafiyya, Benares. The translation is easy, fluent and flowing. At the beginning there is an introduction from the pen of Maulana Muqtada Hasan al-Azhari, which gives an account of the life of Hazrat Shahid and of the social conditions of the Muslims of that time."^(1)^
+> "*Taqwiyat al-Iman*, [translated by] Maulana Abd al-Wahid Rahmani Sahib; small format; Jami'a Salafiyya, Benares. The translation is easy, fluent and flowing. At the beginning there is an introduction from the pen of Maulana Muqtada Hasan al-Azhari, which gives an account of the life of Hazrat Shahid and of the social conditions of the Muslims of that time."^(1)^ [(Tr.): footnote (1) is printed on p. 118]
 
 As is evident from the wording of the review quoted above, this translation runs to 70 small-format pages, and its first edition was published by Jami'a Salafiyya, Benares, in 1392 AH / 1972 CE.
 
@@ -2667,11 +2663,6 @@ The second translation was made by Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi.
 ### 3. Persian Translation
 
 At least one translation of *Taqwiyat al-Iman* has also been made into Persian. Three copies of this translation exist in different libraries of Pakistan, but on none of the three is the translator's name written. This translation opens with a Persian *masnavi* [poem in rhyming couplets] consisting of sixty verses, which [gives] in order the contents of *Taqwiyat al-Iman* ...
-
-::: {.footnotes}
-(1) [No footnote is printed on this page.] (Tr.) The footnote printed at the foot of PDF p. 124 (printed p. 118), "Monthly *Burhan*, Delhi, January 1973 CE, p. 69", fits this marker (Sa'id Ahmad Akbarabadi's review).
-:::
-
 
 [p. 121]
 
@@ -2692,22 +2683,16 @@ and the [prose] text ends [sic] thus:
 
 Janab Ahmad Munzawi has described three copies of this translation. One copy is in the Kutub Khana Sirajiyya, Khanqah Ahmadiyya, Musa Zai Sharif, Dera Ismail Khan. This copy is written in *shikasta nasta'liq* and runs to 98 pages; it seems to be the oldest of the copies being described.
 
-Two copies are in the Ganj Bakhsh Library, Islamabad, of which the first runs to 130 pages and the second to 143 pages. But on none of the three copies, as with the translator's name, are the scribe's name, the date of copying and so on recorded.^(1)^
+Two copies are in the Ganj Bakhsh Library, Islamabad, of which the first runs to 130 pages and the second to 143 pages. But on none of the three copies are the scribe's name, the date of copying and so on recorded, any more than the translator's name.^(1)^ [(Tr.): footnote (1) is printed on p. 119]
 
 ### Correction of an Erroneous Report Concerning the Persian Translation
 
-In the catalogue of Persian manuscripts of Nadwat al-Ulama, Lucknow, a book is entered under the title *Taqwiyat al-Iman Farsi* in such a way as if it were a Persian translation of *Taqwiyat al-Iman*.^(2)^ But this entry is not correct. The book mentioned at this place is not a translation of *Taqwiyat al-Iman*; rather, it is a collection of the two fatwas which, after the death of Shah Muhammad Ismail, the scholars of Calcutta [issued] concerning *Taqwiyat al-Iman* ...
-
-
-
-
-
-(Tr.) The two footnotes printed on this page (on a Gujarati translation and on *Hidayat al-Mustafid*) do not fit this page's markers. The footnotes printed at the foot of PDF p. 125 (printed p. 119) fit them: (1) *Fihrist-e Mushtarak-e Nuskhaha-e Khatti-e Farsi-e Pakistan*, compiled by Ahmad Munzawi, vol. 2, pp. 1067/1068 (for the three copies), and (2) *Fihrist-e Nuskhaha-e Khatti-e Farsi*, Markaz-e Tahqiqat-e Farsi dar Hind, p. 138 (for the Nadwa catalogue entry). The footnotes printed here probably belong to PDF p. 129.
+In the catalogue of Persian manuscripts of Nadwat al-Ulama, Lucknow, a book is entered under the title *Taqwiyat al-Iman Farsi* in such a way as if it were a Persian translation of *Taqwiyat al-Iman*.^(2)^ [(Tr.): footnote (2) is printed on p. 119] But this entry is not correct. The book mentioned at this place is not a translation of *Taqwiyat al-Iman*; rather, it is a collection of the two fatwas which, after the death of Shah Muhammad Ismail, the scholars of Calcutta [issued] concerning *Taqwiyat al-Iman* ...
 
 ::: {.footnotes}
-(1) Maulana Ghulam Muhammad was a distinguished and celebrated student of Maulana Ahmad Hasan Kanpuri and had taken bay'a with Hazrat Haji Imdad Allah (Allah have mercy on him). He died suddenly on Friday, 12 Rabi al-Thani 1334 AH / 17 March 1916 CE, at the age of 53. Hazrat Mufti Kifayat Allah Shahjahanpuri Dihlawi, in *Atyab al-Qatarat*, has listed the names of 24 works and translations of Maulana Ghulam Muhammad (Allah have mercy on him), calling it a short list of his works, and after the list he has also written "etc., etc.", from which one gathers that the complete list of the Maulana's translations and works must be quite long. In any case, this list includes "a Gujarati translation of *Taqwiyat al-Iman*". For further information about the Maulana, please refer to: *Atyab al-Qatarat* (a biographical account of some accomplished people of Gujarat, composed 1337 AH), pp. 20–22, included in *al-Jawahir al-Zawahir*, the translation of *al-Basa'ir fi Tazkir al-'Ashair*, by Maulana Mufti Abd al-Hayy Kafletwi, translated by Maulana Ashiq Ilahi Mirathi (Rander, 1389 AH).
+(1) [(Tr.): belongs to marker (1) on p. 123] Maulana Ghulam Muhammad was a distinguished and celebrated student of Maulana Ahmad Hasan Kanpuri and had taken bay'a with Hazrat Haji Imdad Allah (Allah have mercy on him). He died suddenly on Friday, 12 Rabi al-Thani 1334 AH / 17 March 1916 CE, at the age of 53. Hazrat Mufti Kifayat Allah Shahjahanpuri Dihlawi, in *Atyab al-Qatarat*, has listed the names of 24 works and translations of Maulana Ghulam Muhammad (Allah have mercy on him), calling it a short list of his works, and after the list he has also written "etc., etc.", from which one gathers that the complete list of the Maulana's translations and works must be quite long. In any case, this list includes "a Gujarati translation of *Taqwiyat al-Iman*". For further information about the Maulana, please refer to: *Atyab al-Qatarat* (a biographical account of some accomplished people of Gujarat, composed 1337 AH), pp. 20–22, included in *al-Jawahir al-Zawahir*, the translation of *al-Basa'ir fi Tazkir al-'Ashair*, by Maulana Mufti Abd al-Hayy Kafletwi, translated by Maulana Ashiq Ilahi Mirathi (Rander, 1389 AH).
 
-(2) Introduction to *Hidayat al-Mustafid*, the Urdu translation of *Fath al-Majid* (commentary on *Kitab al-Tawhid* of Shaykh Muhammad ibn Abd al-Wahhab Najdi), translated by Ata Allah Saqib, introduction by Pir Badi al-Din Rashidi Sindhi, p. 98, vol. 1 (first edition, Lahore, 1396 AH).
+(2) [(Tr.): belongs to marker (2) on p. 124] Introduction to *Hidayat al-Mustafid*, the Urdu translation of *Fath al-Majid* (commentary on *Kitab al-Tawhid* of Shaykh Muhammad ibn Abd al-Wahhab Najdi), translated by Ata Allah Saqib, introduction by Pir Badi al-Din Rashidi Sindhi, p. 98, vol. 1 (first edition, Lahore, 1396 AH).
 :::
 
 
@@ -2717,20 +2702,16 @@ In the catalogue of Persian manuscripts of Nadwat al-Ulama, Lucknow, a book is e
 
 > "*Taqwiyat al-Iman* accords with the belief of the Ahl al-Sunna wa al-Jama'a and with the books of the early scholars, and all its contents are supported by proofs from the verses of the Noble Quran and the noble hadiths. No content of this book belittles or insults the prophets (peace be upon them) or the saints (awliya'); rather, it sets out with irrefutable proofs the oneness of Allah Most High, glorious is His majesty, the majesty of His station, and that no created being is His equal. Nor does any passage of this book indicate a denial of intercession (shafa'a); on the contrary, a detailed account of intercession by [Allah's] permission is set down in this book, and this statement of it accords with the very clear noble verses and the statements of the scholars of Quranic exegesis."
 
-[Side heading set into the quotation:]
-
-### *Takmila-e Taqwiyat al-Iman*, *Tazkir al-Ikhwan*, and Its Author Maulana Muhammad Sultan Shahabadi
-
 Both these fatwas were published at that time by different presses. The detailed fatwa was printed by the Matba'-e Sultan al-Akhbar; the name of the other press is not given in this treatise.
 
 Probably because of the relevance of these discussions to *Taqwiyat al-Iman*, the compiler of the catalogue of manuscripts of the library of Dar al-Ulum Nadwat al-Ulama, Lucknow, was misled into thinking that this is a translation of *Taqwiyat al-Iman*; but this information is not correct. In fact this treatise contains only the Persian text of the two fatwas mentioned. It has nothing to do with a translation of *Taqwiyat al-Iman*. The cataloguer has not written the name of the scribe and copyist of this manuscript, but this copy was transcribed by Maulana Ahmad Hasan Qannauji, the elder brother of Nawab Siddiq Hasan Khan; his signature is recorded on one of the margins:
 
+[Boxed side heading, printed inside the quotation above; (Tr.): it belongs to the section on *Tazkir al-Ikhwan* that begins in the last paragraph of p. 124]
 
-
-(Tr.) No footnote marker is visible in this page's body. The boxed side heading and this footnote appear to belong to text two pages later (PDF p. 130), following the displacement pattern of this part of the issue.
+### *Takmila-e Taqwiyat al-Iman*, *Tazkir al-Ikhwan*, and Its Author Maulana Muhammad Sultan Shahabadi
 
 ::: {.footnotes}
-(1) See, for example, *Jama'at-e Mujahidin*, Ghulam Rasul Mihr, p. 117 (Ghulam Ali and Sons, Lahore, n.d.).
+(1) [(Tr.): belongs to marker (1) on p. 124] See, for example, *Jama'at-e Mujahidin*, Ghulam Rasul Mihr, p. 117 (Ghulam Ali and Sons, Lahore, n.d.).
 :::
 
 
@@ -2746,32 +2727,24 @@ Besides Arabic and Persian, I have partial knowledge of translations into Englis
 
 ### Gujarati Translation
 
-Maulana Ghulam Muhammad Bhanja Randeri was an eminent scholar, preacher and author of Gujarat. The Maulana was expert in a number of national and international languages, and he had devoted all this ability to the service of religion, from which the people of Gujarat benefited extraordinarily. The Maulana translated the most important religious and scholarly books from various languages into Gujarati and had them published. Among these books is *Taqwiyat al-Iman* as well; this translation was published long ago.^(1)^
+Maulana Ghulam Muhammad Bhanja Randeri was an eminent scholar, preacher and author of Gujarat. The Maulana was expert in a number of national and international languages, and he had devoted all this ability to the service of religion, from which the people of Gujarat benefited extraordinarily. The Maulana translated the most important religious and scholarly books from various languages into Gujarati and had them published. Among these books is *Taqwiyat al-Iman* as well; this translation was published long ago.^(1)^ [(Tr.): footnote (1) is printed on p. 121]
 
 ### Sindhi Translation
 
 The well-known scholar and man of letters of the Sindhi language, Maulana Din Muhammad Wafa'i (d. 1329 AH [sic]), translated *Taqwiyat al-Iman* into Sindhi. From the extraordinary command the Maulana had over Sindhi, and the respect he enjoyed among the scholars of Sind, one can gauge what quality this translation must have had. Pir Badi al-Din Rashidi Sahib has briefly mentioned this translation ...
 
-
-
-
-
-
-
-(Tr.) Only marker (1) appears in this page's body. It is matched by the footnote printed at the foot of PDF p. 127 (printed p. 121), on Maulana Ghulam Muhammad and his Gujarati translation. The three footnotes printed here (on Muhammad Sultan Shahabadi, *Tazkira-e Shahid*, and Abd al-Jabbar Khan) belong to the following pages (*Tazkir al-Ikhwan* section; cf. the side heading on PDF p. 128).
-
 ::: {.footnotes}
-(1) Maulana Muhammad Sultan is usually described as Shahjahanpuri. The reason for this is that Shahabad, the Maulana's home town, was formerly attached to Shahjahanpur district and is now included in Hardoi district. If the present affiliation is considered, the suffix Shahjahanpuri is not correct. It is correct to write Shahabadi without reference to Shahjahanpur or Hardoi. It is surprising that no introduction to Maulana Muhammad Sultan is included in the well-known printed histories of Shahjahanpur.
+(1) [(Tr.): belongs to marker (1) on p. 125] Maulana Muhammad Sultan is usually described as Shahjahanpuri. The reason for this is that Shahabad, the Maulana's home town, was formerly attached to Shahjahanpur district and is now included in Hardoi district. If the present affiliation is considered, the suffix Shahjahanpuri is not correct. It is correct to write Shahabadi without reference to Shahjahanpur or Hardoi. It is surprising that no introduction to Maulana Muhammad Sultan is included in the well-known printed histories of Shahjahanpur.
 
-(2) *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 358 (Lahore, 1983 CE).
+(2) [(Tr.): belongs to marker (2) on p. 125] *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 358 (Lahore, 1983 CE).
 
-(3) Mufti Wali Allah Farrukhabadi, author of *Tarikh-e Farrukhabad*, had met him. The Mufti Sahib has written that Maulana Abd al-Jabbar Khan came to Farrukhabad several times and was from a family of learning and accomplishment. *Ahd-e Bangash ki Siyasi, Ilmi aur Saqafati Tarikh* [The Political, Scholarly and Cultural History of the Bangash Period] (translation of *Tarikh-e Farrukhabad*), edited by Muhammad Ayyub Qadiri, p. 333 (Karachi, 1965 CE). In *Nuzhat al-Khawatir* there is a very brief account of, indeed only an allusion to, Maulana Abd al-Jabbar, p. 237, vol. 7 (Hyderabad, 1378 AH).
+(3) [(Tr.): belongs to marker (3) on p. 125] Mufti Wali Allah Farrukhabadi, author of *Tarikh-e Farrukhabad*, had met him. The Mufti Sahib has written that Maulana Abd al-Jabbar Khan came to Farrukhabad several times and was from a family of learning and accomplishment. *Ahd-e Bangash ki Siyasi, Ilmi aur Saqafati Tarikh* [The Political, Scholarly and Cultural History of the Bangash Period] (translation of *Tarikh-e Farrukhabad*), edited by Muhammad Ayyub Qadiri, p. 333 (Karachi, 1965 CE). In *Nuzhat al-Khawatir* there is a very brief account of, indeed only an allusion to, Maulana Abd al-Jabbar, p. 237, vol. 7 (Hyderabad, 1378 AH).
 :::
 
 
 [p. 124]
 
-...^(2)^
+...^(2)^ [(Tr.): footnote (2) is printed on p. 121]
 
 ### Hindi Translations
 
@@ -2779,26 +2752,16 @@ At least three translations of *Taqwiyat al-Iman* have been made into Hindi.
 
 ### English Translations
 
-In English, Mir Shahamat Ali's translation of *Taqwiyat al-Iman* has gained considerable fame. It was first printed in the Journal of the Asiatic Society ("Asiatic ki Society Journal"), and later, in 1854 CE, it was published in book form for the first time. A number of discerning scholars have made use of it and cited it.^(1)^ This translation was also printed in Lahore about thirty years ago; probably an edition also came out later, and it has also been published in Delhi. Besides this old translation, a new translation has also been published.
+In English, Mir Shahamat Ali's translation of *Taqwiyat al-Iman* has gained considerable fame. It was first printed in the journal of the Asiatic Society [printed "Asiatic ki Society Jarnal"], and later, in 1854 CE, it was published in book form for the first time. A number of discerning scholars have made use of it and cited it.^(1)^ [(Tr.): footnote (1) is printed on p. 122] This translation was also printed in Lahore about thirty years ago; probably an edition also came out later, and it has also been published in Delhi. Besides this old translation, a new translation has also been published.
 
 This is a very brief and incomplete account of the translations of *Taqwiyat al-Iman* into various languages. Besides these, translations have been made and printed in a number of other international and regional languages, several of which are in the present writer's possession. An introduction to all of them will, God willing, be included in the book edition of this writing. Even from the brief introduction to the copies and translations mentioned above, the fact is plainly evident that the field of *Taqwiyat al-Iman*'s usefulness was extremely wide, and that the influence of its teachings spread very, very far, and in such a way that no other book in Urdu has been granted so wide a reach.
 
 Hazrat Shah Muhammad Ismail had arranged his momentous work "*Radd al-Ishrak*" in two chapters. The first was on the reality of tawhid, its protection and safeguarding, and the evil of shirk and avoiding it. The second chapter dealt with care in following the Sunna and with shunning and guarding against innovations. The author himself had compiled a comprehensive commentary on the first chapter, with necessary alterations and additions, under the name *Taqwiyat al-Iman*; but the author did not turn his attention to commenting on and translating the second chapter. People were aware of the need for its translation and explanation, yet during Shah Muhammad Ismail's lifetime no one else took up the pen for it, [thinking] that perhaps the author himself would write a commentary on it too, which would be something else altogether. But that occasion did not come: in 1246 AH Shah Muhammad Ismail was martyred and vindicated in the battle of Balakot and went into the presence of the Originator of the heavens and the earth, and this work remained exactly as it was. Then one of Shah Shahid's associates, Maulana ...
 
-
-
-
-
-
-
-(Tr.) The footnotes printed on this page ("(1 to 4)" and "(5)") appear not to fit its text: there is no marker (5) here, and marker (1) (on Mir Shahamat Ali's English translation) is better matched by the footnote printed on PDF p. 128: *Jama'at-e Mujahidin*, Ghulam Rasul Mihr, p. 117. Following the displacement pattern of this part of the issue, the notes printed here probably belong to PDF p. 132.
-
 ::: {.footnotes}
-(1) *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], Professor Muhammad Ayyub Qadiri, p. 364 (Lahore, 1988 CE). [Printed as note "(1 to 4)".]
+(1) [(Tr.): belongs to markers (1)–(4) on p. 126] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], Professor Muhammad Ayyub Qadiri, p. 364 (Lahore, 1988 CE). [Printed as note "(1 to 4)".]
 
-(2) [No footnote (2) is printed on this page.] (Tr.) This marker fits the footnote printed as (2) at the foot of PDF p. 127 (printed p. 121): Introduction to *Hidayat al-Mustafid*, the Urdu translation of *Fath al-Majid*, introduction by Pir Badi al-Din Rashidi Sindhi, p. 98, vol. 1 (first edition, Lahore, 1396 AH).
-
-(5) Preface to *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, first page (Matba'-e Munshi Nawal Kishor, Lucknow: 1309 AH / 1892 CE).
+(5) [(Tr.): belongs to marker (5) on p. 126] Preface to *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, first page (Matba'-e Munshi Nawal Kishor, Lucknow: 1309 AH / 1892 CE).
 :::
 
 

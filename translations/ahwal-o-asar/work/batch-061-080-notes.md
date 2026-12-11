@@ -50,13 +50,13 @@
   - p. 61 fn (1) ("Ahmad without mim") → marker on p. 62.
   - p. 63 fn (1) (hadith "ma ana 'alayhi wa-ashabi") → marker on p. 65.
   - p. 67 fn (1) (Shams ed. / al-Idrak) → marker on p. 68 ("al-Idrak"); p. 67 fn (2) (Faridi) → marker (2) on p. 69 (verses).
-  - p. 70 fn (1) (109 malfuzi values) → marker on "ازاں" in table on p. 71.
-  - p. 71 fn (1) (Shahid Nuhi) → refers to method C on p. 71, no marker found; p. 71 fn (2) (Arshi on Hakim Ghulam Muhyi al-Din's library) → marker (2) on p. 73.
-  - p. 72 fn (1) (Faridi *Tazkira* p. 35) is printed with marker after 1213; probably also the note for marker (1) on p. 73 (seal). p. 72 fn (2) (Nadwa catalogue) unanchored.
-  - p. 73 fn (1) (Nadwa copies) → marker (2) on p. 74; p. 73 fns (2)–(4) (Shams pp. 4–5) → markers (2)–(4) on p. 75.
-  - p. 74 fn "(1-2-3)" and p. 75 fns "(1-2)", (3)–(5) belong to pages after the batch (Faruqi discussion, PDF 081+).
-  - p. 58 fn (1) (*Tazkira* p. 270, Sahitya Akademi 1968) has no visible marker; [verifier] its marker is on p. 59 (see above), the invented marker on p. 58 was removed.
-- Chronogram arithmetic (pp. 70–72): printed errors noted in p077.md (طرفہ 289 vs 294; total 1615 vs computed 1612; بقول printed 38 for 138).
+  - p. 70 fn (1) (109 malfuzi values) → marker (1) on "ازاں" in table on p. 71.
+  - p. 71 fn (1) (Shahid Nuhi, "this last aspect", method C) → marker (1) after the final sum 1213 on p. 72 (verified 071–080). p. 71 fn (2) (Arshi on Hakim Ghulam Muhyi al-Din's library) → marker (2) on p. 73.
+  - p. 72 fn (1) (Faridi *Tazkira* p. 35) → marker (1) on p. 73 at the end of Faridi's quotation (seal 1243). p. 72 fn (2) (Nadwa catalogue) → marker (2) on p. 74 ("two copies").
+  - p. 73 fn (1) (author leafed through the Nadwa copies) → marker (1) on p. 74 (end of second Nadwa copy); p. 73 fns (2)–(4) (Shams pp. 4–5) → markers (2)–(4) on p. 75.
+  - p. 74 fn "(1-2-3)" → p. 76 first markers (1)–(3); p. 75 fn "(1-2)" → p. 76 second series (1)–(2); p. 75 fns (3)–(5) → p. 77 markers (3)–(5).
+- p. 58 fn (1) (*Tazkira* p. 270, Sahitya Akademi 1968) has no visible marker; [verifier] its marker is on p. 59 (see above), the invented marker on p. 58 was removed.
+- Chronogram arithmetic (pp. 70–72), re-checked in verification: printed word-value errors on p. 72 are طرفہ 289 (=294), حدیث 524 (=522), بقول 38 (=138), کردم 364 (=264); all row totals (1294, 1615, 821, 915, 1104), differences and 1213 are correct. Explained in a (Tr.) note on p. 72.
 - Tables of abjad values reproduced as Markdown tables in both sections.
 - *Radd al-Ishrak* and *Taqwiyat al-Iman* were glossed at p. 64; the article begins before p. 61, so remove the gloss if they were glossed earlier in the article.
 

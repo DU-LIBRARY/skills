@@ -16,7 +16,7 @@
 | مولانا محمد حنیف بھوجیانی | Maulana Muhammad Hanif Bhojiani |
 | ہفت روزہ اہل حدیث امرتسر | the weekly *Ahl-e Hadith*, Amritsar |
 | مکتبہ سلفیہ لاہور | Maktaba Salafiyya, Lahore |
-| تنبیہ الغالین عن طریق سیّد المرسلین | *Tanbih al-Ghalin 'an Tariq Sayyid al-Mursalin* (see p. 123 note: maybe تنبیہ الضالین) |
+| تنبیہ الغالین عن طریق سیّد المرسلین | *Tanbih al-Ghalin 'an Tariq Sayyid al-Mursalin* (print confirmed الغالین in verification; its footnote on p. 121 speaks of تنبیہ الضالین) |
 | توقیت الایقان فی شرح تقویۃ الایمان | *Tauqit al-Iqan fi Sharh Taqwiyat al-Iman* |
 | مولانا عبدالقہار بن عبدالجبار | Maulana Abd al-Qahhar ibn Abd al-Jabbar |
 | مولانا کرامت علی جونپوری | Maulana Karamat Ali Jaunpuri |
@@ -75,7 +75,7 @@
 
 ## 2. Structural notes for the next reader
 
-- **Footnotes and boxed side headings are displaced by two printed pages throughout this batch.** The footnotes printed at the foot of PDF page N belong to the markers on PDF page N+2. Verified repeatedly: p121's notes → p123's markers; p122 → p124; p123 → p125; p124 → p126; p125 → p127; p127 → p129; p129 → p131; p130 → p132; p131 → p133; p132 → p134; p133 → p135; p134 → p136; p136 → p138; p137 → p139. Boxed side headings likewise: the *Akmal al-Bayan* box on p122 heads the text on p124; the "2. Nadwi translation" box on p124 heads p126; the *Tazkir al-Ikhwan*/Muhammad Sultan box on p128 belongs to p130–131; the *Rashid al-Mu'minin* box on p131 to p133–134. Each page file transcribes what is printed where it is printed; the English footnotes say which printed note fits each marker (Tr.). An editor assembling the final text should re-key footnotes to their correct pages.
+- **Footnotes and boxed side headings are displaced by two printed pages throughout this batch.** The footnotes printed at the foot of PDF page N belong to the markers on PDF page N+2. Verified repeatedly: p121's notes → p123's markers; p122 → p124; p123 → p125; p124 → p126; p125 → p127; p127 → p129 (note 1) and p130 (note 2, whose marker closes a sentence begun on p129); p128 → p130; p129 → p131; p130 → p132; p131 → p133; p132 → p134; p133 → p135; p134 → p136; p136 → p138; p137 → p139. Boxed side headings likewise: the *Akmal al-Bayan* box on p122 heads the text on p124; the "2. Nadwi translation" box on p124 heads p126; the *Tazkir al-Ikhwan*/Muhammad Sultan box on p128 belongs to p130–131; the *Rashid al-Mu'minin* box on p131 to p133–134. Each page file transcribes what is printed where it is printed; the English footnotes say which printed note fits each marker (Tr.). An editor assembling the final text should re-key footnotes to their correct pages.
   - By the same pattern, any markers on PDF p. 121–122 would be served by footnotes printed on PDF p. 119–120 (previous batch), but p. 121–122 show no visible markers. PDF p. 128 and p. 137 also show no markers although footnotes are printed on them. PDF p. 138 and p. 139 print no footnotes, so nothing spills into p. 140–141.
 - PDF p. 123 (printed 117): section "Commentaries on *Taqwiyat al-Iman*" begins (three commentaries: *Tanbih al-Ghalin*, *Tauqit al-Iqan*, *Akmal al-Bayan* on p124).
 - PDF p. 125 (printed 119): sections "Abridgements of *Taqwiyat al-Iman*", "Translations into various languages", "Arabic translations" begin. Arabic: (1) Rahmani p125–126, (2) Nadwi p126; (3) Persian p126–128; Gujarati, Sindhi p129; Hindi, English p130.
@@ -87,11 +87,7 @@
 
 ## 3. Pages with uncertain readings
 
-- p121: footnote year ۱۳۳۴ (or ۱۳۳۲); ۱۲۰۱ھ partly obscured.
-- p122: placement of side heading.
-- p123: heading title "تنبیہ الغالین" vs "تنبیہ الضالین".
-- p124: ۱۳۴۸ھ (third/fourth digit partly obscured).
-- p125: compiler's name read "منزوی".
+- p121–p130: verified in work/verify-121-130.md (dates ۱۳۳۴, ۱۲۰۱, ۱۳۴۸, ۱۳۲۹ confirmed as printed; heading confirmed الغالین; p125 compiler printed فنزوی).
 - p127: Persian verse "وار بند" (translation tentative); "اختتام" printed where an opening seems meant; page counts 130/143.
 - p129: Din Muhammad Wafa'i death date printed "۱۳۲۹ھ" (generally 1369 AH).
 - p131: "اسلوبی عقائد" (perhaps misprint for "اسلامی").
