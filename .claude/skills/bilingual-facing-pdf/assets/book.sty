@@ -1,0 +1,213 @@
+% ---------------------------------------------------------------
+%  book.sty — شرح قصيدة أبي إسحاق الإلبيري, Arabic|Thai facing layout
+%
+%  Every output page is twice the width of a source page: the original
+%  page is dropped in unaltered on one half, the Thai translation of
+%  that same page is typeset on the other. Compile with XeLaTeX.
+% ---------------------------------------------------------------
+\ProvidesPackage{book}[2026/09/02 Arabic-Thai facing-page style]
+
+% Page geometry and the running head come from bookmeta.tex, which init.sh
+% generates from the source PDF. Output = 2x the source width, same height.
+\newlength{\halfw}   \newlength{\pageh}
+\providecommand{\srcW}{481.92bp}
+\providecommand{\srcH}{680.4bp}
+\providecommand{\srcpdf}{work/source-fixed.pdf}
+\providecommand{\runhead}{}
+\providecommand{\pglabel}{p.}
+\InputIfFileExists{bookmeta.tex}{}{}
+\setlength{\halfw}{\srcW}
+\setlength{\pageh}{\srcH}
+
+\RequirePackage{geometry}
+\geometry{paperwidth=\dimexpr2\srcW\relax, paperheight=\srcH,
+          left=0pt, right=0pt, top=0pt, bottom=0pt,
+          nohead, nofoot, ignoreall}
+% geometry rounds the MediaBox; pin it back to exactly 2x the source page so
+% the included page lands pixel-exact on its half.
+\AtBeginDocument{%
+  \pdfpagewidth=\dimexpr2\halfw\relax  \pdfpageheight=\pageh
+  \paperwidth=\dimexpr2\halfw\relax    \paperheight=\pageh
+  \textwidth=\dimexpr2\halfw\relax     \textheight=\pageh
+  \hoffset=-1in \voffset=-1in \oddsidemargin=0pt \evensidemargin=0pt \topmargin=0pt}
+
+\RequirePackage{xcolor}
+\definecolor{inkblue}{HTML}{1F3A5F}
+\definecolor{hdpink}{HTML}{C2185B}   % matches the source book's headings
+\definecolor{rulegold}{HTML}{9A7B4F}
+\definecolor{softgray}{HTML}{6B6B6B}
+\definecolor{divider}{HTML}{D8D2C6}
+\definecolor{baytbg}{HTML}{F7F4ED}
+\definecolor{quranbg}{HTML}{F4F1E8}
+
+% --- every non-bidi package MUST load before polyglossia/bidi ---
+\RequirePackage{graphicx}
+\RequirePackage{enumitem}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=inkblue, urlcolor=inkblue,
+            pdfencoding=unicode, bookmarksnumbered=true}
+
+% --- fonts + languages last (bidi must be the final package) ---
+\RequirePackage{fontspec}
+\RequirePackage{polyglossia}
+\setmainlanguage{thai}
+\setotherlanguage{arabic}
+
+\defaultfontfeatures{Path=./fonts/}
+\setmainfont{Sarabun}[Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]
+\newfontfamily\thaisemi{Sarabun}[Extension=.ttf, UprightFont=*-SemiBold, BoldFont=*-Bold]
+\newfontfamily\arabicfont{Amiri}[Extension=.ttf, UprightFont=*-Regular,
+                                 BoldFont=*-Bold, Script=Arabic, Scale=1.16]
+\newfontfamily\quranfont{AmiriQuran}[Extension=.ttf, UprightFont=*,
+                                     Script=Arabic, Scale=1.20]
+
+% Thai line breaking (ICU) — and never let LaTeX hyphenate it.
+\XeTeXlinebreaklocale "th"
+\XeTeXlinebreakskip=0pt plus 0.4pt minus 0.05pt
+\hyphenpenalty=10000  \exhyphenpenalty=10000
+\righthyphenmin=62    \lefthyphenmin=62
+\tolerance=3000       \emergencystretch=2em
+
+\setlength{\topskip}{0pt}
+\setlength{\parfillskip}{0pt plus 1fil}
+\linespread{1.30}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0.30em}
+\pagestyle{empty}
+
+% ---------------- inline helpers ----------------
+\newcommand{\ar}[1]{\textarabic{#1}}
+\newcommand{\arq}[1]{\textarabic{{\quranfont #1}}}
+\newcommand{\saw}{\textarabic{\char"FDFA}}
+\newcommand{\as}{\textarabic{عَلَيْهِ السَّلَامُ}}
+\newcommand{\ra}{\textarabic{رَضِيَ اللهُ عَنْهُ}}
+\newcommand{\rah}{\textarabic{رَحِمَهُ اللهُ}}
+
+% \hd{thai}{arabic} — section heading, pink as in the source
+\newcommand{\hd}[2]{\par\vspace{0.55em}%
+  {\thaisemi\color{hdpink}\large #1\ \ \textarabic{\small #2}}\par\vspace{0.15em}}
+
+% \qawl{arabic}{thai} — a lemma of the poem the shaykh is commenting on
+\newcommand{\qawl}[2]{\par\vspace{0.30em}\noindent
+  {\color{inkblue}\textarabic{#1}}\ \ {\thaisemi #2}\par}
+
+% \bayt{n}{arabic line}{thai} — one line of the qasida, numbered as in the source.
+% Kept compact: the Arabic is set right beside it on the facing half, so this
+% is an anchor for the eye, not a second setting of the poem.
+\newcommand{\bayt}[3]{\par\vspace{0.22em}%
+  \noindent\begin{tcolorbox}[colback=baytbg, colframe=rulegold, boxrule=0pt,
+      leftrule=1.8pt, arc=1pt, left=0.7em, right=0.5em, top=0.35ex, bottom=0.35ex,
+      boxsep=0pt, before skip=0.25em, after skip=0.25em, width=\linewidth]
+    {\color{rulegold}\footnotesize #1}\hspace{0.4em}{\small\textarabic{#2}}\par
+    \vspace{1pt}#3
+  \end{tcolorbox}\vspace{0.05em}}
+
+% \qr{arabic}{thai}{ref} — Qur'anic verse
+\newcommand{\qr}[3]{\par\vspace{0.35em}%
+  \noindent\begin{tcolorbox}[colback=quranbg, colframe=rulegold, boxrule=0.5pt,
+      arc=1.5pt, left=0.7em, right=0.7em, top=0.5ex, bottom=0.5ex, boxsep=0pt, before skip=0.25em, after skip=0.25em,
+      width=\linewidth]
+    {\centering\arq{#1}\par}\vspace{3pt}
+    {\small #2\ {\color{softgray}(#3)}\par}
+  \end{tcolorbox}\vspace{0.2em}}
+
+% \athar{arabic}{thai} — a quoted saying of a scholar: Arabic kept, Thai beside it
+\newcommand{\athar}[2]{\par\vspace{0.22em}\noindent
+  \begin{tcolorbox}[colback=white, colframe=divider, boxrule=0pt, leftrule=1.5pt,
+      arc=0pt, left=0.8em, right=0.3em, top=0.35ex, bottom=0.35ex, boxsep=0pt, before skip=0.25em, after skip=0.25em, width=\linewidth]
+    {\small\textarabic{#1}}\par\vspace{2pt}{\small #2}
+  \end{tcolorbox}\vspace{0.15em}}
+
+% \tl{...} — the big title block on a title page
+\newcommand{\tl}[1]{\par\vspace{0.4em}{\thaisemi\LARGE\color{inkblue}#1}\par\vspace{0.4em}}
+
+% ---------------- footnotes of the Thai column ----------------
+% The source book's footnotes are translated and set at the foot of the
+% Thai half, keeping the original numbering.
+\newcommand{\notes}[1]{\par\vfill{\footnotesize\color{softgray}%
+  \setlength{\parskip}{0.15em}\linespread{1.15}\selectfont
+  \noindent\textcolor{divider}{\rule{0.34\linewidth}{0.5pt}}\par\vspace{3pt}#1}}
+\newcommand{\note}[2]{\par\noindent\makebox[1.5em][l]{(#1)}\ignorespaces #2\par}
+
+% ---------------- the facing page ----------------
+% \srcleft / \srcright choose which half carries the original scan.
+\newif\ifsrcisleft \srcisleftfalse
+\newcommand{\srcleft}{\srcislefttrue}
+\newcommand{\srcright}{\srcisleftfalse}
+
+\newlength{\thaipad}  \setlength{\thaipad}{30pt}
+\newlength{\thaitop}  \setlength{\thaitop}{24pt}
+\newlength{\thaiw}
+\newlength{\thaih}
+
+\newcommand{\srchalf}[1]{%
+  \begin{minipage}[b][\pageh][t]{\halfw}%
+    \vspace{0pt}\includegraphics[page=#1,width=\halfw]{\srcpdf}%
+  \end{minipage}}
+
+\newsavebox{\bodybox}
+\newlength{\bodyh}
+\newlength{\bodyht}
+
+% Measure the body at a given size in a natural-height box (\vfill collapses
+% to nothing there, so this is the true content height).
+\newcommand{\measurebody}[2]{%
+  \sbox{\bodybox}{\begin{minipage}[t]{\thaiw}#1%
+    \setlength{\parskip}{0.30em}\setlength{\parindent}{1.5em}#2\end{minipage}}%
+  \setlength{\bodyht}{\dimexpr\ht\bodybox+\dp\bodybox\relax}}
+
+% A fixed-height minipage does NOT warn when its content overruns -- it just
+% spills off the page silently. So measure first, step the body down a size
+% until it fits, and shout in the log if even the smallest size overflows.
+% Each step tightens the leading as well as the size -- dropping the point size
+% alone barely helps a page that is mostly boxes and long paragraphs.
+\newcommand{\fitA}{\normalsize\linespread{1.30}\selectfont}
+\newcommand{\fitB}{\small\linespread{1.16}\selectfont}
+\newcommand{\fitC}{\footnotesize\linespread{1.06}\selectfont}
+
+\newcommand{\autofit}[2]{%
+  \let\bodysize\fitA
+  \measurebody{\fitA}{#2}%
+  \ifdim\bodyht>\bodyh
+    \let\bodysize\fitB        \measurebody{\fitB}{#2}%
+    \ifdim\bodyht>\bodyh
+      \let\bodysize\fitC \measurebody{\fitC}{#2}%
+      \ifdim\bodyht>\bodyh
+        \PackageWarning{book}{PAGE #1 OVERFLOWS: \the\bodyht\space > \the\bodyh\space
+                              even at footnotesize -- shorten the translation}%
+      \else\PackageInfo{book}{page #1 set at footnotesize}\fi
+    \else\PackageInfo{book}{page #1 set at small}\fi
+  \fi
+  \begin{minipage}[t][\bodyh][t]{\thaiw}%
+    \bodysize\setlength{\parskip}{0.30em}\setlength{\parindent}{1.5em}#2%
+  \end{minipage}}
+
+\newcommand{\thaihalf}[2]{%
+  \setlength{\thaiw}{\dimexpr\halfw-2\thaipad\relax}%
+  \setlength{\thaih}{\dimexpr\pageh-30pt\relax}%
+  \setlength{\bodyh}{\dimexpr\thaih-\thaitop-30pt\relax}%
+  \begin{minipage}[b][\pageh][t]{\halfw}%
+    \vspace{0pt}\hspace*{\thaipad}%
+    \begin{minipage}[t][\thaih][t]{\thaiw}%
+      \vspace{\thaitop}%
+      {\footnotesize\color{softgray}\pglabel~#1\hfill
+       \textarabic{\footnotesize\runhead}}\par
+      \vspace{2pt}\textcolor{divider}{\rule{\linewidth}{0.5pt}}\par
+      \vspace{8pt}%
+      \autofit{#1}{#2}%
+    \end{minipage}%
+  \end{minipage}}
+
+% \bipage{N}{thai body} — one spread: source page N + its translation
+\newcommand{\bipage}[2]{%
+  \clearpage\thispagestyle{empty}%
+  \begingroup
+  \setlength{\parskip}{0pt}\setlength{\parindent}{0pt}\topskip=0pt\relax
+  \noindent%
+  \ifsrcisleft
+    \srchalf{#1}\llap{\textcolor{divider}{\rule{0.5pt}{\pageh}}}\thaihalf{#1}{#2}%
+  \else
+    \thaihalf{#1}{#2}\llap{\textcolor{divider}{\rule{0.5pt}{\pageh}}}\srchalf{#1}%
+  \fi
+  \par\endgroup}
