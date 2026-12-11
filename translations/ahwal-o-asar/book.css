@@ -1,0 +1,146 @@
+/* Book typesetting for the English translation (WeasyPrint). */
+
+@page {
+  size: 160mm 240mm;
+  margin: 20mm 17mm 22mm 20mm;
+  @footnote { border-top: 0.4pt solid #9a9a9a; padding-top: 4pt; margin-top: 8pt; max-height: 55%; }
+  @bottom-center { content: counter(page); font: 8.5pt 'EB Garamond', serif; color: #444; }
+}
+@page :left {
+  margin-left: 17mm; margin-right: 20mm;
+  @top-center { content: string(journal, first-except); font: italic 8.5pt 'EB Garamond', serif;
+                color: #666; letter-spacing: 0.02em; }
+}
+@page :right {
+  @top-center { content: string(chapter, first-except); font: italic 8.5pt 'EB Garamond', serif;
+                color: #666; letter-spacing: 0.02em; }
+}
+@page :first { @bottom-center { content: none; } @top-center { content: none; } }
+@page front { @top-center { content: none; } }
+
+html { font-family: 'EB Garamond', 'Noto Serif', serif; font-size: 11pt; line-height: 1.42;
+       color: #1b1b1b; font-variant-numeric: oldstyle-nums; font-kerning: normal; }
+body { margin: 0; }
+p { margin: 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; text-indent: 1.3em; }
+h2 + p, h3 + p, h4 + p, .pm-line + p, blockquote + p, table + p, .editorial + p, ul + p, ol + p,
+hr + p, section > p:first-child, .fnonly + p { text-indent: 0; }
+em { font-style: italic; }
+strong, b { font-weight: 700; }
+
+/* Chapters */
+h2 {
+  string-set: chapter attr(data-short), journal "Ahwal o Athar · Issue 20–21";
+  bookmark-label: attr(data-title);
+  break-before: page;
+  font: 500 17pt/1.22 'EB Garamond', serif;
+  text-align: center; color: #10263d;
+  margin: 18mm 6mm 10mm; hyphens: none; break-after: avoid;
+}
+h2::after { content: ""; display: block; width: 18mm; margin: 6mm auto 0; border-top: 0.6pt solid #a08a5a; }
+h3 {
+  font: 700 11.5pt/1.3 'EB Garamond', serif; color: #10263d;
+  margin: 13pt 0 5pt; text-align: left; hyphens: none; break-after: avoid;
+}
+h4 { font: italic 11pt/1.3 'EB Garamond', serif; margin: 10pt 0 4pt; break-after: avoid; }
+h2 .pm, h3 .pm { font-weight: 400; }
+
+/* Original-page markers */
+.pm {
+  font: 6.3pt 'Noto Sans', sans-serif; color: #8d7a52; letter-spacing: 0.03em;
+  white-space: nowrap; text-indent: 0; vertical-align: 0.15em;
+  padding: 0 0.18em 0 0.15em; font-variant-numeric: lining-nums;
+}
+.pm::before { content: "‹"; } .pm::after { content: "›"; }
+.pm-line { text-indent: 0; text-align: left; margin: 6pt 0 0; line-height: 1; }
+
+/* Footnotes */
+.fn {
+  float: footnote; footnote-display: block;
+  font: 8.6pt/1.3 'EB Garamond', serif; color: #222; text-align: justify; hyphens: auto;
+  text-indent: 0; direction: ltr; unicode-bidi: isolate; font-style: normal; font-weight: normal;
+  margin-bottom: 2pt; display: block;
+}
+.fn::footnote-call {
+  content: attr(data-label); font: 7pt 'EB Garamond', serif; vertical-align: super; line-height: 0;
+  font-variant-numeric: lining-nums; padding-left: 0.05em;
+}
+.fn.nocall::footnote-call { content: none; }
+.fn::footnote-marker {
+  content: "(" attr(data-label) ") "; font-weight: 600; font-variant-numeric: lining-nums;
+}
+.fn.trn::footnote-marker { color: #7a6233; }
+sup.ref { font-size: 7pt; line-height: 0; font-variant-numeric: lining-nums; }
+
+/* Quotations and right-to-left text */
+blockquote { margin: 7pt 1.4em; }
+blockquote p { text-indent: 0; }
+.nastaliq, .naskh { direction: rtl; text-align: center; text-indent: 0; hyphens: none; color: #111; }
+.nastaliq { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif; font-size: 11pt; line-height: 2.35; }
+.naskh { font-family: 'Amiri', 'Noto Naskh Arabic', serif; font-size: 13pt; line-height: 1.75; }
+p.nastaliq, p.naskh { margin: 4pt 0; }
+td.nastaliq, td.naskh, th.nastaliq, th.naskh { text-align: right; }
+
+.editorial { text-indent: 0; text-align: center; font-style: italic; color: #6a6a6a; font-size: 9.5pt;
+             margin: 5pt 0; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 10pt; font-size: 9pt; line-height: 1.3;
+        font-variant-numeric: lining-nums; }
+thead { display: table-header-group; }
+th { font-weight: 600; text-align: left; border-bottom: 0.6pt solid #555; padding: 3pt 4pt; }
+td { border-bottom: 0.3pt solid #cfcfcf; padding: 2.5pt 4pt; vertical-align: top; text-align: left; }
+td p, th p { text-indent: 0; text-align: left; }
+tr { break-inside: avoid; }
+
+ul, ol { margin: 5pt 0 7pt 1.2em; padding: 0; }
+ul { list-style: none; }
+ul > li { position: relative; }
+ul > li::before { content: "•"; position: absolute; left: -0.9em; color: #8d7a52; font-family: 'Noto Serif', serif; }
+li { margin: 0 0 2pt; text-align: justify; hyphens: auto; }
+li p { text-indent: 0; }
+hr { border: none; text-align: center; margin: 8pt 0; }
+hr::after { content: "⁂"; color: #8d7a52; }
+
+/* Title page */
+.titlepage { text-align: center; height: 196mm; position: relative; break-after: page; }
+.titlepage p { text-indent: 0; text-align: center; }
+.tp-kicker { font: 8.5pt/1.4 'EB Garamond', serif; letter-spacing: 0.12em; text-transform: uppercase;
+             color: #6b5a35; margin-top: 4mm !important; }
+.tp-urdu { font: 30pt/2.2 'Noto Nastaliq Urdu', serif; color: #10263d; margin: 12mm 0 0 !important; }
+.tp-title { font: 500 30pt/1.1 'EB Garamond', serif; color: #10263d; margin: 2mm 0 3mm; letter-spacing: 0.02em; }
+.tp-issue { font: italic 12pt 'EB Garamond', serif; color: #333; }
+.tp-rule { width: 30mm; margin: 9mm auto; border-top: 0.6pt solid #a08a5a; }
+.tp-special-label { font: 8.5pt 'EB Garamond', serif; letter-spacing: 0.16em; text-transform: uppercase;
+                    color: #6b5a35; margin-bottom: 3mm !important; }
+.tp-special { font: 14pt/1.35 'EB Garamond', serif; color: #1b1b1b; padding: 0 6mm; hyphens: none; }
+.tp-by { font: italic 10pt 'EB Garamond', serif; color: #555; }
+.tp-name { font: 500 13pt 'EB Garamond', serif; letter-spacing: 0.03em; margin-top: 1mm !important; }
+.tp-foot { position: absolute; bottom: 0; left: 0; right: 0; font-size: 9.5pt; color: #444; }
+.tp-foot p { margin-bottom: 4mm; }
+.tp-tr { font-style: italic; color: #6b5a35; }
+
+/* Contents */
+.contents h2, .front h2 { break-before: page; }
+.contents, .front { page: front; }
+.toc { list-style: none; margin: 0; padding: 0; }
+.toc li { margin: 0 0 5pt; text-align: left; hyphens: none;
+          line-height: 1.3; }
+.toc a { color: inherit; text-decoration: none; }
+.toc a::after { content: leader(". ") target-counter(attr(href), page);
+                font-variant-numeric: lining-nums; }
+h2.nobook { bookmark-level: none; }
+.front h2 { string-set: chapter "Translator’s Note", journal ""; }
+.contents h2 { string-set: journal ""; }
+.front ul { margin-left: 1.1em; }
+.front li { margin-bottom: 4pt; }
+.front p + p { text-indent: 1.3em; }
+.front p strong:only-child { display: block; margin-top: 8pt; }
+
+a { color: inherit; text-decoration: none; }
+
+h3.num { text-align: center; font-weight: 400; margin-top: 16pt; }
+table.toc-table td:first-child, table.toc-table th:first-child { width: 9%; }
+table.toc-table td:last-child, table.toc-table th:last-child { width: 10%; text-align: right; }
+table.rtl-table td, table.rtl-table th { text-align: center; }
+table.rtl-table th.nastaliq, table.rtl-table th.naskh { font-weight: 400; }
+.toc li::before { content: none; }

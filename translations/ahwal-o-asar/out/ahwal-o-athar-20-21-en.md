@@ -99,7 +99,7 @@ As my age advances, my weakness too is increasing rapidly, and so are my illness
 
 > اللهم احيني ماعلمت الحياة خيرالي وتوفني اذا علمت الوفاة خيرالي
 
-"O Allah, keep me alive as long as You know life to be good for me, and take me when You know death to be good for me."^(Tr.1)^
+"O Allah, keep me alive as long as You know life to be good for me, and take me when You know death to be good for me."[^p8-1]
 
 Despite this, I have a few wishes, one of which is that this book you are writing should be completed in my lifetime. A part of it arrived only yesterday. I have not yet been able to have it read out to me, so I read it myself, and this has brought new life to the hope that, God willing, you will soon complete the book. May Allah Most High make it so.
 
@@ -115,10 +115,7 @@ For example, from your letters about Hazrat Shahid and *Taqwiyat al-Iman* I came
 
 Reading your articles fills my heart with immense joy and happiness, and I feel a wish to offer you a gift. You are probably aware of the saying of Hazrat Thanawi (may Allah illuminate his resting place) about the three kinds of hospitality, in which Hazrat said that the first-ranking hospitality is to offer it in the form of cash, provided there is informality and the relationship is sincere. It is my habit to offer some cash hospitality in this way to certain close relatives and friends of mine, and I have adopted the same practice with regard to you
 
-::: {.footnotes}
-(Tr.1) This wording is part of a longer supplication the Prophet ﷺ used to make, narrated by Ammar ibn Yasir (Allah be pleased with him): al-Nasa'i, *al-Sunan*, nos. 1305–1306 (graded hasan by Zubair Ali Za'i, sahih by al-Albani), which begins "O Allah, by Your knowledge of the unseen and Your power over creation". The Maulana quotes it without attribution.
-:::
-
+[^p8-1]: (Tr.) This wording is part of a longer supplication the Prophet ﷺ used to make, narrated by Ammar ibn Yasir (Allah be pleased with him): al-Nasa'i, *al-Sunan*, nos. 1305–1306 (graded hasan by Zubair Ali Za'i, sahih by al-Albani), which begins "O Allah, by Your knowledge of the unseen and Your power over creation". The Maulana quotes it without attribution.
 
 [p. 9]
 
@@ -136,12 +133,9 @@ The customary greeting of peace to your respected father (may his shadow endure)
 
 And peace be upon you, and the mercy of Allah and His blessings.
 Muhammad Manzur Nomani, may Allah pardon him, Lucknow
-25 January 1992 CE [29 Jumada al-Thaniya 1413 AH]^(Tr.1)^
+25 January 1992 CE [29 Jumada al-Thaniya 1413 AH][^p9-1]
 
-::: {.footnotes}
-(Tr.1) The two dates printed here do not correspond: 25 January 1992 fell in Rajab 1412 AH (consistent with the letter's mention of a letter received on 16 Rajab), whereas 29 Jumada al-Thaniya 1413 AH fell in December 1992.
-:::
-
+[^p9-1]: (Tr.) The two dates printed here do not correspond: 25 January 1992 fell in Rajab 1412 AH (consistent with the letter's mention of a letter received on 16 Rajab), whereas 29 Jumada al-Thaniya 1413 AH fell in December 1992.
 
 [p. alif]
 
@@ -258,7 +252,7 @@ Muhammad Manzur Nomani, may Allah pardon him, Lucknow
 | No. | Contents | Page |
 |---|---|---|
 | | (k) Under the supervision of Maulana Muhammad Yahya Kandhlawi: before 1334 AH | 110 |
-| | (m)^(Tr.1)^ Under the supervision of Muhyi al-Din Qasuri: 1341 AH | 110 |
+| | (m)[^phe-1] Under the supervision of Muhyi al-Din Qasuri: 1341 AH | 110 |
 | | (n) Edited by Maulana Muhammad Junagarhi: 1353 AH | 110 |
 | | (o) A copy following the copy written in 1244 AH, Karachi; undated | 111 |
 | | (p) Copy, Lucknow: 1412 AH | 112 |
@@ -283,10 +277,7 @@ Muhammad Manzur Nomani, may Allah pardon him, Lucknow
 | 81 | The mistaken attribution of *Rashid al-Muminin* to Maulana Rashid al-Din, and the reason for it | 125 |
 | 82 | Ayyub Qadiri Sahib's mistaken information about *Rashid al-Muminin* | 127 |
 
-::: {.footnotes}
-(Tr.1) The English letters follow the Abjad order of the Urdu list letter for letter. The original skips ﴿ل﴾ (lam), the letter after ﴿ک﴾, so there is no item (l) here.
-:::
-
+[^phe-1]: (Tr.) The English letters follow the Abjad order of the Urdu list letter for letter. The original skips ﴿ل﴾ (lam), the letter after ﴿ک﴾, so there is no item (l) here.
 
 [p. waw]
 
@@ -356,7 +347,7 @@ the demand and call for the book still continue as before. It is therefore true 
 
 > وذلك فضل الله يوتيه من يشاء.
 
-"And that is the bounty of Allah; He gives it to whom He wills."^(Tr.1)^
+"And that is the bounty of Allah; He gives it to whom He wills."[^p12-1]
 
 In reality *Taqwiyat al-Iman* is in itself not a book but a movement. Before the matchless genius who wrote this book set out with its message, he had already had the good fortune of becoming the representative and spokesman of another, most effective and revolutionary, movement of faith. This was the movement that has affected the Muslim community of the subcontinent, present-day India and Pakistan and the surrounding regions, its ideas and thought, its religious seminaries, its circles of reform, exhortation and spiritual purification, its politics and its eminent personalities, and its communal and religious pride, with a force and a lightning speed for which there is no parallel in the Islamic history of the subcontinent.
 
@@ -366,10 +357,7 @@ Everywhere a wind was blowing: of performing religious obligations, of keeping t
 
 Although this atmosphere was general, there were also, as always happens, some people who disagreed with this movement, and who regarded the revolution brought about by this movement as an obstacle and a serious hindrance in the way of teaching and spreading their own ideas. These individuals therefore made a feeble attempt to take up a position against this movement, and especially against the teachings and call of Shah Muhammad Ismail. Although this caused some slight, temporary stir in the religious milieu of Delhi, this
 
-::: {.footnotes}
-(Tr.1) The words echo the Quranic phrase ذلك فضل الله يؤتيه من يشاء (al-Ma'ida 5:54; al-Hadid 57:21; al-Jumu'a 62:4); the author adds an initial "و" (and).
-:::
-
+[^p12-1]: (Tr.) The words echo the Quranic phrase ذلك فضل الله يؤتيه من يشاء (al-Ma'ida 5:54; al-Hadid 57:21; al-Jumu'a 62:4); the author adds an initial "و" (and).
 
 [p. 13]
 
@@ -389,14 +377,11 @@ The warp and weft of this conspiracy had probably already been prepared at the t
 
 A few days before Shah Muhammad Ismail's final departure from Delhi, some scholars of Delhi put questions on various subjects, in the Jami Masjid of Delhi, to Maulana Abd al-Hayy Budhanawi, the renowned companion of Hazrat Sayyid Ahmad and Shah Muhammad Ismail, and held a debate on certain views of the scholars associated with "the movement of Hazrat Sayyid Ahmad Shahid". Maulana Abd al-Hayy gave his answers to them. Admittedly, this question-and-answer session harmed the objectors themselves, and the number of their party and supporters began steadily to decline, as Maulana Zayd Abu al-Hasan Faruqi has quoted on the authority of Shah Makhsus Allah:
 
-> "Up to this assembly (the debate held at the Jami Masjid, Delhi) everyone was on our side; then, hearing their lies, the weaker men gradually began to turn away."^(1)^
+> "Up to this assembly (the debate held at the Jami Masjid, Delhi) everyone was on our side; then, hearing their lies, the weaker men gradually began to turn away."[^p14-1]
 
 But this gave those who believed in "divide and rule" the opportunity they had been seeking for years. They resolved to use this difference of view and opinion to accomplish their own reprehensible aims
 
-::: {.footnotes}
-(1) See: *Maulana Ismail Dihlawi aur Taqwiyat al-Iman* [Maulana Ismail of Delhi and *Taqwiyat al-Iman*], p. 10, by Maulana Zayd Abu al-Hasan Faruqi (Delhi: 1984 CE / 1404 AH). But the attribution of these words to Shah Makhsus Allah is not correct. What is the standing of this extract, and of the reports and writings attributed to Shah Makhsus Allah in this connection? This will be discussed in the following pages, God willing.
-:::
-
+[^p14-1]: See: *Maulana Ismail Dihlawi aur Taqwiyat al-Iman* [Maulana Ismail of Delhi and *Taqwiyat al-Iman*], p. 10, by Maulana Zayd Abu al-Hasan Faruqi (Delhi: 1984 CE / 1404 AH). But the attribution of these words to Shah Makhsus Allah is not correct. What is the standing of this extract, and of the reports and writings attributed to Shah Makhsus Allah in this connection? This will be discussed in the following pages, God willing.
 
 [p. 15]
 
@@ -421,21 +406,14 @@ During this debate and disputation, refutation and research, which has been carr
 [p. 17]
 came up; and, taking these very topics and themes as their basis, hundreds of books and pamphlets and thousands of fatwas were compiled by the opponents of Shah Muhammad Ismail (and by his supporters as well). Yet despite this most prolonged debate and disputation, and despite years upon years spent in refuting and contradicting one another, there was one hundred per cent agreement among all on one point: that *Taqwiyat al-Iman* is the work of Shah Muhammad Ismail (Allah have mercy on him).
 
-As far as the present writer knows, from the time copies and manuscripts of *Taqwiyat al-Iman* became widespread until 1349 AH (that is, for one hundred and sixteen years^(1)^), probably not a single person wrote that the attribution of *Taqwiyat al-Iman* to Shah Ismail is incorrect, or that it is doubtful for such-and-such a reason. For the first time, in 1349 AH, Hakim Abd al-Shakur Mirzapuri, who was not an opponent of Shah Muhammad Ismail but rather a supporter, put forward this strange piece of research and novel idea: first, that *Taqwiyat al-Iman* is not the work of Shah Ismail Shahid at all; and second, that even if its attribution to the Shah Sahib were correct, there are so many differences in the text of its various printings, and it has been altered to such an extent, that its connection with the Shah Sahib has become doubtful.^(2)^ Clearly this idea of the Hakim Sahib was devoid of learning and research, contrary to the unbroken (mutawatir) reports, and in conflict with the historical facts. For this reason Hakim Abd al-Shakur's opinion was neither considered worthy of attention by those attached to the teachings of Shah Ismail, the scholars of Deoband and the Ahl-e Hadith, nor did it influence or win the agreement of Shah Ismail's adversaries. Although not a single person had agreed with this opinion of Hakim Abd al-Shakur, after the publication of this writing two other distinguished persons also expressed doubts about the attribution of *Taqwiyat al-Iman* to Shah Ismail Shahid. But, with full acknowledgement of the standing and rank of these gentlemen, the present writer has not the slightest hesitation in saying that their opinion too is hardly worth attention, and that it too rests on baseless reports and conjectures, just as Hakim Abd al-Shakur's writing does. The details will come in their proper place, God willing.
+As far as the present writer knows, from the time copies and manuscripts of *Taqwiyat al-Iman* became widespread until 1349 AH (that is, for one hundred and sixteen years[^p17-1]), probably not a single person wrote that the attribution of *Taqwiyat al-Iman* to Shah Ismail is incorrect, or that it is doubtful for such-and-such a reason. For the first time, in 1349 AH, Hakim Abd al-Shakur Mirzapuri, who was not an opponent of Shah Muhammad Ismail but rather a supporter, put forward this strange piece of research and novel idea: first, that *Taqwiyat al-Iman* is not the work of Shah Ismail Shahid at all; and second, that even if its attribution to the Shah Sahib were correct, there are so many differences in the text of its various printings, and it has been altered to such an extent, that its connection with the Shah Sahib has become doubtful.[^p17-2] Clearly this idea of the Hakim Sahib was devoid of learning and research, contrary to the unbroken (mutawatir) reports, and in conflict with the historical facts. For this reason Hakim Abd al-Shakur's opinion was neither considered worthy of attention by those attached to the teachings of Shah Ismail, the scholars of Deoband and the Ahl-e Hadith, nor did it influence or win the agreement of Shah Ismail's adversaries. Although not a single person had agreed with this opinion of Hakim Abd al-Shakur, after the publication of this writing two other distinguished persons also expressed doubts about the attribution of *Taqwiyat al-Iman* to Shah Ismail Shahid. But, with full acknowledgement of the standing and rank of these gentlemen, the present writer has not the slightest hesitation in saying that their opinion too is hardly worth attention, and that it too rests on baseless reports and conjectures, just as Hakim Abd al-Shakur's writing does. The details will come in their proper place, God willing.
 
+[^p17-1]: *Taqwiyat al-Iman* was compiled at some time before Ramadan al-Mubarak 1233 AH; from that time to 1349 AH is one hundred and sixteen years.
 
+[^p17-2]: See: *Al-Tahqiq al-Jadid ala Tasanif al-Shahid*, by Hakim Abd al-Shakur Mirzapuri (composed January 1931 CE, Shaban 1349 AH), first edition, Matba-e Majidi, Kanpur, undated.
+Hafiz Aziz al-Din Sahib Moradabadi wrote a reply under the title *Mitraq al-Hadid ala Sahib al-Tahqiq al-Jadid*, which was first published under the auspices of Idara-e Akhbar-e Muhammadi, Delhi, at Jayyid Barqi Press, Delhi, in Jumada al-Akhira 1351 AH (October 1932 [CE]).[^p17-tr1]
 
-
-Hafiz Aziz al-Din Sahib Moradabadi wrote a reply under the title *Mitraq al-Hadid ala Sahib al-Tahqiq al-Jadid*, which was first published under the auspices of Idara-e Akhbar-e Muhammadi, Delhi, at Jayyid Barqi Press, Delhi, in Jumada al-Akhira 1351 AH (October 1932 [CE]).^(Tr.1)^
-
-::: {.footnotes}
-(1) *Taqwiyat al-Iman* was compiled at some time before Ramadan al-Mubarak 1233 AH; from that time to 1349 AH is one hundred and sixteen years.
-
-(2) See: *Al-Tahqiq al-Jadid ala Tasanif al-Shahid*, by Hakim Abd al-Shakur Mirzapuri (composed January 1931 CE, Shaban 1349 AH), first edition, Matba-e Majidi, Kanpur, undated.
-
-(Tr.1) Printed "1932 AH" (with the Hijri sign ھ); the year is Gregorian. Jumada al-Akhira 1351 AH began on about 2 October 1932 CE.
-:::
-
+[^p17-tr1]: (Tr.) Printed "1932 AH" (with the Hijri sign ھ); the year is Gregorian. Jumada al-Akhira 1351 AH began on about 2 October 1932 CE.
 
 [p. 18]
 For the past few years, the adversaries of the call to follow the Sunna and of the teachings of the scholars of the family of Shah Wali Allah have begun to organise themselves anew. Along with this, a fresh campaign has begun against *Taqwiyat al-Iman* and the message of Shah Muhammad Ismail Shahid, under which an attempt is being made to carry forward, with some new additions, this baseless claim of Hakim Abd al-Shakur and of the two gentlemen mentioned above. Now, however, abandoning their old manner of criticism and polemical debate and the former disputatious style of writing, these same old points and worn-out arguments are being presented in new clothing and a new manner, and it is being said that:
@@ -483,31 +461,28 @@ copies of *Taqwiyat al-Iman*. Until, after a study and collation of this kind, t
 
 ## The Sequence of Events in This Dispute and Its Essential Dates, at a Glance
 
-Before studying the following pages, it is necessary to arrange and record the most important events and dates directly related to *Taqwiyat al-Iman* and the debates around it, so that while reading the coming pages a summary of the whole account, in its correct order of events, may be before the reader at a glance, and so that it may be consulted when going into the details of the various discussions and pieces of information and matching them up. Since some of the dates of most of the events relating to *Taqwiyat al-Iman* are recorded in commonly available books quite wrongly and contrary to fact, some readers may doubt the accuracy of the dates of a few of the events recorded here. It must therefore be stated that the present writer has consulted various sources and tried to reach the actual facts and their correct dates. In one or two places, however, further sources and the most reliable information are still being sought. Even so, what has been recorded has been taken from the most authoritative sources discovered so far, and, to the best of my knowledge and conviction, I have no doubt of its factual accuracy. As for references and sources, a detailed account of them has deliberately not been given here for fear of needless length. In brief, it will be appropriate to state that the correct dates relating to Hazrat Shah Wali Allah (Allah have mercy on him), his sons and his family have been taken by the present writer from an article of his own;^(1)^ the dates relating to Sayyid Ahmad Shahid (Allah have mercy on him) and his movement have been taken from the books of Chaudhri Ghulam Rasul Mehr and Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi;^(2)^ the reliable sources for, and research on, all the remaining dates will come, God willing, each in its proper place.
+Before studying the following pages, it is necessary to arrange and record the most important events and dates directly related to *Taqwiyat al-Iman* and the debates around it, so that while reading the coming pages a summary of the whole account, in its correct order of events, may be before the reader at a glance, and so that it may be consulted when going into the details of the various discussions and pieces of information and matching them up. Since some of the dates of most of the events relating to *Taqwiyat al-Iman* are recorded in commonly available books quite wrongly and contrary to fact, some readers may doubt the accuracy of the dates of a few of the events recorded here. It must therefore be stated that the present writer has consulted various sources and tried to reach the actual facts and their correct dates. In one or two places, however, further sources and the most reliable information are still being sought. Even so, what has been recorded has been taken from the most authoritative sources discovered so far, and, to the best of my knowledge and conviction, I have no doubt of its factual accuracy. As for references and sources, a detailed account of them has deliberately not been given here for fear of needless length. In brief, it will be appropriate to state that the correct dates relating to Hazrat Shah Wali Allah (Allah have mercy on him), his sons and his family have been taken by the present writer from an article of his own;[^p21-1] the dates relating to Sayyid Ahmad Shahid (Allah have mercy on him) and his movement have been taken from the books of Chaudhri Ghulam Rasul Mehr and Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi;[^p21-2] the reliable sources for, and research on, all the remaining dates will come, God willing, each in its proper place.
 
 > واللّٰہ الموفق وھو حسبي ونعم الوکیل.
 
 Allah is the One who grants success; He is sufficient for me, and how excellent a Guardian is He.
 
-::: {.footnotes}
-(1) "Shah Wali Allah ke Ajdad-e Girami aur Akhlaf-e Kiram: Sahih Nasab-nama ki Justuju; Shah Wali Allah ki Zaujat-e Muhtaramat, (Shah Sahib ki) Aulad ki Tafsil aur un ki Sahih Tarikh-ha-e Wiladat o Wafat" [The noble ancestors and honoured descendants of Shah Wali Allah: the search for a correct genealogy; the respected wives of Shah Wali Allah; details of (the Shah Sahib's) children and their correct dates of birth and death]. (Quarterly *Fikr o Nazar*, Islamabad, issue for Shawwal–Dhu al-Hijja 1407 AH / July–September 1987 CE, pp. 93 to 146.)
+[^p21-1]: "Shah Wali Allah ke Ajdad-e Girami aur Akhlaf-e Kiram: Sahih Nasab-nama ki Justuju; Shah Wali Allah ki Zaujat-e Muhtaramat, (Shah Sahib ki) Aulad ki Tafsil aur un ki Sahih Tarikh-ha-e Wiladat o Wafat" [The noble ancestors and honoured descendants of Shah Wali Allah: the search for a correct genealogy; the respected wives of Shah Wali Allah; details of (the Shah Sahib's) children and their correct dates of birth and death]. (Quarterly *Fikr o Nazar*, Islamabad, issue for Shawwal–Dhu al-Hijja 1407 AH / July–September 1987 CE, pp. 93 to 146.)
 
-(2) *Sayyid Ahmad Shahid* (Allah have mercy on him) (first edition, Lahore); *Sirat-e Sayyid Ahmad Shahid* (Allah have mercy on him), two volumes (Lucknow, 1397 AH, sixth edition).
-:::
-
+[^p21-2]: *Sayyid Ahmad Shahid* (Allah have mercy on him) (first edition, Lahore); *Sirat-e Sayyid Ahmad Shahid* (Allah have mercy on him), two volumes (Lucknow, 1397 AH, sixth edition).
 
 [p. 22]
 ### The sequence of events is as follows:
 
 | No. | Event | Date |
 |---|---|---|
-| (1) | Birth of Shah Muhammad Ismail son of Shah Abd al-Ghani, son of Hazrat Shah Wali Allah. | (12 Rabi al-Thani 1193 AH / 29 April 1779 CE)^(Tr.1)^ |
+| (1) | Birth of Shah Muhammad Ismail son of Shah Abd al-Ghani, son of Hazrat Shah Wali Allah. | (12 Rabi al-Thani 1193 AH / 29 April 1779 CE)[^p22-tr1] |
 | (2) | Death of Shah Abd al-Ghani son of Shah Wali Allah. | (16 Rajab 1203 AH / 12 April 1789 CE) |
-| (3) | Sayyid Ahmad Shahid's first visit to Shah Abd al-Aziz and his bay'a (oath of allegiance) to the Shah Sahib. | 1217 AH or 1218, corresponding to 1803 CE^(Tr.2)^ |
+| (3) | Sayyid Ahmad Shahid's first visit to Shah Abd al-Aziz and his bay'a (oath of allegiance) to the Shah Sahib. | 1217 AH or 1218, corresponding to 1803 CE[^p22-tr2] |
 | (4) | Composition of *Radd al-Ishrak* [Refutation of Associationism] by Shah Muhammad Ismail. | 1213 AH, corresponding to 1798–99 CE |
 | (5) | Shah Muhammad Ismail's bay'a to Sayyid Ahmad Shahid. | At some time in 1227 AH / 1812 CE |
 | (6) | *Tanwir al-Aynayn fi Raf' al-Yadayn*, a work of Shah Muhammad Ismail. | At some time before 1230 AH / 1815 CE |
-| (7) | Death of Hazrat Shah Abd al-Qadir (Allah have mercy on him). | 27 Rajab 1230 AH / 6 June 1815 CE^(Tr.3)^ |
+| (7) | Death of Hazrat Shah Abd al-Qadir (Allah have mercy on him). | 27 Rajab 1230 AH / 6 June 1815 CE[^p22-tr3] |
 | (8) | Appointment of Maulana Fazl-e Haqq Khairabadi in the service of the English government, as peshkar [chief clerk] to the Resident at Delhi. | About 1230–31 AH / 1815–16 CE |
 | (9) | Sayyid Ahmad Shahid's return from Tonk and the beginning of [his work of] reform and training in Delhi. | Rajab–Shaban 1233 AH / May–June 1818 CE |
 | (10) | Composition of *Taqwiyat al-Iman* [Strengthening of Faith] by Shah Muhammad Ismail Shahid. | At some time before Ramadan al-Mubarak 1233 AH / July 1818 CE |
@@ -516,14 +491,11 @@ Allah is the One who grants success; He is sufficient for me, and how excellent 
 | (13) | Shah Muhammad Ismail's journey with Hazrat Sayyid Ahmad Shahid through the environs of Delhi and the areas and districts of western U.P. | From Dhu al-Qa'da 1233 AH to Jumada al-Ula 1234 AH; October 1818 – March 1819 CE |
 | (14) | Return of Sayyid Ahmad Shahid and his companions from Delhi to Rae Bareli; journey to Lucknow and the eastern districts. | From Jumada al-Akhira 1234 AH to about Shaban 1235 AH / April 1819 – May 1820 CE |
 
-::: {.footnotes}
-(Tr.1) On p. 28 the author gives the same Hijri date as 30 April 1779 CE. 12 Rabi al-Thani 1193 AH corresponds to about 29 April 1779 CE.
+[^p22-tr1]: (Tr.) On p. 28 the author gives the same Hijri date as 30 April 1779 CE. 12 Rabi al-Thani 1193 AH corresponds to about 29 April 1779 CE.
 
-(Tr.2) The second year is printed with the CE sign (۱۲۱۸ء), but it is evidently the Hijri year 1218 AH.
+[^p22-tr2]: (Tr.) The second year is printed with the CE sign (۱۲۱۸ء), but it is evidently the Hijri year 1218 AH.
 
-(Tr.3) 27 Rajab 1230 AH corresponds to about 5 July 1815 CE, not 6 June. The same pair of dates is repeated on p. 28.
-:::
-
+[^p22-tr3]: (Tr.) 27 Rajab 1230 AH corresponds to about 5 July 1815 CE, not 6 June. The same pair of dates is repeated on p. 28.
 
 [p. 23]
 
@@ -539,13 +511,10 @@ Allah is the One who grants success; He is sufficient for me, and how excellent 
 | (22) | Discussion at the Jami Masjid, Delhi, between some scholars of Delhi and Maulana Shah Abd al-Hayy. | 29 Rabi al-Thani 1240 AH / 21 December 1824 CE, Tuesday |
 | (23) | Shah Muhammad Ismail's final departure from Delhi, setting out with the intention of the journey of jihad. | End of Shawwal 1240 AH / June 1825 CE |
 | (24) | Sayyid Ahmad Shahid's final departure from Rae Bareli and journey for jihad. | 7 Jumada al-Akhira 1241 AH / 17 January 1826 CE |
-| | Shah Muhammad Ismail was with the Sayyid on this journey from Rae Bareli itself.^(Tr.1)^ | |
+| | Shah Muhammad Ismail was with the Sayyid on this journey from Rae Bareli itself.[^p23-tr1] | |
 | (26) | The beginning of Maulana Fazl-e Haqq Khairabadi's campaign against *Taqwiyat al-Iman* and Shah Muhammad Ismail, and the composition of the very first writing in refutation of *Taqwiyat al-Iman*, the treatise *Taqrir-e I'tiraz bar Taqwiyat al-Iman* [Statement of Objection to *Taqwiyat al-Iman*]. | Jumada al-Akhira 1241 AH / January–February 1826 CE |
 
-::: {.footnotes}
-(Tr.1) This line is unnumbered in the original, and the list passes from (24) to (26); there is no item (25).
-:::
-
+[^p23-tr1]: (Tr.) This line is unnumbered in the original, and the list passes from (24) to (26); there is no item (25).
 
 [p. 24]
 
@@ -554,35 +523,29 @@ Allah is the One who grants success; He is sufficient for me, and how excellent 
 | (27) | Arrival and encampment of Shah Muhammad Ismail and the caravan of the mujahidin at Shikarpur (Sindh). | Beginning of Dhu al-Hijja 1241 AH / July 1826 CE |
 | (28) | Shah Ismail learns of Maulana Khairabadi's treatise *Taqrir-e I'tiraz bar Taqwiyat al-Iman*, and the writing, from the pen of Shah Shahid at a single sitting, of his reply, "*Risala-e Yak Rozi*" [the One-Day Treatise]. | Dhu al-Hijja 1241 AH / July–August 1826 CE |
 | (29) | Maulana Fazl-e Haqq Khairabadi's work *Tahqiq al-Fatwa fi Ibtal al-Tughwa*, in which Maulana Shahid is declared an unbeliever of such a degree that whoever does not call him an unbeliever, or puts a favourable interpretation on his words, is himself also an unbeliever. Although *Ibtal al-Tughwa* was written in refutation of a fatwa of the scholars of Delhi, as its name shows, an attempt is also made in it, incidentally, to answer Shah Muhammad Ismail's treatise *Yak Rozi*. | Probably Jumada al-Thani 1242 AH / January 1827 CE |
-| (30) | Martyrdom of Shah Muhammad Ismail and Sayyid Ahmad Shahid (Allah have mercy on him) (Balakot). | 24 Dhu al-Qa'da 1246 AH / 8 May 1831 CE^(Tr.1)^ |
+| (30) | Martyrdom of Shah Muhammad Ismail and Sayyid Ahmad Shahid (Allah have mercy on him) (Balakot). | 24 Dhu al-Qa'da 1246 AH / 8 May 1831 CE[^p24-tr1] |
 | (31) | Maulana Khairabadi's resignation from the service of the English government at Delhi. | Shaban 1247 AH / January 1832 CE |
 | (32) | Emigration (hijra) of Shah Muhammad Ishaq and Shah Muhammad Yaqub from India to Makka al-Mukarrama. | Dhu al-Qa'da 1258 AH / December 1842 CE |
 | (33) | Maulana Fazl-e Haqq Khairabadi's attachment to, and employment at, the court of Nawab Wajid Ali Shah, ruler of Awadh. | Between Safar and Dhu al-Qa'da 1263 AH / February and October 1847 CE |
 
-::: {.footnotes}
-(Tr.1) 24 Dhu al-Qa'da 1246 AH corresponds to 6 May 1831 CE (a Friday), the date usually given for Balakot.
-:::
-
+[^p24-tr1]: (Tr.) 24 Dhu al-Qa'da 1246 AH corresponds to 6 May 1831 CE (a Friday), the date usually given for Balakot.
 
 [p. 25]
 
 | No. | Event | Date |
 |---|---|---|
-| (34) | The beginning of the efforts of Maulvi Fazl-e Rasul Sahib Badayuni against the movement of Shah Muhammad Ismail and *Taqwiyat al-Iman*, under the banner of "refuting Wahhabism". | About 1265 AH / 1854 CE^(Tr.1)^ |
+| (34) | The beginning of the efforts of Maulvi Fazl-e Rasul Sahib Badayuni against the movement of Shah Muhammad Ismail and *Taqwiyat al-Iman*, under the banner of "refuting Wahhabism". | About 1265 AH / 1854 CE[^p25-tr1] |
 | (35) | Composition of *Imtina' al-Nazir*, attributed to Maulana Khairabadi. | Between 1270 AH and 1273 AH, after the publication of Maulana Haidar Ali Tonki's work *Al-Kalam al-Fazil al-Kabir ala Ahl al-Takfir* |
 | (36) | The War of Independence of 1857 CE. | Began April–May 1857 CE / Ramadan 1273 AH |
 | (37) | Arrest of Maulana Khairabadi on suspicion of taking part in the War of Independence. | About October 1858 CE / Rabi al-Awwal 1275 AH |
 | (38) | Death of Maulana Fazl-e Haqq Khairabadi in the Andaman Islands (Kala Pani). | 23 Safar 1278 AH – 30 August 1861 CE |
 | (39) | The very first writing of Fazil-e Barelwi, Maulana Ahmad Raza Khan Sahib, in refutation of Wahhabism, or of the scholars of the family of Shah Wali Allah: *Hall Khata' al-Khatt*. | Composed 1288 AH / 1871–72 CE (this book has not been published to this day) |
 | (40) | The beginning of the campaign, and of the mischief of declaring others unbelievers (takfir), by Maulvi Naqi Ali Khan, father of Fazil-e Barelwi, against the scholars attached to the family of Hazrat Shah Wali Allah. | Shawwal 1290 AH / November 1873 CE |
-| (41) | As a result of the Khan Sahib Fazil-e Barelwi's habitual takfir and his attempt to make certain polytheistic notions and innovations part of the religion, a new division among the Sunni Muslims of India, and the emergence and appearance of a new [Barelwi] sect. | About 1311 AH / 1894 [CE]^(Tr.2)^ |
+| (41) | As a result of the Khan Sahib Fazil-e Barelwi's habitual takfir and his attempt to make certain polytheistic notions and innovations part of the religion, a new division among the Sunni Muslims of India, and the emergence and appearance of a new [Barelwi] sect. | About 1311 AH / 1894 [CE][^p25-tr2] |
 
-::: {.footnotes}
-(Tr.1) The two years do not correspond: 1265 AH is 1848–49 CE, and 1854 CE is 1270–71 AH.
+[^p25-tr1]: (Tr.) The two years do not correspond: 1265 AH is 1848–49 CE, and 1854 CE is 1270–71 AH.
 
-(Tr.2) The Gregorian year is printed with the Hijri sign (۱۸۹۴ھ). 1311 AH is 1893–94 CE.
-:::
-
+[^p25-tr2]: (Tr.) The Gregorian year is printed with the Hijri sign (۱۸۹۴ھ). 1311 AH is 1893–94 CE.
 
 [p. 26]
 ## A Brief Account of the Life of Shah Muhammad Ismail
@@ -597,25 +560,22 @@ Among these men of merit and righteousness was one who came comparatively late, 
 
 > مِنَ المُومِنِينَ رِجَالٌ صَدَقُوا مَا عهدُوا اللّٰه عَلَيهِ
 
-"Among the believers are men who have been true to the covenant they made with Allah."^(1)^ (al-Ahzab 33:23)
+"Among the believers are men who have been true to the covenant they made with Allah."[^p26-1] (al-Ahzab 33:23)
 
-::: {.footnotes}
-(1) Surat al-Ahzab 23: "Among those who believe, how many men there are who have made good what they had promised Allah."
-:::
-
+[^p26-1]: Surat al-Ahzab 23: "Among those who believe, how many men there are who have made good what they had promised Allah."
 
 [p. 27]
 Although very few books have been written on the life of Shah Muhammad Ismail, and no biography worthy of Hazrat Shahid has been compiled, yet, despite the scarcity of writings and works on this subject, the name of Shah Muhammad Ismail is more alive than those of thousands upon thousands of living men of learning and accomplishment, and his work and his way of reform and guidance are as well known today as they were in his lifetime. The lamp of remembrance of him and of love for him will always remain lit in hearts that tread the path of the truth and rightness of
 
 > عَلَيْكُم بِسُنَّتِي وَسُنَّة الخُلفَاءِ الرَّاشِدِيْنَ المَهْدِيِّينَ
 
-"Hold fast to my Sunna and the Sunna of the rightly guided, rightly guiding Caliphs,"^(Tr.1)^
+"Hold fast to my Sunna and the Sunna of the rightly guided, rightly guiding Caliphs,"[^p27-tr1]
 
 and that act, in any degree at all, on the guidance of
 
 > مَنْ اَحدَثَ فِي أمْرِ نَاهٰذَامَالَيسَ مِنْهُ فَهُوَرَدٌّ
 
-"Whoever introduces into this affair of ours something that is not of it, it is rejected."^(Tr.2)^
+"Whoever introduces into this affair of ours something that is not of it, it is rejected."[^p27-tr2]
 
 It is true that:
 
@@ -631,27 +591,24 @@ But since "every rose in the garden of the world must fear the thorn," there is 
 
 "None loves him but a God-fearing believer, and none hates him but a wretched sinner."
 
-[The author's Urdu:] Only a believer will love you, and only a wretched sinner will bear you enmity.^(1)^
+[The author's Urdu:] Only a believer will love you, and only a wretched sinner will bear you enmity.[^p27-1]
 
 These very words can be repeated without hesitation when speaking of Shah Muhammad Ismail and his opponents.
 
 ### Birth and lineage
 
-Shah Muhammad Ismail was the finest flower of the family of Shah Abd al-Rahim: the grandson of Shah Wali Allah, the only son of Shah Abd al-Ghani, and the nephew of Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him), their pride and the glory of the family. Shah Wali Allah has recorded the brief chain of descent from Shah Abd al-Rahim to Hazrat Umar Faruq-e Azam (Allah be pleased with him) in *Al-Imdad fi Ma'athir al-Ajdad*. The details are not needed here.^(2)^
+Shah Muhammad Ismail was the finest flower of the family of Shah Abd al-Rahim: the grandson of Shah Wali Allah, the only son of Shah Abd al-Ghani, and the nephew of Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him), their pride and the glory of the family. Shah Wali Allah has recorded the brief chain of descent from Shah Abd al-Rahim to Hazrat Umar Faruq-e Azam (Allah be pleased with him) in *Al-Imdad fi Ma'athir al-Ajdad*. The details are not needed here.[^p27-2]
 
-::: {.footnotes}
-(Tr.1) Part of the hadith of al-Irbad ibn Sariya: Abu Dawud no. 4607, Tirmidhi no. 2676, Ibn Majah no. 42. The author gives no attribution.
+[^p27-tr1]: (Tr.) Part of the hadith of al-Irbad ibn Sariya: Abu Dawud no. 4607, Tirmidhi no. 2676, Ibn Majah no. 42. The author gives no attribution.
 
-(Tr.2) Narrated by A'isha: Bukhari no. 2697 (with مَا لَيْسَ فِيهِ) and Muslim no. 1718 (with مَا لَيْسَ مِنْهُ, the wording printed here). The author gives no attribution.
+[^p27-tr2]: (Tr.) Narrated by A'isha: Bukhari no. 2697 (with مَا لَيْسَ فِيهِ) and Muslim no. 1718 (with مَا لَيْسَ مِنْهُ, the wording printed here). The author gives no attribution.
 
-(1) This is one sentence from a four-line passage. Maulana Zayd Abu al-Hasan Faruqi has quoted this passage with reference to Shah Wali Allah's treatise *Tarjamat Ahwal al-Imam al-Rabbani*; the translation of the sentence is also the Maulana's. See: *Hazrat Mujaddid ke Naqidin*, p. 7; also the book mentioned, p. 140.
+[^p27-1]: This is one sentence from a four-line passage. Maulana Zayd Abu al-Hasan Faruqi has quoted this passage with reference to Shah Wali Allah's treatise *Tarjamat Ahwal al-Imam al-Rabbani*; the translation of the sentence is also the Maulana's. See: *Hazrat Mujaddid ke Naqidin*, p. 7; also the book mentioned, p. 140.
 
-(2) For the research and references on this genealogy and on the dates given above, see the present writer's article in the quarterly *Fikr o Nazar*, Islamabad, July–September 1987 CE / Shawwal–Dhu al-Hijja 1407 AH.
-:::
-
+[^p27-2]: For the research and references on this genealogy and on the dates given above, see the present writer's article in the quarterly *Fikr o Nazar*, Islamabad, July–September 1987 CE / Shawwal–Dhu al-Hijja 1407 AH.
 
 [p. 28]
-Shah Ismail was born at his mother's family home (Phulat, district Muzaffarnagar, U.P.) on 12 Rabi al-Thani 1193 AH – 30 April 1779 CE.^(1)^ His education from the elementary curriculum up to the intermediate texts was presumably received from his honoured father or his uncles, but no explicit statement of this has been found. In any case, all the books from the intermediate texts to the end, and all the sciences and disciplines, he acquired from Hazrat Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him). He had very little opportunity to benefit from the training and instruction of Shah Abd al-Ghani, for Shah Ismail was only ten years old when Shah Abd al-Ghani died (16 Rajab 1203 AH / 12 April 1789 CE).^(2)^ After his father's death, Shah Ismail came under the tutelage of Shah Abd al-Qadir. He remained in attendance on Shah Abd al-Qadir until the latter's death on 27 Rajab 1230 AH / 6 June 1815 CE,^(3)^ and later he was joined in marriage to the Shah Sahib's [Shah Abd al-Qadir's] daughter's daughter, the respected Jamila, daughter of Maulvi Muhammad Mustafa Tahayyur.^(4)^
+Shah Ismail was born at his mother's family home (Phulat, district Muzaffarnagar, U.P.) on 12 Rabi al-Thani 1193 AH – 30 April 1779 CE.[^p28-1] His education from the elementary curriculum up to the intermediate texts was presumably received from his honoured father or his uncles, but no explicit statement of this has been found. In any case, all the books from the intermediate texts to the end, and all the sciences and disciplines, he acquired from Hazrat Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him). He had very little opportunity to benefit from the training and instruction of Shah Abd al-Ghani, for Shah Ismail was only ten years old when Shah Abd al-Ghani died (16 Rajab 1203 AH / 12 April 1789 CE).[^p28-2] After his father's death, Shah Ismail came under the tutelage of Shah Abd al-Qadir. He remained in attendance on Shah Abd al-Qadir until the latter's death on 27 Rajab 1230 AH / 6 June 1815 CE,[^p28-3] and later he was joined in marriage to the Shah Sahib's [Shah Abd al-Qadir's] daughter's daughter, the respected Jamila, daughter of Maulvi Muhammad Mustafa Tahayyur.[^p28-4]
 
 ### Education and ability
 
@@ -659,19 +616,16 @@ The family gift of ability and aptitude, intelligence and acumen, understanding 
 
 "Because of his unconcern, he would not keep in mind from which place the lesson was to begin; sometimes he would begin from the passage following it. When Shah Abd al-Qadir (Allah have mercy on him) cautioned him, he (Shah Muhammad Ismail) would say that he had not read it because he considered its meaning easy. And in fact, even if the meaning was an insoluble knot, he would expound it in such a way that it was a cause of astonishment to high and low alike, and
 
-::: {.footnotes}
-(1) (1–2–3–4) For research and references on this genealogy and on the dates given above, see the present writer's article in the quarterly *Fikr o Nazar*, Islamabad, July–September 1987 CE / Shawwal–Dhu al-Hijja 1407 AH.
+[^p28-1]: (1–2–3–4) For research and references on this genealogy and on the dates given above, see the present writer's article in the quarterly *Fikr o Nazar*, Islamabad, July–September 1987 CE / Shawwal–Dhu al-Hijja 1407 AH.
 
-(2) See note 1 above.
+[^p28-2]: See note 1 above.
 
-(3) See note 1 above.
+[^p28-3]: See note 1 above.
 
-(4) See note 1 above.
-:::
-
+[^p28-4]: See note 1 above.
 
 [p. 29]
-sometimes he would begin from the passage before it. When the Hazrat cautioned him about this, he would raise some difficulty about it, and the difficulty would be such that the Hazrat, his teacher, would need to give it much attention in order to resolve it."^(1)^
+sometimes he would begin from the passage before it. When the Hazrat cautioned him about this, he would raise some difficulty about it, and the difficulty would be such that the Hazrat, his teacher, would need to give it much attention in order to resolve it."[^p29-1]
 
 But despite this playfulness and speed, it never happened that any passage was left needing investigation or any discussion was left unsatisfied and incomplete. Through his God-given ability and the teaching and training of his uncles, the most important subjects and the most difficult discussions had become as easy as water to him. No sooner were the pages of the book under study opened than Shah Muhammad Ismail had understood it and had its meaning present in his mind. No sooner did the words and phrases of the lesson leave the lips of his fellow students and the teacher than Shah Ismail's ability seized upon them. It was as if the scene were:
 
@@ -687,40 +641,31 @@ This novel manner of study, and the young student's (Shah Muhammad Ismail's) hab
 
 Maulana Khairabadi once came to visit Shah Abd al-Qadir. At that time Shah Muhammad Ismail [was reading] with the Shah Sahib
 
-::: {.footnotes}
-(1) *Athar al-Sanadid*, Sir Sayyid Ahmad, p. 550 (facsimile of the Nami [Press] Kanpur edition; Delhi, 1965 CE).
-:::
-
+[^p29-1]: *Athar al-Sanadid*, Sir Sayyid Ahmad, p. 550 (facsimile of the Nami [Press] Kanpur edition; Delhi, 1965 CE).
 
 [p. 30]
 was taking a lesson in *Al-Ufuq al-Mubin*, a most important and extremely difficult book of philosophy, and, as was his habit, he was reading on and turning the pages without any discussion or question. Maulana Khairabadi, who was among the most distinguished masters of logic and philosophy, knew that even an expert and experienced teacher of this book breaks into a sweat when explaining and expounding it. How, then, could a young boy of fourteen or fifteen understand this book without any discussion or close investigation? The Maulana therefore probably thought that for Shah Ismail to read this book, at least, in this way, without understanding it, was merely a waste of time. So he admonished and rebuked Shah Ismail at a moment when Shah Abd al-Qadir had got up and gone out for some need. What happened after that, and what came of it, is given in detail in the words of Maulana Mufti Sadr al-Din Azurda. Maulana Zulfiqar Ali Deobandi (born 1237 AH) relates:
 
-"The Mufti (Sadr al-Din Azurda) Sahib used to say of Maulana Muhammad Ismail that he studied with Shah Abd al-Qadir. Once Maulana Ismail Sahib was taking a lesson in *Al-Ufuq al-Mubin*,^(1)^ and in this manner: he would read on two or four leaves at a time; here he would ask something himself, there the Shah Sahib would explain, and otherwise he would simply read on.
+"The Mufti (Sadr al-Din Azurda) Sahib used to say of Maulana Muhammad Ismail that he studied with Shah Abd al-Qadir. Once Maulana Ismail Sahib was taking a lesson in *Al-Ufuq al-Mubin*,[^p30-1] and in this manner: he would read on two or four leaves at a time; here he would ask something himself, there the Shah Sahib would explain, and otherwise he would simply read on.
 
 "At that time Maulvi Fazl-e Imam Khairabadi had come to Delhi as Sadr Amin. By chance he too was sitting there one day while the lesson was going on, and he was growing more and more astonished as he watched this amazing lesson. As it happened, the Shah Sahib got up in the middle of the lesson for some need, and he (Maulana Fazl-e Imam) said: 'Young sir! Why do you trouble the soul of the author?' He [Shah Ismail] kept silent out of respect; but the Shah (Abd al-Qadir, Allah have mercy on him) Sahib had come back and heard it. He said: 'Maulvi Sahib! Ask this boy something, and then you will know how he stands.' At first Maulana Fazl-e Imam declined, but at last he asked about a question from *Al-Ufuq al-Mubin*, and Maulana Muhammad Ismail Sahib answered it with great courtesy. Then he [asked] him
 
-::: {.footnotes}
-(1) *Al-Ufuq al-Mubin*, by Amir Baqir Damad. It is one of the most advanced, most difficult and subtlest books of Greek philosophy.
-:::
-
+[^p30-1]: *Al-Ufuq al-Mubin*, by Amir Baqir Damad. It is one of the most advanced, most difficult and subtlest books of Greek philosophy.
 
 [p. 31]
-refuted it; then he (Shah Ismail) answered that. This exchange of refutation and objection went so far that the Maulvi (Fazl-e Imam) Sahib began answering Maulana Muhammad Ismail's intricate exposition only after careful thought; then he fell silent."^(1)^
+refuted it; then he (Shah Ismail) answered that. This exchange of refutation and objection went so far that the Maulvi (Fazl-e Imam) Sahib began answering Maulana Muhammad Ismail's intricate exposition only after careful thought; then he fell silent."[^p31-1]
 
-From this it is clear that such a flowing torrent of intelligence and acumen, and so rare a combination of quickness of perception and feeling with learning and insight, was rare and scarce even at a time when the bounty of the sons of Hazrat Shah Wali Allah (Allah have mercy on them) was flowing, and when the teaching circles of many other scholars and men of merit were alive and shining. That is why, even in Shah Muhammad Ismail's days of study and education, his ability, aptitude, sharpness and insight were widely talked of. In his student days and early youth the situation was such that the learned gatherings of Delhi were warm with talk of this student. To test the famous reports of Shah Ismail's extraordinary learning and ability, experienced teachers and men of learning and skill in Delhi would put to Shah Ismail, as they passed him in the street and on unexpected occasions, such difficult and highly learned questions, so subtle and open to debate, that to answer them, in the words of Sir Sayyid Ahmad, "one would need to reflect for a long age."^(2)^ Even erudite scholars could answer these questions only after search and inquiry, but Maulana Ismail Sahib would answer them on the spot, and in so ordinary a manner, that the questioners were left amazed and dumbfounded and felt foolish for having asked.^(3)^
+From this it is clear that such a flowing torrent of intelligence and acumen, and so rare a combination of quickness of perception and feeling with learning and insight, was rare and scarce even at a time when the bounty of the sons of Hazrat Shah Wali Allah (Allah have mercy on them) was flowing, and when the teaching circles of many other scholars and men of merit were alive and shining. That is why, even in Shah Muhammad Ismail's days of study and education, his ability, aptitude, sharpness and insight were widely talked of. In his student days and early youth the situation was such that the learned gatherings of Delhi were warm with talk of this student. To test the famous reports of Shah Ismail's extraordinary learning and ability, experienced teachers and men of learning and skill in Delhi would put to Shah Ismail, as they passed him in the street and on unexpected occasions, such difficult and highly learned questions, so subtle and open to debate, that to answer them, in the words of Sir Sayyid Ahmad, "one would need to reflect for a long age."[^p31-2] Even erudite scholars could answer these questions only after search and inquiry, but Maulana Ismail Sahib would answer them on the spot, and in so ordinary a manner, that the questioners were left amazed and dumbfounded and felt foolish for having asked.[^p31-3]
 
 ### Shah Muhammad Ismail in the eyes of contemporary and opposing biographers and of the elders of his family
 
 The biographers are almost agreed that Shah Ismail had completed his education in all the current sciences by the age of sixteen or seventeen (1209–10 AH). After that, until the age of twenty-two or twenty-three, he remained in attendance on his uncles, drinking at all times from the river of their merit and accomplishment. A person who, in his youth and student days, was such that, in the presence of Shah Abd al-Qadir in the teaching circle, Maulana Fazl-e Imam Khair[abadi]
 
-::: {.footnotes}
-(1) *Dihli aur us ke Atraf* (travelogue), Maulana Hakim Abd al-Hayy Hasani Rae Barelwi, pp. 109–110 (first edition, Delhi, 1958 CE; second edition, Delhi, 1988 CE).
+[^p31-1]: *Dihli aur us ke Atraf* (travelogue), Maulana Hakim Abd al-Hayy Hasani Rae Barelwi, pp. 109–110 (first edition, Delhi, 1958 CE; second edition, Delhi, 1988 CE).
 
-(2) (2–3) *Athar al-Sanadid*, p. 550 (edition cited above).
+[^p31-2]: (2–3) *Athar al-Sanadid*, p. 550 (edition cited above).
 
-(3) See note 2 above.
-:::
-
+[^p31-3]: See note 2 above.
 
 [p. 32]
 [Khair]abadi, so expert in the rational sciences and so experienced a teacher, was compelled to reflect on his own learning, who can gauge the eminence of rank and the ever-growing accomplishments he attained after years upon years of attendance, day and night, in the company of Shah Abd al-Aziz, Shah Rafi al-Din and Shah Abd al-Qadir?
@@ -737,12 +682,9 @@ Maulvi Abd al-Qadir "Chief" Rampuri, a man of great learning, widely travelled a
 
 > اکنوں یادگار جد واعمام مولوی محمد اسماعیل است، کہ بجودتِ ذہن وقوت توجیہ بے عدیل است۔ خدا نگہبان او باد
 
-"Now the memorial of his grandfather and uncles is Maulvi Muhammad Ismail, who is without equal in excellence of mind and power of exposition. May God be his protector."^(1)^
+"Now the memorial of his grandfather and uncles is Maulvi Muhammad Ismail, who is without equal in excellence of mind and power of exposition. May God be his protector."[^p32-1]
 
-::: {.footnotes}
-(1) This Persian extract has been quoted by Maulana Imtiyaz Ali Khan Arshi with reference to the manuscript copy of *Waqa'i'-e Abd al-Qadir Khan*. See: *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, p. 57, vol. 1 (Rampur, 1967 CE). See also: *Ilm o Amal*, translation of *Waqa'i'-e Abd al-Qadir Khan*, translated by Muin al-Din Afzalgarhi, with notes by the late Ayyub Qadiri, p. 248, vol. 1.
-:::
-
+[^p32-1]: This Persian extract has been quoted by Maulana Imtiyaz Ali Khan Arshi with reference to the manuscript copy of *Waqa'i'-e Abd al-Qadir Khan*. See: *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, p. 57, vol. 1 (Rampur, 1967 CE). See also: *Ilm o Amal*, translation of *Waqa'i'-e Abd al-Qadir Khan*, translated by Muin al-Din Afzalgarhi, with notes by the late Ayyub Qadiri, p. 248, vol. 1.
 
 [p. 33]
 "Now the memorial of his grandfather and uncles is Maulvi Muhammad Ismail, who is unrivalled in quickness of mind and ability in exposition. May Allah Most High protect and guard him."
@@ -761,11 +703,11 @@ At the beginning of Rajab 1239 AH (early March 1824 CE), Shah Muhammad Ismail, r
 
 > مصروف الہمۃ نحو الشریعۃ، معین اہل السنّت والجماعت، ناصر الملۃ الحقہ، صاحب التحفۃ الاثناعشریہ، ملا عبدالعزیز الدہلوی......
 
-who devotes his resolve to the Shari'a, the helper of the people of the Sunna and the Community, the supporter of the true faith, the author of *Al-Tuhfa al-Ithna Ashariyya*, Mulla Abd al-Aziz al-Dihlawi ..."^(1)^
+who devotes his resolve to the Shari'a, the helper of the people of the Sunna and the Community, the supporter of the true faith, the author of *Al-Tuhfa al-Ithna Ashariyya*, Mulla Abd al-Aziz al-Dihlawi ..."[^p34-1]
 
 [The author's Urdu rendering:] "After praise [of Allah] and blessings [on the Prophet]: this is an account full of many benefits, and a commentary bearing countless benefits, recording that blessed assembly and refined discourse which took place on the occasion of the return from the journey to the Hijaz, and the gracious arrival in the blessed town of Phulwari Sharif (may the Generous God keep it safe from calamities and ruin), of (Hazrat) Sayyid Ahmad (Shahid of Rae Bareli), combiner of countless distinctions, of excellent habits and the finest character, of lofty resolve and boundless courage, pilgrim to the House of Allah the Eternal (may Allah raise his resolve still higher). The learned, keen-sighted researcher, the most learned man of the age, the treasury of exalted character, of high rank, Maulvi Ismail Sahib Dihlawi is the nephew of the chief of the learned, one beyond [need of] fame and introduction, who devotes his (lofty) resolve to the service of the Shari'a, the helper of the Sunna and the Community, the one who upholds the true faith, the author of *Tuhfa-e Ithna Ashariyya*, Mulla (Shah) Abd al-Aziz Dihlawi."
 
-Dr. Qiyam al-Din Ahmad has also mentioned the Phulwari Sharif debate, but because of certain reports he believes this event took place before the Hajj journey.^(2)^
+Dr. Qiyam al-Din Ahmad has also mentioned the Phulwari Sharif debate, but because of certain reports he believes this event took place before the Hajj journey.[^p34-2]
 
 Although the compiler of this writing was neither a supporter of the movement of Sayyid Ahmad Shahid nor in agreement with most of Shah Muhammad Ismail's views, he was fair-minded, one who understood the secrets of learning and merit and appreciated men of accomplishment. Therefore, despite the difference of views, he did not hesitate to present Shah Shahid as he truly was. His words show of what rank a scholar Shah Ismail was, and how well known and well accepted he was among the scholars of every school of thought.
 
@@ -773,12 +715,9 @@ Although the compiler of this writing was neither a supporter of the movement of
 
 Another eyewitness testimony in this connection [is that of] this period's
 
-::: {.footnotes}
-(1) The treatise *Rudad-e Muzakara* [Account of the Discussion], compiled by Muhammad Jafar, copied in the hand of Mamnun Ali Bihari, 20 Jumada al-Awwal 1240 AH; preserved in the manuscript collection of the Shibli Library, Nadwat al-Ulama, Lucknow. This account is in Persian and runs to twenty-four large-size pages. Where dots appear in this extract, the text has been lost.
+[^p34-1]: The treatise *Rudad-e Muzakara* [Account of the Discussion], compiled by Muhammad Jafar, copied in the hand of Mamnun Ali Bihari, 20 Jumada al-Awwal 1240 AH; preserved in the manuscript collection of the Shibli Library, Nadwat al-Ulama, Lucknow. This account is in Persian and runs to twenty-four large-size pages. Where dots appear in this extract, the text has been lost.
 
-(2) *Hindustan men Wahhabi Tahrik* [The Wahhabi Movement in India], first edition, pp. 68–69, Urdu translation, Nafis Academy, Karachi, 1976 CE. But this view of his is not correct, as has already been explained.
-:::
-
+[^p34-2]: *Hindustan men Wahhabi Tahrik* [The Wahhabi Movement in India], first edition, pp. 68–69, Urdu translation, Nafis Academy, Karachi, 1976 CE. But this view of his is not correct, as has already been explained.
 
 [p. 35]
 leader and chief of the scholarly caravan, Maulana Mufti Sadr al-Din Azurda. After Shah Muhammad Ishaq's emigration from Delhi (1258 AH), the Mufti Sahib was probably the most distinguished scholar, man of letters and researcher, and an undisputed figure, not only in Delhi but in all of northern India. On every kind of scholarly, religious, literary and juristic subject, his opinion was considered important and worthy of attention by the scholars of every school of thought and in every gathering of accomplished men. Another important distinction of the Mufti Sahib, in which none of his contemporaries equals him, is that from the beginning of his period of teaching down to the present day all biographers are unanimous and agreed in praising him and his truthfulness, his devotion to the truth and the purity of his character; not one reliable biographer disagrees with these reports.
@@ -789,46 +728,40 @@ When this same Mufti Sadr al-Din Azurda was asked about Shah Muhammad Ismail and
 
 > وَلْتَكُن مِنْكُمْ أُمَّةٌ يّدعُونَ اِلَى الخَيْرِ وَيأمُرُونَ بِالمَعْرُوفِ وَيَنْهَونَ عَنِ المُنْكَرِ وَأولٰئِكَ هُمُ المُفْلِحُون.
 
-'Let there be among you a community that calls to good, enjoins what is right and forbids what is wrong; it is they who will prosper.' (Al Imran 3:104)^(1)^
+'Let there be among you a community that calls to good, enjoins what is right and forbids what is wrong; it is they who will prosper.' (Al Imran 3:104)[^p35-1]
 
 And He said:
 
 > إنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَاجَرُوا وَجَاهَدُوا فِى سَبِيْلِ اللّٰهِ أُولٰئِكَ يَرْجُونَ رَحْمَةَ اللّٰهِ وَاللّٰهُ غَفُورٌرَّحِيمٌ.
 
-'Truly those who believed, and those who emigrated and strove in the way of Allah: it is they who hope for the mercy of Allah; and Allah is Forgiving, Merciful.' (al-Baqara 2:218)^(2)^
+'Truly those who believed, and those who emigrated and strove in the way of Allah: it is they who hope for the mercy of Allah; and Allah is Forgiving, Merciful.' (al-Baqara 2:218)[^p35-2]
 
 > وَاللّٰهُ يَخْتَصُّ بِرَحْمَتِهِ مَن يَّشَاءُ وَاللّٰهُ ذُو الفَضْلِ العَظِيمِ.
 
-'And Allah singles out for His mercy whom He wills; and Allah is the Possessor of great bounty.' (al-Baqara 2:105, end of the verse)^(3)^
+'And Allah singles out for His mercy whom He wills; and Allah is the Possessor of great bounty.' (al-Baqara 2:105, end of the verse)[^p35-3]
 
-::: {.footnotes}
-(1) "And there should be among you a group that keeps calling to good works and keeps enjoining good deeds and forbids evil; and it is they who attain their goal." (Surat Al Imran: 104. Translation: Hazrat Shaikh al-Hind, Allah have mercy on him.)
+[^p35-1]: "And there should be among you a group that keeps calling to good works and keeps enjoining good deeds and forbids evil; and it is they who attain their goal." (Surat Al Imran: 104. Translation: Hazrat Shaikh al-Hind, Allah have mercy on him.)
 
-(2) "Indeed, those who believed, and those who emigrated and fought in the way of Allah, they are hopeful of the mercy of Allah. And Allah is Forgiving, Merciful." (Surat al-Baqara: 218. Translation: Hazrat Shaikh al-Hind, Allah have mercy on him.)
+[^p35-2]: "Indeed, those who believed, and those who emigrated and fought in the way of Allah, they are hopeful of the mercy of Allah. And Allah is Forgiving, Merciful." (Surat al-Baqara: 218. Translation: Hazrat Shaikh al-Hind, Allah have mercy on him.)
 
-(3) "And Allah singles out for His mercy whom He wills, and Allah is of great bounty." (Surat al-Baqara: 105. Translation: Hazrat Shaikh al-Hind.)
-:::
-
+[^p35-3]: "And Allah singles out for His mercy whom He wills, and Allah is of great bounty." (Surat al-Baqara: 105. Translation: Hazrat Shaikh al-Hind.)
 
 [p. 36]
-So whoever calls them unbelievers and misguided is himself misguided."^(1)^
+So whoever calls them unbelievers and misguided is himself misguided."[^p36-1]
 
-### The candid opinion of Maulana Muhammad Husain ibn Yahya Tirhuti, author of *Al-Yani' al-Jani*^(Tr.1)^
+### The candid opinion of Maulana Muhammad Husain ibn Yahya Tirhuti, author of *Al-Yani' al-Jani*[^p36-tr1]
 
-Maulana Muhammad Muhsin ibn Yahya Tirhuti,^(2)^ an eminent man of letters and hadith scholar of the thirteenth century of the Hijra and author of the famous book on chains of transmission, *Al-Yani' al-Jani fi Asanid al-Shaikh Abd al-Ghani*, has introduced Shah Ismail in his book in very lofty and most weighty words. He did so even though Maulana Zayd Abu al-Hasan's statement is entirely correct and accords with the facts: "Maulana Tirhuti is not of the Ismaili [i.e. Shah Ismail's] school of thought."^(3)^ On the contrary, he was a distinguished pupil of Maulana Fazl-e Haqq Khairabadi in the latter's final period, and the Maulana's companion, at home and on journeys, during his years of service in Lucknow and Alwar. Tirhuti is counted in every respect among the most important pupils of Maulana Khairabadi. He had no connection of any kind with Shah Muhammad Ismail, neither as pupil or disciple nor in ideas and views. Despite this, Tirhuti introduces Shah Muhammad Ismail in such terms that few people are granted so splendid an introduction in Tirhuti's writing.
+Maulana Muhammad Muhsin ibn Yahya Tirhuti,[^p36-2] an eminent man of letters and hadith scholar of the thirteenth century of the Hijra and author of the famous book on chains of transmission, *Al-Yani' al-Jani fi Asanid al-Shaikh Abd al-Ghani*, has introduced Shah Ismail in his book in very lofty and most weighty words. He did so even though Maulana Zayd Abu al-Hasan's statement is entirely correct and accords with the facts: "Maulana Tirhuti is not of the Ismaili [i.e. Shah Ismail's] school of thought."[^p36-3] On the contrary, he was a distinguished pupil of Maulana Fazl-e Haqq Khairabadi in the latter's final period, and the Maulana's companion, at home and on journeys, during his years of service in Lucknow and Alwar. Tirhuti is counted in every respect among the most important pupils of Maulana Khairabadi. He had no connection of any kind with Shah Muhammad Ismail, neither as pupil or disciple nor in ideas and views. Despite this, Tirhuti introduces Shah Muhammad Ismail in such terms that few people are granted so splendid an introduction in Tirhuti's writing.
 
 This was at a time when Maulana Khairabadi's differences with Shah Muhammad Ismail and with his views and movement were widely talked about, and it was during Maulana Khairabadi's stay in Lucknow that one of the Maulana's pupils wrote the book that is known as *Imtina' al-Nazir* and is considered Maulana Khairabadi's work. Therefore no aspect of the disagreement between Shah Ismail and Maulana Khairabadi can have been hidden from Maulana Tirhuti's eyes; the writings and works on this debate must also have passed before the eyes of the author of *Al-Yani' al-Jani*; and Maulana Khairabadi's favours to Tirhuti
 
-::: {.footnotes}
-(1) In some writings doubt has been expressed about the authenticity of this fatwa or opinion of the Mufti Sahib. It is therefore necessary to make clear that this writing was first published in the lifetime of Mufti Sadr al-Din Azurda, and has since been recorded in many different sources; I have seen it in at least thirteen or fourteen books and treatises. I have, however, relied on that first publication. Incidentally, it may be added that the compiler of this treatise and writing, Maulana Muhammad Husain Faqir Binti, and its very first publisher, Munshi Mumtaz Ali, were among the Mufti Sahib's close acquaintances. *Risala-e Faza'il-e Alim-e Ba-Amal* [Treatise on the Virtues of the Scholar Who Acts on His Knowledge], compiled by Maulana Muhammad Husain Faqir Binti Dihlawi (printed at the Mujtaba'i [Press], Delhi, under the supervision of Nasib Ali). *Risala-e Faza'il-e Alim-e Ba-Amal* was also printed several times later.
+[^p36-1]: In some writings doubt has been expressed about the authenticity of this fatwa or opinion of the Mufti Sahib. It is therefore necessary to make clear that this writing was first published in the lifetime of Mufti Sadr al-Din Azurda, and has since been recorded in many different sources; I have seen it in at least thirteen or fourteen books and treatises. I have, however, relied on that first publication. Incidentally, it may be added that the compiler of this treatise and writing, Maulana Muhammad Husain Faqir Binti, and its very first publisher, Munshi Mumtaz Ali, were among the Mufti Sahib's close acquaintances. *Risala-e Faza'il-e Alim-e Ba-Amal* [Treatise on the Virtues of the Scholar Who Acts on His Knowledge], compiled by Maulana Muhammad Husain Faqir Binti Dihlawi (printed at the Mujtaba'i [Press], Delhi, under the supervision of Nasib Ali). *Risala-e Faza'il-e Alim-e Ba-Amal* was also printed several times later.
 
-(2) All the biographers, and Shaikh Muhammad Muhsin himself, write "Tirhuti", but Muhammad Ayyub Qadiri thinks the correct form is "Nuzhati" (n-z-h-t-y); but the first is in fact correct. A well-known region of Bihar is known by the name "Tirhut".
+[^p36-2]: All the biographers, and Shaikh Muhammad Muhsin himself, write "Tirhuti", but Muhammad Ayyub Qadiri thinks the correct form is "Nuzhati" (n-z-h-t-y); but the first is in fact correct. A well-known region of Bihar is known by the name "Tirhut".
 
-(3) *Maulana Ismail aur Taqwiyat al-Iman*, p. 12 (Delhi, 1404 AH).
+[^p36-3]: *Maulana Ismail aur Taqwiyat al-Iman*, p. 12 (Delhi, 1404 AH).
 
-(Tr.1) So printed: the heading has "Muhammad Husain" (محمد حسین), while the text and note 2 have "Muhammad Muhsin" (محمد محسن). The author of *Al-Yani' al-Jani* is Muhammad Muhsin ibn Yahya Tirhuti; the heading appears to be a misprint.
-:::
-
+[^p36-tr1]: (Tr.) So printed: the heading has "Muhammad Husain" (محمد حسین), while the text and note 2 have "Muhammad Muhsin" (محمد محسن). The author of *Al-Yani' al-Jani* is Muhammad Muhsin ibn Yahya Tirhuti; the heading appears to be a misprint.
 
 [p. 37]
 
@@ -848,17 +781,14 @@ and Khairabadi's feelings too would have been fresh and preserved in Tirhuti's m
 >
 > He has another book on tawhid (affirmation of God's oneness) and associationism (ishrak). In it are things as sweet as the *tawhid* [a variety of date; see the author's note on the next page] and honey, and others as bitter as colocynth. Some say these were interpolated into it; others say he wrote them deliberately. Allah Most High knows what is hidden, and every person shall have what he intended.
 >
-> He was martyred in the famous campaign when the enemy, the unbelieving Sikhs, attacked them; those in whose land they were staying forsook them and broke their oath of allegiance (bay'a) to their imam, until they went over to the enemy and became one hand with them, and helped them against the blood of the Muslims; perhaps they even shed it themselves. And Allah knows best.^(1)^
+> He was martyred in the famous campaign when the enemy, the unbelieving Sikhs, attacked them; those in whose land they were staying forsook them and broke their oath of allegiance (bay'a) to their imam, until they went over to the enemy and became one hand with them, and helped them against the blood of the Muslims; perhaps they even shed it themselves. And Allah knows best.[^p37-1]
 
-
+[^p37-1]: *Al-Yani' al-Jani fi Asanid al-Shaykh Abd al-Ghani* (Allah have mercy on him), pp. 109–110 (composed Rajab 1280 AH, Madina al-Munawwara); first edition, corrected and supervised by the author (Siddiqi, Bareilly, 1287 AH), p. 67; second edition (Deoband, 1349 AH). A fine facsimile of the second edition has been printed in Madina al-Munawwara.
+    In *al-Yani' al-Jani* Maulana Tirhuti has also introduced his own teacher, Maulana Fazl-e Haqq Khairabadi, but this introduction is very brief and consists only of the following words:
+    > شیخنا العلامة النّحریر الّذی لم تر العیون مثله، أعنی أبا العلاء فضل الحق العمری الخیرآبادی. أحذق النظار والأصولیین فی زمانه، والشّاعر الأدیب العربی المفلق فی أوانه. (ص:۱۰۸)
 
     "Our shaykh, the most learned and erudite scholar, the like of whom eyes have not seen, I mean Abu al-Ala Fazl-e Haqq al-Umari al-Khairabadi: the most skilful of the dialecticians and legal theorists of his time, and the outstanding Arabic poet and man of letters of his age." (p. 108)
     Compare these words with the words quoted above in praise of Shah Muhammad Ismail, and it becomes clear what difference and distinction there was between Maulana Shahid and Maulana Khairabadi in standing and in learning and rank. Although both were pupils of one teacher and students of one school, yet in service of the religion, revival of the Shari'a, and social life and employment, their standing and tastes, and their family and position, and —— *Al-Yani' al-Jani* mentions Maulana Khairabadi on two further occasions, but in both places only his name is given in passing; not a word of introduction or praise is recorded.
-
-::: {.footnotes}
-(1) *Al-Yani' al-Jani fi Asanid al-Shaykh Abd al-Ghani* (Allah have mercy on him), pp. 109–110 (composed Rajab 1280 AH, Madina al-Munawwara); first edition, corrected and supervised by the author (Siddiqi, Bareilly, 1287 AH), p. 67; second edition (Deoband, 1349 AH). A fine facsimile of the second edition has been printed in Madina al-Munawwara. In *al-Yani' al-Jani* Maulana Tirhuti has also introduced his own teacher, Maulana Fazl-e Haqq Khairabadi, but this introduction is very brief and consists only of the following words: > شیخنا العلامة النّحریر الّذی لم تر العیون مثله، أعنی أبا العلاء فضل الحق العمری الخیرآبادی. أحذق النظار والأصولیین فی زمانه، والشّاعر الأدیب العربی المفلق فی أوانه. (ص:۱۰۸)
-:::
-
 
 [p. 38]
 
@@ -866,26 +796,22 @@ and Khairabadi's feelings too would have been fresh and preserved in Tirhuti's m
 
 And among the pupils of Shah Abd al-Aziz is his nephew, Shah Ismail ibn Abd al-Ghani, who was one of the most brilliant men of his time. He was very strict in matters of religion and was an exceedingly devoted guardian of the Sunna (in observing and practising it). For its sake he would grow angry and to it he would call people; he regarded innovations (bid'a) and the people of innovation as utterly evil and said so. Among his works are *Sirat-e Mustaqim* [The Straight Path], on Sufism, and *Izah* (*al-Haqq al-Sarih*), on [making clear] the true nature of Sunna and bid'a; [both] are very well known. People are deeply attached and devoted to these two books. There is also a *Mukhtasar* on the principles of jurisprudence, and *Tanwir al-Aynayn*, in which Shah Ismail adopted a view different from the majority of the scholars of his own line; (yet) on these questions countless people in the eastern regions, Bengal and elsewhere, have followed the author, and the number of his followers is far beyond counting.
 
-Shah Muhammad Ismail also has another book, on the exposition of tawhid and shirk. In it are some things that have the sweetness of the fine sweet date called *tawhid*^(1)^ and of honey, and some that have the bitterness of colocynth. Some say that (the latter) things were inserted into it (later), and some think that (the author wrote) these things (deliberately).^(Tr.1)^
+Shah Muhammad Ismail also has another book, on the exposition of tawhid and shirk. In it are some things that have the sweetness of the fine sweet date called *tawhid*[^p38-1] and of honey, and some that have the bitterness of colocynth. Some say that (the latter) things were inserted into it (later), and some think that (the author wrote) these things (deliberately).[^p38-tr1]
 
 Shah Muhammad Ismail Sahib was martyred in a famous battle, when his enemies, the unbelieving Sikhs, attacked him; and some of those who broke faith with (Shah Ismail) did him harm and broke their oath of allegiance (bay'a) to their imam, until they joined the enemies of themselves and of the Muslims, became their right hand, and helped them to shed the blood of Muslims, and perhaps shed some of it themselves. And Allah knows best.
 
-::: {.footnotes}
-(Tr.1) The author's rendering omits the closing words of this paragraph of the Arabic: "Allah Most High knows what is hidden, and every person shall have what he intended."
-
-(1) *Tawhid* is the name of a very fine sweet date, proverbial, like honey, for its sweetness.
-:::
-
+[^p38-tr1]: (Tr.) The author's rendering omits the closing words of this paragraph of the Arabic: "Allah Most High knows what is hidden, and every person shall have what he intended."
+[^p38-1]: *Tawhid* is the name of a very fine sweet date, proverbial, like honey, for its sweetness.
 
 [p. 39]
 
 ### The view of a well-known opponent of Shah Ismail Shahid, Maulvi Qalandar Ali Zubairi Panipati
 
-Even those who were themselves fierce opponents of Shah Ismail Shahid and the harshest critics of his writings and views acknowledged the perfection of Shah Muhammad Ismail's learning. Among such people was Maulvi Qalandar Ali Zubairi Panipati.^(1)^ Maulvi Zubairi was a pupil of Maulana Fazl-e Haqq Khairabadi and followed in his teacher's footsteps step by step in refuting Shah Ismail Shahid and declaring him in error; yet in spite of this he acknowledges Shah Ismail Shahid's scholarly ability and has said so on several occasions. In one place he writes:
+Even those who were themselves fierce opponents of Shah Ismail Shahid and the harshest critics of his writings and views acknowledged the perfection of Shah Muhammad Ismail's learning. Among such people was Maulvi Qalandar Ali Zubairi Panipati.[^p39-1] Maulvi Zubairi was a pupil of Maulana Fazl-e Haqq Khairabadi and followed in his teacher's footsteps step by step in refuting Shah Ismail Shahid and declaring him in error; yet in spite of this he acknowledges Shah Ismail Shahid's scholarly ability and has said so on several occasions. In one place he writes:
 
 > ولاارتاب أنّ المولوی إسماعیل الدّهلوی کان حافظاً عالماً عاملاً کان له،حظّ من العلم ونصیبٌ من الفهم.
 
-"I have no doubt that Maulvi Ismail Dihlawi was a hafiz [of the Quran], a scholar who acted on his learning, and that he had a share of knowledge and a portion of understanding."^(2)^
+"I have no doubt that Maulvi Ismail Dihlawi was a hafiz [of the Quran], a scholar who acted on his learning, and that he had a share of knowledge and a portion of understanding."[^p39-2]
 
 [In Zubairi's Urdu:] "And without doubt Maulvi Ismail Dihlawi was a hafiz of the Quran and a scholar who acted on his learning; he possessed a (generous) share of knowledge and a portion of understanding and insight."
 
@@ -893,16 +819,11 @@ On one occasion, plainly rejecting the view of his teacher Maulana Khairabadi, h
 
 > وأناأیضاً لاأکفّرهذاالمولوی العالم الحافظ الحاج، بهذاالخطاء الفکری والخلل النّظری، لایقول هذا الرّجل بوقوع نظیر نبینا لیلزم علیه مایلزم، بل یقول بالإمکان فقط
 
-"And I, too, do not declare this Maulvi, the scholar, the hafiz, the hajji, an unbeliever on account of this error of thought and flaw of reasoning. This man does not hold that a peer of our Prophet actually exists, such that what would follow from that should be imputed to him; he holds only its possibility."^(3)^
+"And I, too, do not declare this Maulvi, the scholar, the hafiz, the hajji, an unbeliever on account of this error of thought and flaw of reasoning. This man does not hold that a peer of our Prophet actually exists, such that what would follow from that should be imputed to him; he holds only its possibility."[^p39-3]
 
-::: {.footnotes}
-(1) Very little information about Maulvi Qalandar Ali Zubairi is available. He had a good library, a large part of which was sold as waste paper a few years ago. I have seen some books from this collection, among them Maulvi Qalandar Ali's copy of some writings on natural philosophy (*Tabi'i*) (which is probably a work of Maulana Khairabadi). Photocopies of this treatise and of some of Maulvi Qalandar Ali's writings, and some originals, are preserved with me.
-
-(2) *Tanzil al-Tanzir fi Nazir al-Bashir wa-l-Nazir*, Maulvi Qalandar Ali Zubairi, p. 184 (Matba'-e Bedbyas, Jammu, under the supervision of Pandit Shankar Nath, 1282 AH). The translation of both passages is Maulvi Zubairi's own; however, the word in parentheses in the translation of the first quotation is the present writer's.
-
-(3) The same book, p. 185. On account of this book, *Tanzil al-Tanzir*, it was claimed for the first time a few years ago that "Maulana Fazl-e Haqq Khairabadi, while being taken as a prisoner to the Andamans, gave his pupil Maulana Qalandar Ali Zubairi the special advice: 'I have not been able to refute *Taqwiyat al-Iman* [Strengthening of Faith] in full; so you must accomplish this task.'" (Foreword to the new edition of *Baghi Hindustan*, by Janab Abd al-Hakim Sharaf Qadiri, p. 38 [Lahore: Ramazan al-Mubarak 1398 AH].) We have doubts about the truth of this statement and about this testament attributed to Maulana Khairabadi. The details will come on some future occasion.
-:::
-
+[^p39-1]: Very little information about Maulvi Qalandar Ali Zubairi is available. He had a good library, a large part of which was sold as waste paper a few years ago. I have seen some books from this collection, among them Maulvi Qalandar Ali's copy of some writings on natural philosophy (*Tabi'i*) (which is probably a work of Maulana Khairabadi). Photocopies of this treatise and of some of Maulvi Qalandar Ali's writings, and some originals, are preserved with me.
+[^p39-2]: *Tanzil al-Tanzir fi Nazir al-Bashir wa-l-Nazir*, Maulvi Qalandar Ali Zubairi, p. 184 (Matba'-e Bedbyas, Jammu, under the supervision of Pandit Shankar Nath, 1282 AH). The translation of both passages is Maulvi Zubairi's own; however, the word in parentheses in the translation of the first quotation is the present writer's.
+[^p39-3]: The same book, p. 185. On account of this book, *Tanzil al-Tanzir*, it was claimed for the first time a few years ago that "Maulana Fazl-e Haqq Khairabadi, while being taken as a prisoner to the Andamans, gave his pupil Maulana Qalandar Ali Zubairi the special advice: 'I have not been able to refute *Taqwiyat al-Iman* [Strengthening of Faith] in full; so you must accomplish this task.'" (Foreword to the new edition of *Baghi Hindustan*, by Janab Abd al-Hakim Sharaf Qadiri, p. 38 [Lahore: Ramazan al-Mubarak 1398 AH].) We have doubts about the truth of this statement and about this testament attributed to Maulana Khairabadi. The details will come on some future occasion.
 
 [p. 40]
 
@@ -916,14 +837,11 @@ After the views of two distinguished pupils of Maulana Fazl-e Haqq Khairabadi, i
 
 > ذُکریوم کُنتُ فِی حضرت مشفقی وأُستادی مولائی سیّدی سندی مولانافضل امام رحمة اللّٰه علیه. وکان تذکرة فی بحث الّذی فی مولانا الشّهید، ومولائی فضل حق غفراللّٰه ذنوبهما، وسترعیوبهما فقال استاذی: لاینبغی لولدی وقرة عینی فضل حق، أن یّبحث مع الّذی، هو إمام محقق عصره، ومدقق دهره، وهو صادقٌ فی دعواه.
 
-"Account of a day when I was in the presence of my kind patron and teacher, my master, my lord, my authority, Maulana Fazl-e Imam (Allah have mercy on him). Mention was made of the dispute that was between Maulana Shahid and my master Fazl-e Haqq (may Allah forgive the sins of them both and cover their faults). My teacher said: 'It does not befit my son, the delight of my eyes, Fazl-e Haqq, to dispute with one who is the leading researcher of his age and the most exacting scholar of his time, and who is truthful in his claim.'"^(1)^
+"Account of a day when I was in the presence of my kind patron and teacher, my master, my lord, my authority, Maulana Fazl-e Imam (Allah have mercy on him). Mention was made of the dispute that was between Maulana Shahid and my master Fazl-e Haqq (may Allah forgive the sins of them both and cover their faults). My teacher said: 'It does not befit my son, the delight of my eyes, Fazl-e Haqq, to dispute with one who is the leading researcher of his age and the most exacting scholar of his time, and who is truthful in his claim.'"[^p40-1]
 
 [The Urdu rendering:] It happened one day, when I was present in the service of my kind patron and teacher, my master, chief and authority, Maulana Fazl-e Imam, that mention was made there of the dispute that was between Shah (Muhammad Ismail) Shahid and Maulana Fazl-e Haqq (may Allah Most High forgive the sins of them both and cover their faults). At that time my teacher (Maulana Fazl-e Imam)
 
-::: {.footnotes}
-(1) *Munji al-Mu'minin*, by Qazi Husain, resident of Ichhra, p. 143 (Matba'-e Jalwa-e Nur, Lahore: 1283 AH). In *Munji al-Mu'minin* (Matba'-e Siddiqi, Lahore: 1300 AH) these words appear on pp. 147–148, but there Maulvi Ibrahim is described, in his own words, as a resident of Bhatinda.
-:::
-
+[^p40-1]: *Munji al-Mu'minin*, by Qazi Husain, resident of Ichhra, p. 143 (Matba'-e Jalwa-e Nur, Lahore: 1283 AH). In *Munji al-Mu'minin* (Matba'-e Siddiqi, Lahore: 1300 AH) these words appear on pp. 147–148, but there Maulvi Ibrahim is described, in his own words, as a resident of Bhatinda.
 
 [p. 41]
 
@@ -963,7 +881,7 @@ and the Messenger ﷺ has said thus.'"
 
 Maulana Muhammad Yaqub says:
 
-"On hearing this I was in such a state that I was drenched with shame and my tongue was tied; and after that I never again had the courage to look him (Shah Muhammad Ismail) in the eye when speaking to him."^(1)^
+"On hearing this I was in such a state that I was drenched with shame and my tongue was tied; and after that I never again had the courage to look him (Shah Muhammad Ismail) in the eye when speaking to him."[^p44-1]
 
 Such a reply, full of faith and resolve, and going fearlessly to dangerous places to teach and urge the commands of the Shari'a, was not the first incident in Shah Muhammad Ismail's life, nor a rare occurrence. Rather, incidents of this kind were a part of his life of struggle and the constant practice of his struggle for the revival of Islam, and they happened day after day. —— On occasions even more delicate than the circumstances of this incident, Shah Shahid remained just as active and energetic as he was at the time Shah Muhammad Yaqub followed him. Those efforts and incidents became a means of guidance and well-being for hundreds and thousands of people; and this incident opened whole volumes of counsel and insight for Shah Muhammad Yaqub, and compelled him to say:
 
@@ -975,10 +893,7 @@ Far weightier than the unanimous opinion of Shah Muhammad Yaqub and of the conte
 
 Even persons only slightly acquainted with the eminence, standing and rank of Shah Abd al-Aziz are well aware of the fact that a single word of endorsement and praise written by the bountiful pen of Shah Sahib is more precious than a thousand words of acknowledgement, and is the loftiest and highest testimony, equally deserving of honour from that age to the present, better than which
 
-::: {.footnotes}
-(1) This and the quotations given above belong to one and the same report. See *Arwah-e Salasa*, pp. 169–170 (Thana Bhawan edition, n.d.), new printing. Maulvi Muhammad Jafar Thanesari has also related this incident on the authority of Shah Muhammad Yaqub, with some additions and minor details. See *Tawarikh-e Ajiba*, entitled *Sawanih-e Ahmadi*, p. 145 (Sufi Company, Pindi Bahauddin; 2nd edition, n.d.).
-:::
-
+[^p44-1]: This and the quotations given above belong to one and the same report. See *Arwah-e Salasa*, pp. 169–170 (Thana Bhawan edition, n.d.), new printing. Maulvi Muhammad Jafar Thanesari has also related this incident on the authority of Shah Muhammad Yaqub, with some additions and minor details. See *Tawarikh-e Ajiba*, entitled *Sawanih-e Ahmadi*, p. 145 (Sufi Company, Pindi Bahauddin; 2nd edition, n.d.).
 
 [p. 45]
 
@@ -992,14 +907,11 @@ Someone who was in regular attendance submitted: "You have said nothing about Sh
 
 > ''اورا در ہیچ و کدامی علم خاص نمی کنم، کسے کہ علم عالم شباب من دیدہ باشد، البتہ داند کہ در ہر علم نمونہ آں مولوی اسماعیل اند''
 
-"I do not single him out for any one science, any one at all. Whoever has seen the learning of my youth will surely know that in every science Maulvi Ismail is a specimen of it."^(1)^
+"I do not single him out for any one science, any one at all. Whoever has seen the learning of my youth will surely know that in every science Maulvi Ismail is a specimen of it."[^p45-1]
 
 [The author's Urdu rendering:] I do not single him out for mastery in any one science; rather, whoever has observed the learning of my youth and prime knows for certain that Maulvi Muhammad Ismail is a specimen of the mastery and excellence I had at that time in all the sciences.
 
-::: {.footnotes}
-(1) *Manzurat al-Su'ada fi Ahwal al-Ghuzat wa-l-Shuhada*, Maulvi Sayyid Muhammad Jafar Naqvi Bastawi, manuscript copy, p. 62, vol. 1 (held at Dar al-Ulum Nadwat al-Ulama, Lucknow; a transcript of the Tonk copy).
-:::
-
+[^p45-1]: *Manzurat al-Su'ada fi Ahwal al-Ghuzat wa-l-Shuhada*, Maulvi Sayyid Muhammad Jafar Naqvi Bastawi, manuscript copy, p. 62, vol. 1 (held at Dar al-Ulum Nadwat al-Ulama, Lucknow; a transcript of the Tonk copy).
 
 [p. 46]
 
@@ -1011,24 +923,19 @@ The details of this gathering and conversation are related by Mulla Ramazani (th
 
 > ''در جواب شاہ فرمودند کہ: ایں چنیں نیست، الحمدللہ کہ از شاگردان من ہر یکے بہ یک یک فضائل من رسیدہ است، مولوی عبدالحیٔ در علم تفسیر نمونۂ من، مولوی رشیدالدین خاں در تحریر جواب سائلاں و علم کلام یادگار علم من اند، و مرزا حسن علی در علم حدیث و یادداشت اسمائے رجال نشان علم من، و مولوی محمد اسحاق در علم فقہ با من ہمراز۔ الحمدللہ اگر ہمہ ایں کساں یک جاں شوند گویا من موجودام''
 
-[The author's Urdu rendering:] In reply he said: "It is not so. Rather, praise be to Allah, each one of my pupils is a specimen of one or another of my accomplishments. Maulvi Abd al-Hayy is my likeness in the science of tafsir; Maulvi Rashid al-Din keeps my memory alive in writing answers to questions and in theology (kalam); Mirza Hasan Ali follows in my footsteps in the science of hadith.^(Tr.1)^ By the grace and favour of Allah, if all these people were gathered in one place, it would be as if I myself were present (in that gathering)."^(1)^
+[The author's Urdu rendering:] In reply he said: "It is not so. Rather, praise be to Allah, each one of my pupils is a specimen of one or another of my accomplishments. Maulvi Abd al-Hayy is my likeness in the science of tafsir; Maulvi Rashid al-Din keeps my memory alive in writing answers to questions and in theology (kalam); Mirza Hasan Ali follows in my footsteps in the science of hadith.[^p46-tr1] By the grace and favour of Allah, if all these people were gathered in one place, it would be as if I myself were present (in that gathering)."[^p46-1]
 
 After this someone submitted:
 
 > ''در حق مولوی محمد اسماعیل ہیچ ارشاد نہ شد''
 
-"You have said nothing about Maulvi Muhammad Ismail."^(Tr.2)^
+"You have said nothing about Maulvi Muhammad Ismail."[^p46-2]
 
 In reply he spoke the words given above: that "Maulvi Muhammad Ismail is, in every science and discipline, a specimen of the fresh learning of my youth."
 
-::: {.footnotes}
-(1) *Manzurat al-Su'ada fi Ahwal al-Ghuzat wa-l-Shuhada*, Maulvi Sayyid Muhammad Jafar Naqvi Bastawi, manuscript copy, p. 62, vol. 1 (held at Dar al-Ulum Nadwat al-Ulama, Lucknow; a transcript of the Tonk copy).
-
-(Tr.1) The author's Urdu rendering leaves out two items of the Persian: Mirza Hasan Ali is "the mark of my learning in the science of hadith *and in remembering the names of the narrators (rijal)*", and the whole clause "and Maulvi Muhammad Ishaq is my confidant in the science of jurisprudence (fiqh)". The Persian also names Rashid al-Din as "Maulvi Rashid al-Din Khan".
-
-(Tr.2) The marker (2) is printed here after the Persian, but no footnote (2) is printed on this page.
-:::
-
+[^p46-1]: *Manzurat al-Su'ada fi Ahwal al-Ghuzat wa-l-Shuhada*, Maulvi Sayyid Muhammad Jafar Naqvi Bastawi, manuscript copy, p. 62, vol. 1 (held at Dar al-Ulum Nadwat al-Ulama, Lucknow; a transcript of the Tonk copy).
+[^p46-tr1]: (Tr.) The author's Urdu rendering leaves out two items of the Persian: Mirza Hasan Ali is "the mark of my learning in the science of hadith *and in remembering the names of the narrators (rijal)*", and the whole clause "and Maulvi Muhammad Ishaq is my confidant in the science of jurisprudence (fiqh)". The Persian also names Rashid al-Din as "Maulvi Rashid al-Din Khan".
+[^p46-2]: (Tr.) The marker (2) is printed here after the Persian, but no footnote (2) is printed on this page.
 
 [p. 47]
 
@@ -1070,14 +977,12 @@ The occasion for the writing of this exalted letter of Hazrat Shah Abd al-Aziz, 
 
 In this situation their weak and baseless (worthless) statements should be regarded as fallen from the level of credibility; and to act on what they have written (and said) is to walk entirely on the road of error and falsehood. May Allah, Glorified and Exalted, keep all Muslims safe and under His protection from these evil beliefs, and grant them the ability to obey Him.
 
-[(Tr.) The two notes printed at the foot of this page have no markers in its text; their markers stand on p. 50, in the address of the letter: note (1) on Munshi Khair al-Din,^(1)^ whose name carries marker (1) there, and note (2) on the source of the letter and its address,^(2)^ marked (2) at the end of the address.]
+[(Tr.) The two notes printed at the foot of this page have no markers in its text; their markers stand on p. 50, in the address of the letter: note (1) on Munshi Khair al-Din,[^p49-1] whose name carries marker (1) there, and note (2) on the source of the letter and its address,[^p49-2] marked (2) at the end of the address.]
 
-::: {.footnotes}
-(1) Munshi Khair al-Din was one of the close associates of Hazrat Shah Abd al-Aziz and among those to whom he addressed letters. His family was connected with Munshi Amin al-Din. Munshi Amin al-Din, the pride of a family of Shaikhs of Bengal, was a very intelligent, shrewd and fortunate young man. From ten or twelve years before the Sayyid's visit to Calcutta, he had been the Company's lawyer (vakil) in Calcutta, and he conducted the government cases for the Company's entire dominion (from the Bay of Bengal to the river Sutlej). For further information see *Sirat-e Sayyid Ahmad Shahid*, vol. 1, p. 312 (Lucknow: 1396 AH). Although no testimony has come to hand, the circumstantial evidence suggests that he was the full brother of Munshi Naim al-Din and a relative [cousin] of Munshi Amin al-Din. From a letter of Hazrat Shah Abd al-Aziz we also learn that Munshi Amin al-Din was childless, and so he had appointed Munshi Naim al-Din as his heir and successor.
+[^p49-1]: Munshi Khair al-Din was one of the close associates of Hazrat Shah Abd al-Aziz and among those to whom he addressed letters. His family was connected with Munshi Amin al-Din. Munshi Amin al-Din, the pride of a family of Shaikhs of Bengal, was a very intelligent, shrewd and fortunate young man. From ten or twelve years before the Sayyid's visit to Calcutta, he had been the Company's lawyer (vakil) in Calcutta, and he conducted the government cases for the Company's entire dominion (from the Bay of Bengal to the river Sutlej). For further information see *Sirat-e Sayyid Ahmad Shahid*, vol. 1, p. 312 (Lucknow: 1396 AH).
+    Although no testimony has come to hand, the circumstantial evidence suggests that he was the full brother of Munshi Naim al-Din and a relative [cousin] of Munshi Amin al-Din. From a letter of Hazrat Shah Abd al-Aziz we also learn that Munshi Amin al-Din was childless, and so he had appointed Munshi Naim al-Din as his heir and successor.
 
-(2) [This letter] is included in the transcribed *Majmu'a-e Tahrirat o Maktubat o Fatawa-e Khanwada-e Wali Allahi* [Collection of the writings, letters and fatwas of the family of Shah Wali Allah], compiled by Khalil Allah Karim Allah Dar Kashmiri (compilation begun 1240 AH), pp. 47–48, 57–58 (photocopy in the possession of the present writer). In the address of the letter, Hafiz Aziz al-Din Muradabadi has also written these further words: "Munshi Naim al-Din Sahib, brother of Munshi Khair al-Din Sahib" (*Akmal al-Bayan*, p. 882); but these words are not in the manuscript copy under consideration. Possibly this is a scribal slip here, and what Hafiz Aziz al-Din Sahib has recorded is correct. And Allah knows best.
-:::
-
+[^p49-2]: [This letter] is included in the transcribed *Majmu'a-e Tahrirat o Maktubat o Fatawa-e Khanwada-e Wali Allahi* [Collection of the writings, letters and fatwas of the family of Shah Wali Allah], compiled by Khalil Allah Karim Allah Dar Kashmiri (compilation begun 1240 AH), pp. 47–48, 57–58 (photocopy in the possession of the present writer). In the address of the letter, Hafiz Aziz al-Din Muradabadi has also written these further words: "Munshi Naim al-Din Sahib, brother of Munshi Khair al-Din Sahib" (*Akmal al-Bayan*, p. 882); but these words are not in the manuscript copy under consideration. Possibly this is a scribal slip here, and what Hafiz Aziz al-Din Sahib has recorded is correct. And Allah knows best.
 
 [p. 50]
 
@@ -1085,7 +990,7 @@ All these extracts are taken from a letter of Shah Abd al-Aziz. This noble lette
 
 > ''انشاء اللہ تعالیٰ! لفافہ ہذا در بلدہ لکھنؤ در سرائے عالی خاں رسیدہ، بمطالعہ سامی منشی خیرالدین صاحب، مجمع محاسن و مناقب، سلمہ اللہ تعالیٰ در آید''
 
-"God willing! May this envelope, reaching the city of Lucknow at the Sarai of Ali Khan, come before the exalted perusal of Munshi Khair al-Din Sahib,^(Tr.1)^ the gathering-place of virtues and merits, may Allah Most High keep him safe."^(Tr.2)^
+"God willing! May this envelope, reaching the city of Lucknow at the Sarai of Ali Khan, come before the exalted perusal of Munshi Khair al-Din Sahib,[^p50-a] the gathering-place of virtues and merits, may Allah Most High keep him safe."[^p50-b]
 
 When he set out on the Hajj journey, Hazrat the Sayyid alighted in Calcutta at the house and garden that Munshi Amin al-Din had bought, and stayed there. [Munshi Amin al-Din] had been corresponding with the Sayyid since before the Hajj journey.
 
@@ -1093,20 +998,14 @@ Munshi Amin al-Din, Naim al-Din and Khair al-Din, all three, had close ties and 
 
 > ''و آں صاحب کہ با سید احمد صاحب بیعت نمودہ اند و توجہ گرفتہ اند، اصلاً محل تردد نیست کہ سید صاحب نزد فقیر ہم صاحب ایں منصب واقف ایں مشرب اند، و بارہا با فقیر نشست و برخواست کردہ اند، و بیعت ہم نمودہ اند۔ بیعت ایشاں گویا تکرار بیعت با فقیر است''
 
-[The author's Urdu rendering:] "As for your having given bay'a to Sayyid Ahmad Sahib and received his spiritual attention (tawajjuh), there is no cause for worry or anxiety in it, because in my opinion the Sayyid is worthy of this office and acquainted with this path. He has sat with me many times and has even given bay'a to me. To give bay'a to him is as though one were renewing bay'a with me."^(1)^
+[The author's Urdu rendering:] "As for your having given bay'a to Sayyid Ahmad Sahib and received his spiritual attention (tawajjuh), there is no cause for worry or anxiety in it, because in my opinion the Sayyid is worthy of this office and acquainted with this path. He has sat with me many times and has even given bay'a to me. To give bay'a to him is as though one were renewing bay'a with me."[^p50-1]
 
-Since this letter is of special importance for Hazrat Shah Abd al-Aziz's own religious and juristic legacy, for "the movement of Sayyid Ahmad Shahid", and for the teachings and writings of Shah Muhammad Ismail, this noble letter has been recorded again and again in various sources, from the time it was written to the present day, in some complete and in others incomplete. But it is being quoted below because this is the most complete text of the letter; for its accuracy and arrangement, and for some minor corrections and additions, the oldest available manuscript copy of this letter has also been used. The letter is as follows:^(2)^
+Since this letter is of special importance for Hazrat Shah Abd al-Aziz's own religious and juristic legacy, for "the movement of Sayyid Ahmad Shahid", and for the teachings and writings of Shah Muhammad Ismail, this noble letter has been recorded again and again in various sources, from the time it was written to the present day, in some complete and in others incomplete. But it is being quoted below because this is the most complete text of the letter; for its accuracy and arrangement, and for some minor corrections and additions, the oldest available manuscript copy of this letter has also been used. The letter is as follows:[^p50-2]
 
-::: {.footnotes}
-(Tr.1) The note for this marker (1) is printed at the foot of the previous page (p. 49, note 1, on Munshi Khair al-Din and his family).
-
-(Tr.2) The note for this marker (2) is printed at the foot of the previous page (p. 49, note 2, on the source of the letter and the wording of its address in *Akmal al-Bayan*). The notes printed at the foot of this page, (1) and (2), belong to the two later markers on this page.
-
-(1) The collection mentioned, p. 490.
-
-(2) Ibid.
-:::
-
+[^p50-a]: (Tr.) The note for this marker (1) is printed at the foot of the previous page (p. 49, note 1, on Munshi Khair al-Din and his family).
+[^p50-b]: (Tr.) The note for this marker (2) is printed at the foot of the previous page (p. 49, note 2, on the source of the letter and the wording of its address in *Akmal al-Bayan*). The notes printed at the foot of this page, (1) and (2), belong to the two later markers on this page.
+[^p50-1]: The collection mentioned, p. 490.
+[^p50-2]: Ibid.
 
 [p. 51]
 
@@ -1154,14 +1053,12 @@ My sincere friend! Regard the (two) scholars mentioned as being among the godly 
 
 My kind patron! Although (words and) phrases of this kind may outwardly be thought to be praise and eulogy of myself, yet to make the truth plain is necessary and obligatory on those who know it; so I did not think it right to turn a blind eye to the truth.
 
-[(Tr.) The two notes printed at the foot of this page have no markers in its text; their markers stand on p. 54: note (1), on the sources of the text of the letter,^(1)^ belongs to the marker at the end of the letter, and note (2), on the source of Hafiz Aziz al-Din's account of the original and its copies,^(2)^ belongs to the marker at the end of that account.]
+[(Tr.) The two notes printed at the foot of this page have no markers in its text; their markers stand on p. 54: note (1), on the sources of the text of the letter,[^p53-1] belongs to the marker at the end of the letter, and note (2), on the source of Hafiz Aziz al-Din's account of the original and its copies,[^p53-2] belongs to the marker at the end of that account.]
 
-::: {.footnotes}
-(1) As has been mentioned, this letter has been quoted in numerous sources. Here it is based principally on the text recorded in the *Majmu'a-e Tahrirat o Fatawa-e Khanwada-e Wali Allahi*, compiled by Karim Allah ibn Khalil Allah Dar (compilation begun 1240 AH), manuscript, pp. 47–48, 57–58. Among printed sources, particular use has been made of *Sirat-e Sayyid Ahmad Shahid* (Allah have mercy on him) by Hazrat Maulana Sayyid Abu al-Hasan Ali (may his shadow endure), vol. 1, pp. 249–251 (6th edition, Lucknow: 1397 AH), and of *Akmal al-Bayan* by Hafiz Aziz al-Din Sahib Muradabadi, pp. 879–880 (Lahore: 1384 AH).
+[^p53-1]: As has been mentioned, this letter has been quoted in numerous sources. Here it is based principally on the text recorded in the *Majmu'a-e Tahrirat o Fatawa-e Khanwada-e Wali Allahi*, compiled by Karim Allah ibn Khalil Allah Dar (compilation begun 1240 AH), manuscript, pp. 47–48, 57–58.
+    Among printed sources, particular use has been made of *Sirat-e Sayyid Ahmad Shahid* (Allah have mercy on him) by Hazrat Maulana Sayyid Abu al-Hasan Ali (may his shadow endure), vol. 1, pp. 249–251 (6th edition, Lucknow: 1397 AH), and of *Akmal al-Bayan* by Hafiz Aziz al-Din Sahib Muradabadi, pp. 879–880 (Lahore: 1384 AH).
 
-(2) *Risala-e Hidayat*, p. 63, by Maulana Mirza Hafiz Allah Beg Muradabadi, printed at Matba'-e Ihtishamiyya, Muradabad, Muharram al-Haram 1309 AH, corresponding to August 1891 CE. *Akmal al-Bayan*, pp. 882–883.
-:::
-
+[^p53-2]: *Risala-e Hidayat*, p. 63, by Maulana Mirza Hafiz Allah Beg Muradabadi, printed at Matba'-e Ihtishamiyya, Muradabad, Muharram al-Haram 1309 AH, corresponding to August 1891 CE. *Akmal al-Bayan*, pp. 882–883.
 
 [p. 54]
 
@@ -1171,22 +1068,17 @@ My kind patron! Although (words and) phrases of this kind may outwardly be thoug
 
 [The author's Urdu translation:]
 
-Both questions will reach you enclosed with this letter; please let me know when they arrive. At present, because of poor health, I have contented myself with this much; for you, the summary needs no elaboration. Allah speaks only the truth and shows the way of guidance [cf. al-Ahzab 33:4]. Peace be upon you!^(Tr.1)^
+Both questions will reach you enclosed with this letter; please let me know when they arrive. At present, because of poor health, I have contented myself with this much; for you, the summary needs no elaboration. Allah speaks only the truth and shows the way of guidance [cf. al-Ahzab 33:4]. Peace be upon you![^p54-tr1]
 
-Postscript: One should wait and see; these people (who have given the fatwa that Hajj has lapsed) will soon write a decree exempting Indians from prayer and fasting. The proof will be that the Prophet of God ﷺ never came to India; and this same proof will be used all the more for exemption from zakat. That is all.^(Tr.2)^
+Postscript: One should wait and see; these people (who have given the fatwa that Hajj has lapsed) will soon write a decree exempting Indians from prayer and fasting. The proof will be that the Prophet of God ﷺ never came to India; and this same proof will be used all the more for exemption from zakat. That is all.[^p54-a]
 
 This letter was written at the time of Sayyid Ahmad Shahid's last journey to Lucknow, or the start of his Hajj journey (late 1237 AH). Its original, which bore Hazrat Shah Abd al-Aziz's seal, was until 1309 AH in the possession of Maulana Turab al-Din Ali Lakhnawi; Maulana Amir Hasan (Sahaswani) saw it there. When Hafiz Aziz al-Din searched for it, he found several copies of it (new and old). He writes:
 
-"A copy of this letter is in the commonplace book (bayaz) of Diwan Shams al-Din Sahib, Diwan of the State of Jabalpur; and from there, through Maulvi Karim Bakhsh Sahib, resident of Jauhari Bazar, Jaipur, it reached the late Janab Maulvi Amir Ahmad Sahib Sahaswani. This same letter, without any addition or omission, was also found with Munshi Amjad Sahib, superintendent of the Department of Stipends (Mahakma-e Manasib) in the State of Bhopal; and a copy of this letter was also found in the commonplace book of certain notables of Bareilly. The late Maulana Amir Hasan used to relate that this original letter was with Maulana Turab al-Din Ali Lakhnawi: 'We saw it with our own eyes.' And Allah Most High knows best."^(Tr.3)^
+"A copy of this letter is in the commonplace book (bayaz) of Diwan Shams al-Din Sahib, Diwan of the State of Jabalpur; and from there, through Maulvi Karim Bakhsh Sahib, resident of Jauhari Bazar, Jaipur, it reached the late Janab Maulvi Amir Ahmad Sahib Sahaswani. This same letter, without any addition or omission, was also found with Munshi Amjad Sahib, superintendent of the Department of Stipends (Mahakma-e Manasib) in the State of Bhopal; and a copy of this letter was also found in the commonplace book of certain notables of Bareilly. The late Maulana Amir Hasan used to relate that this original letter was with Maulana Turab al-Din Ali Lakhnawi: 'We saw it with our own eyes.' And Allah Most High knows best."[^p54-b]
 
-::: {.footnotes}
-(Tr.1) The author's Urdu leaves out the closing clause of the Persian (in Arabic): "and may Allah bless you in your livelihood and in your life to come."
-
-(Tr.2) This marker (1), at the end of the letter, refers to note (1) printed at the foot of the previous page (p. 53), on the sources of the text of the letter given here. No footnotes are printed at the foot of this page.
-
-(Tr.3) This marker (2), at the end of Hafiz Aziz al-Din's account, refers to note (2) printed at the foot of the previous page (p. 53): *Risala-e Hidayat*, p. 63; *Akmal al-Bayan*, pp. 882–883.
-:::
-
+[^p54-tr1]: (Tr.) The author's Urdu leaves out the closing clause of the Persian (in Arabic): "and may Allah bless you in your livelihood and in your life to come."
+[^p54-a]: (Tr.) This marker (1), at the end of the letter, refers to note (1) printed at the foot of the previous page (p. 53), on the sources of the text of the letter given here. No footnotes are printed at the foot of this page.
+[^p54-b]: (Tr.) This marker (2), at the end of Hafiz Aziz al-Din's account, refers to note (2) printed at the foot of the previous page (p. 53): *Risala-e Hidayat*, p. 63; *Akmal al-Bayan*, pp. 882–883.
 
 [p. 55]
 
@@ -1266,12 +1158,9 @@ In any case, through these constant connections Shah Shahid was well acquainted 
 
 This was not a situation over which concerned Muslims and people of learning and righteousness would feel no grief and give no thought to its reform. It too must have been discussed again and again: what is the true cause of this corruption and decay? Where is the source of this error and misguidance? How can it be stopped? How can the evil conduct produced by it be removed? And what are the ways and measures by acting on which Muslims can once again be successful and victorious, and can taste the delight of following the Sharia and the sweetness of faith and certainty?
 
-[(Tr.) The note printed at the foot of this page has no marker in its text. Its marker stands on p. 59, after the quotation from Maulana Abul Kalam Azad, which comes from Azad's *Tazkira*.]^(1)^
+[(Tr.) The note printed at the foot of this page has no marker in its text. Its marker stands on p. 59, after the quotation from Maulana Abul Kalam Azad, which comes from Azad's *Tazkira*.][^p58-1]
 
-::: {.footnotes}
-(1) *Tazkira*, p. 270 (Sahitya Akademi, Delhi, 1968 CE).
-:::
-
+[^p58-1]: *Tazkira*, p. 270 (Sahitya Akademi, Delhi, 1968 CE).
 
 [p. 59]
 
@@ -1279,20 +1168,16 @@ The aspects and questions mentioned above must surely have been considered again
 
 Shah Muhammad Ismail can be counted among exactly such rare individuals of the age. He had the courage to speak the word of truth in the harshest circumstances and the most unfavourable environment, when saying anything of the kind was not easy even in private gatherings, let alone in the open market. But Shah Shahid, through his God-given resolve, carried this word of truth to every street and market with such loudness of voice and such proof and argument that this word, which for a long time had been regarded as an unfamiliar cry, became the heartbeat of the people and the purpose of their lives. Maulana Abul Kalam Azad has written well:
 
-> "The secrets of calling and reforming the community that had been buried in the ruins of old Delhi and the cells of the Kotla now, thanks to this sultan of the age with the resolve of Alexander, raised a tumult in the markets of Shahjahanabad and on the steps of the Jami Masjid, and passing even beyond the shores of India, the talk and the tales of it spread who knows how far. Things that the greatest of men had not dared to say even inside closed cells were now being said, and done, in the open market, and the splashes of the blood of martyrdom were turning words and stories into inscriptions and script and setting them down on the page of the world."^(Tr.1)^
+> "The secrets of calling and reforming the community that had been buried in the ruins of old Delhi and the cells of the Kotla now, thanks to this sultan of the age with the resolve of Alexander, raised a tumult in the markets of Shahjahanabad and on the steps of the Jami Masjid, and passing even beyond the shores of India, the talk and the tales of it spread who knows how far. Things that the greatest of men had not dared to say even inside closed cells were now being said, and done, in the open market, and the splashes of the blood of martyrdom were turning words and stories into inscriptions and script and setting them down on the page of the world."[^p59-a]
 
 ### The cause of this disease and its cure in the view of Shah Muhammad Ismail
 
 The gaze of Shah Muhammad Ismail had reached the true causes of this decline and corruption. He had correctly judged what the real illness was, where it began
 
-[(Tr.) The note printed at the foot of this page belongs to the marker (1) on p. 61, after the quotation beginning "The special bond that Allah Most High has with this community".]^(1)^
+[(Tr.) The note printed at the foot of this page belongs to the marker (1) on p. 61, after the quotation beginning "The special bond that Allah Most High has with this community".][^p59-1]
 
-::: {.footnotes}
-(Tr.1) The note for this marker (1) is printed at the foot of the previous page (p. 58, note 1): *Tazkira*, p. 270 (Sahitya Akademi, Delhi, 1968 CE). The passage is from Azad's *Tazkira*. The note printed at the foot of this page belongs to the marker on p. 61.
-
-(1) *Tarikh-e Da'wat o Azimat*, by Hazrat Maulana Sayyid Abul Hasan Ali Nadwi, may his shadow endure, vol. 5, p. 133 (Lucknow: 1404 AH).
-:::
-
+[^p59-a]: (Tr.) The note for this marker (1) is printed at the foot of the previous page (p. 58, note 1): *Tazkira*, p. 270 (Sahitya Akademi, Delhi, 1968 CE). The passage is from Azad's *Tazkira*. The note printed at the foot of this page belongs to the marker on p. 61.
+[^p59-1]: *Tarikh-e Da'wat o Azimat*, by Hazrat Maulana Sayyid Abul Hasan Ali Nadwi, may his shadow endure, vol. 5, p. 133 (Lucknow: 1404 AH).
 
 [p. 60]
 
@@ -1311,18 +1196,16 @@ and the more its demands and requirements are acted upon, in that same proportio
 
 will keep increasing. And the more this pollution grows, the more moral and social evils will become widespread. For:
 
-> "The special bond that Allah Most High has with this community, and His emphatic promise of support and help, of good pleasure and love, of dominance and honour, rest solely on sound beliefs, on the qualities and characteristics of faith, and above all on a pure and unadulterated belief in tawhid."^(Tr.1)^
+> "The special bond that Allah Most High has with this community, and His emphatic promise of support and help, of good pleasure and love, of dominance and honour, rest solely on sound beliefs, on the qualities and characteristics of faith, and above all on a pure and unadulterated belief in tawhid."[^p61-a]
 
 When sound belief departed and the characteristics of faith were abandoned, when even a hair's breadth of breach appeared in the belief that Allah Most High, exalted be His Majesty, is transcendent and free of any partner, then the door of divine mercy was shut, the glad tidings of help and dominance were annulled, and the thought of progress and rule became meaningless. Unfortunately, at that time, in the early period of Shah Muhammad Ismail, the majority of Muslims were strangers to the reality of tawhid, unaware of its open and hidden effects on deeds, and ignorant of the hidden intrusion of shirk into many of the routines of their lives. Practices of shirk had become part of life. The idea that various elders, and their tombs and graves, had a hand in the governance of the universe and were effective in themselves had taken root in the depths of hearts. In the names of these elders, and at their tombs and graves, all those acts were performed without fear or hesitation that belong exclusively to the One Being without partner and befit Him alone. Therefore the first and most important religious service was to set out, in the plainest words, the fundamental importance of tawhid among Islamic beliefs and its delicacy; to make known openly the lasting and far-reaching harm of even the slightest weakness, carelessness or negligence in belief and practice concerning pure tawhid, and its evil results and effects in this world and the next; and further, to refute continually and forcefully every movement, writing and speech that touches the sanctity of tawhid, and to make clear in the light of the Quran and the Sunna that it is false and rejected: [everything that makes] other than Allah an object of worship,
 
-[(Tr.) The note printed at the foot of this page belongs to the marker (1) on p. 62, after the phrase "I am Ahmad without the mim and Arab without the 'ayn".]^(1)^
+[(Tr.) The note printed at the foot of this page belongs to the marker (1) on p. 62, after the phrase "I am Ahmad without the mim and Arab without the 'ayn".][^p61-1]
 
-::: {.footnotes}
-(Tr.1) No note for this marker (1) is printed on this page. Its note is printed at the foot of p. 59 (note 1): *Tarikh-e Da'wat o Azimat*, by Maulana Sayyid Abul Hasan Ali Nadwi, vol. 5, p. 133 (Lucknow, 1404 AH).
-
-(1) "I am Ahmad without the mim and Arab without the 'ayn." If the mim is removed from Ahmad, Ahad [the One] remains, and if the 'ayn is dropped from Arab, Rabb [Lord] will remain. As if (to repeat unbelief is not unbelief) it were said: "In reality I am the One and the Lord," that is (God forbid, God forbid!) the Being of the Truth, exalted be His Majesty, came into the world in the form of the Master of the Universe ﷺ, or became incarnate in his blessed person. This blasphemous, heretical, ignorant and insolent phrase was common in the gatherings of the Sufis, and it is the height of misfortune that it was considered correct. Yet, far from holding such a belief, even a moment's thought of it and assent to it is enough to put one outside the fold of Islam. (May Allah protect us from it.) چیست یارانِ طریقت بعد ازیں تدبیر ما! "Friends of the Path, what is our remedy after this?"
-:::
-
+[^p61-a]: (Tr.) No note for this marker (1) is printed on this page. Its note is printed at the foot of p. 59 (note 1): *Tarikh-e Da'wat o Azimat*, by Maulana Sayyid Abul Hasan Ali Nadwi, vol. 5, p. 133 (Lucknow, 1404 AH).
+[^p61-1]: "I am Ahmad without the mim and Arab without the 'ayn." If the mim is removed from Ahmad, Ahad [the One] remains, and if the 'ayn is dropped from Arab, Rabb [Lord] will remain. As if (to repeat unbelief is not unbelief) it were said: "In reality I am the One and the Lord," that is (God forbid, God forbid!) the Being of the Truth, exalted be His Majesty, came into the world in the form of the Master of the Universe ﷺ, or became incarnate in his blessed person. This blasphemous, heretical, ignorant and insolent phrase was common in the gatherings of the Sufis, and it is the height of misfortune that it was considered correct. Yet, far from holding such a belief, even a moment's thought of it and assent to it is enough to put one outside the fold of Islam. (May Allah protect us from it.)
+    چیست یارانِ طریقت بعد ازیں تدبیر ما!
+    "Friends of the Path, what is our remedy after this?"
 
 [p. 62]
 
@@ -1332,17 +1215,14 @@ prostrated to, the fulfiller of needs, the All-Hearing and All-Seeing, finds sup
 
 After tawhid and what is connected with it, the second most important belief is the true recognition of the station and rank of the prophets (peace be upon them), the proper acceptance of their message and call, obedience to their commands, and carrying them out without addition or reduction. For this the only means now is to imitate the excellent example of the Pride of the Messengers, the Master of the Prophets and Messengers ﷺ, and to follow his exalted sayings completely. Without this certainty and belief neither is the belief in tawhid accepted nor is following the earlier prophets (peace be upon them) of any avail. But in that age, when certainty in the oneness of Allah and the basic lesson of tawhid had themselves been forgotten, how could beliefs and ideas about the prophets (peace be upon them) have remained sound and correct? Accordingly, in this matter too, excess and deficiency were the common manner.
 
-On the one hand, people regarded the prophets (peace be upon them) as virtually the shadow of God, as having a hand in the governance of the universe, and even (to repeat unbelief is not unbelief) as the bodily existence and embodiment of Allah Most High. And towards the exalted station of the Master of the Prophets himself (peace be upon them) (who was, on the face of this earth, the prophet most free of shirk, the highest exponent of tawhid, and the most exalted and greatest of prophets), such audacity and insolence were shown that no insolence and no injury could be graver, and no way could be worse by which the sanctity and purity of the office of prophethood could (dust be in my mouth) be trampled and stained. The words fabricated by some fool, "انا احمد بلا میم وعرب بلا عین" ["I am Ahmad without the mim and Arab without the 'ayn"],^(Tr.1)^ had been accepted as an established doctrine and belief. Quite well-educated people, and persons attached to khanqahs and to scholars and the righteous, used to write and quote this absurd phrase as a proof in their writings and gatherings, although the fabricated, baseless and unreal nature of these nonsensical phrases is evident from the words themselves. But:
+On the one hand, people regarded the prophets (peace be upon them) as virtually the shadow of God, as having a hand in the governance of the universe, and even (to repeat unbelief is not unbelief) as the bodily existence and embodiment of Allah Most High. And towards the exalted station of the Master of the Prophets himself (peace be upon them) (who was, on the face of this earth, the prophet most free of shirk, the highest exponent of tawhid, and the most exalted and greatest of prophets), such audacity and insolence were shown that no insolence and no injury could be graver, and no way could be worse by which the sanctity and purity of the office of prophethood could (dust be in my mouth) be trampled and stained. The words fabricated by some fool, "انا احمد بلا میم وعرب بلا عین" ["I am Ahmad without the mim and Arab without the 'ayn"],[^p62-1] had been accepted as an established doctrine and belief. Quite well-educated people, and persons attached to khanqahs and to scholars and the righteous, used to write and quote this absurd phrase as a proof in their writings and gatherings, although the fabricated, baseless and unreal nature of these nonsensical phrases is evident from the words themselves. But:
 
 > إذا کان الطِّباع طباع سوء
 > فلا أدب یفید ولا أدیب
 > "When natures are evil natures,
 > neither education avails, nor educator."
 
-::: {.footnotes}
-(Tr.1) The marker (1) is printed here, but no footnote appears at the foot of this page. The note explaining this phrase ("I am Ahmad without the mim...") is printed at the foot of the preceding page (p. 61, note 1).
-:::
-
+[^p62-1]: (Tr.) The marker (1) is printed here, but no footnote appears at the foot of this page. The note explaining this phrase ("I am Ahmad without the mim...") is printed at the foot of the preceding page (p. 61, note 1).
 
 [p. 63]
 
@@ -1356,12 +1236,9 @@ It had become the temper and the custom that if the obligatory prayers were aban
 
 The tree had been attacked by weevils; the matter had passed from the branches and reached the roots. There was a fear that if this garden were not at once watered with a fervent call to faith
 
-[(Tr.) The note printed at the foot of this page has no marker in its text. Its marker stands on p. 65, after the hadith phrase "ما أنا علیه وأصحابي" ("that on which I and my Companions are").]^(1)^
+[(Tr.) The note printed at the foot of this page has no marker in its text. Its marker stands on p. 65, after the hadith phrase "ما أنا علیه وأصحابي" ("that on which I and my Companions are").][^p63-1]
 
-::: {.footnotes}
-(1) This is a phrase from a noble hadith, the gist of which is that the correct path is the one on which I and my Companions act.
-:::
-
+[^p63-1]: This is a phrase from a noble hadith, the gist of which is that the correct path is the one on which I and my Companions act.
 
 [p. 64]
 
@@ -1377,16 +1254,13 @@ Shah Muhammad Ismail knew that until the community's forgotten lesson was refres
 
 [p. 65]
 
-All the dishonest dealings and immoralities current in their surroundings, and the practices prevailing against the Sharia and its way, were to be shown, by proofs so clear that they would sink into the heart, to be contrary to Islam and to the Quran and Sunna and opposed to the purposes for which the prophets (peace be upon them) were sent, so that guidance and error, the way of religion and Sharia and the road of unbelief and darkness, would become evident to them of themselves. Reading and hearing it, they would see as if with their own eyes that one road is the one of which it was said, "مَا أنَا عَلیهِ وَأصْحَابِی" ["that on which I and my Companions are"],^(Tr.1)^ and another road is the one that leads straight to imitating the enemies of God and to the pits of Hell. In identifying these roads, whatever proofs from the Quran and Sunna were needed, and whatever arguments and quotations from creed and theology the occasion called for, these too should be set out with full elegance, clarity and detail: set out so that even opponents would be compelled to admit that the truth is what is being said, and that the road we are following is the road of darkness and a way running parallel to the Sunna and the Sharia.
+All the dishonest dealings and immoralities current in their surroundings, and the practices prevailing against the Sharia and its way, were to be shown, by proofs so clear that they would sink into the heart, to be contrary to Islam and to the Quran and Sunna and opposed to the purposes for which the prophets (peace be upon them) were sent, so that guidance and error, the way of religion and Sharia and the road of unbelief and darkness, would become evident to them of themselves. Reading and hearing it, they would see as if with their own eyes that one road is the one of which it was said, "مَا أنَا عَلیهِ وَأصْحَابِی" ["that on which I and my Companions are"],[^p65-1] and another road is the one that leads straight to imitating the enemies of God and to the pits of Hell. In identifying these roads, whatever proofs from the Quran and Sunna were needed, and whatever arguments and quotations from creed and theology the occasion called for, these too should be set out with full elegance, clarity and detail: set out so that even opponents would be compelled to admit that the truth is what is being said, and that the road we are following is the road of darkness and a way running parallel to the Sunna and the Sharia.
 
 The real fact is that Hazrat Shah Muhammad Ismail carried out this great service, too, with such excellence, such fearlessness and such daring as even the boldest and most lion-hearted did not dare. Through his sermons Shah Shahid showed hundreds of thousands, indeed millions, of people the way of the Sharia. He created a taste for following the Sunna, and awakened a powerful longing to spend life solely in obedience to Allah Most High and to the noble Messenger ﷺ.
 
 **Third:** To search for, train and prepare such individuals and men as would be ready at all times to sacrifice themselves for the service of Islam and the revival of the firm religion, and in whose private lives, conduct and character the sense of following the Sharia at every step, and the passion for following the Sunna, would become so firm, so deep-rooted and so intense that no calamity in the world, no misfortune however great befalling their lives and property, their children and families, and no event or trial however harsh could turn them a hair's breadth from this road, and no difficulty however great could become a stumbling block in their path or an obstacle to their struggle. These people should be immersed in the conception of the oneness of Allah, and intoxicated and filled with the requirements and demands of tawhid and with the struggle [for it]. Following the Sunna should be their habit, and teaching the Quran and Sunna the purpose of their lives. They should be so firm in their resolve and so loyal to their goal that at no time and in no condition would their step stray from the road, and no
 
-::: {.footnotes}
-(Tr.1) No footnote is printed at the foot of this page. The note for this marker appears at the foot of p. 63: "This is a phrase from a noble hadith, the gist of which is that the correct path is the one on which I and my Companions act." The hadith is in al-Tirmidhi, *Jami'*, no. 2641.
-:::
-
+[^p65-1]: (Tr.) No footnote is printed at the foot of this page. The note for this marker appears at the foot of p. 63: "This is a phrase from a noble hadith, the gist of which is that the correct path is the one on which I and my Companions act." The hadith is in al-Tirmidhi, *Jami'*, no. 2641.
 
 [p. 66]
 
@@ -1405,20 +1279,17 @@ It seems that grief over the community's straying had surged in Shah Muhammad Is
 > بھٹکے ہوئے آہو کو پھر سوئے حرم لے چل
 > "Lead the straying deer back once more towards the Sanctuary."
 
-It was this book that became the signpost for the movement of Sayyid Ahmad Shahid. This very book is an important document of its age on the call to tawhid, the call to follow the Sunna, and the abandonment of innovations and customs. When the contents of this book expanded, they appeared in the form of *Taqwiyat al-Iman*; and when the message of this book changed into the form of a movement, it manifested itself in the shape of the movement of Sayyid Ahmad Shahid. When this same message was perfumed and made fragrant with the wealth of action, the stream of raising high the word of Allah burst forth from it. From it the Muslims received the glad tidings of new life; through it the bond of the Muslims of the Subcontinent with Islam was made firm, and the tie of religion and faith, which had long been growing weak and of which only faint traces remained, was renewed and strengthened. With its help the scholars learned once again to search for pearls in the treasury of the hadiths. It lit the lamp of following the Sunna. It recalled the forgotten lesson of "مَنْ أحْدَثَ فِي دِیْنِنا ھٰذا فَھُوَرَدٌّ" ["Whoever introduces [something new] into this religion of ours, it is rejected"].^(Tr.1)^ Through it came the courage to sacrifice one's life in the way of God while still living.
+It was this book that became the signpost for the movement of Sayyid Ahmad Shahid. This very book is an important document of its age on the call to tawhid, the call to follow the Sunna, and the abandonment of innovations and customs. When the contents of this book expanded, they appeared in the form of *Taqwiyat al-Iman*; and when the message of this book changed into the form of a movement, it manifested itself in the shape of the movement of Sayyid Ahmad Shahid. When this same message was perfumed and made fragrant with the wealth of action, the stream of raising high the word of Allah burst forth from it. From it the Muslims received the glad tidings of new life; through it the bond of the Muslims of the Subcontinent with Islam was made firm, and the tie of religion and faith, which had long been growing weak and of which only faint traces remained, was renewed and strengthened. With its help the scholars learned once again to search for pearls in the treasury of the hadiths. It lit the lamp of following the Sunna. It recalled the forgotten lesson of "مَنْ أحْدَثَ فِي دِیْنِنا ھٰذا فَھُوَرَدٌّ" ["Whoever introduces [something new] into this religion of ours, it is rejected"].[^p67-a] Through it came the courage to sacrifice one's life in the way of God while still living.
 
 In short, this little book helped and guided the Muslim community of the Subcontinent in countless respects. It is said of certain works of a few distinguished scholars of the old period: "لَمْ یَسْبِقْ مِثلہٗ" ["nothing like it had come before"]. The same thing, the same words, can be said without hesitation of *Radd al-Ishrak* as well. For from the composition of the letters of Hazrat Mujaddid-e Alf-e Thani (Allah have mercy on him) down to the composition of *Radd al-Ishrak*, *Radd al-Ishrak* is the first book that gave Muslims a most powerful and plain call to return to true Islam, to be steadfast in tawhid, to hold fast to the Sunna, and to abandon everything contrary to the Sunna, every custom and every innovation. Although in the hundred years before it two or three other books had been written on this subject, their tone was not so lofty, their call not so well-argued, and their effect not so manifest to the world.
 
 Although *Radd al-Ishrak* looks like a short little book, a whole world of meaning dwells in it. From the verses of the Holy Quran it makes clear, with proofs and with beauty, that Allah Most High, exalted be His Majesty, is without like or equal. From the Prophet's hadiths too it argues so well that its equal is hard to find. The effects of shirk are set out from various angles, following the Sunna
 
-::: {.footnotes}
-(1) See *Radd al-Ishrak*, edited by Muhammad Aziz Shams (Lahore: 1404 AH); also *al-Idrak li-Takhrij Ahadith Radd al-Ishrak* by Nawab Siddiq Hasan Khan, included in *Qutf al-Thamar li-'Aqidat Ahl al-Athar* [as printed, for *Qatf al-Thamar*] (Matba'-e Nizami, Kanpur, 1290 AH). (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 68, after the words "*al-Idrak*".
+[^p67-1]: See *Radd al-Ishrak*, edited by Muhammad Aziz Shams (Lahore: 1404 AH); also *al-Idrak li-Takhrij Ahadith Radd al-Ishrak* by Nawab Siddiq Hasan Khan, included in *Qutf al-Thamar li-'Aqidat Ahl al-Athar* [as printed, for *Qatf al-Thamar*] (Matba'-e Nizami, Kanpur, 1290 AH). (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 68, after the words "*al-Idrak*".
 
-(2) *Shah Muhammad Ismail Shahid*, edited by Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 69, at the end of Shah Muhammad Ismail's four Persian verses.
+[^p67-2]: *Shah Muhammad Ismail Shahid*, edited by Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 69, at the end of Shah Muhammad Ismail's four Persian verses.
 
-(Tr.1) The hadith of A'isha (Allah be pleased with her) is recorded by al-Bukhari (no. 2697) and Muslim (no. 1718) in the wording "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ" ("Whoever introduces into this affair of ours something that is not of it, it is rejected"). The author quotes it from memory with "دیننا" (our religion) for "أمرنا" (our affair).
-:::
-
+[^p67-a]: (Tr.) The hadith of A'isha (Allah be pleased with her) is recorded by al-Bukhari (no. 2697) and Muslim (no. 1718) in the wording "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ" ("Whoever introduces into this affair of ours something that is not of it, it is rejected"). The author quotes it from memory with "دیننا" (our religion) for "أمرنا" (our affair).
 
 [p. 68]
 
@@ -1431,17 +1302,14 @@ the necessity and obligation [of following the Sunna], and the duty to keep away
 > اعلم أنّ الإشراك ...الّذی أنزل الکتب الالٰھیة لإبطاله وبعث الأنبیاء لمحقه...لیس مقصوراً علی أن یعتقد أحد أنّ معبوده مماثل للربّ تبارك وتعالیٰ فی وجوب الوجود، أو إحاطة العلم بجمیع الکائنات، أو الخالقیة لأصول العوالم، کالسّماء والأرض، أو التّصرّف فی جمیع الممکنات
 > "Know that associationism (ishrak) ... for the abolition of which the divine Books were sent down, and to efface which the prophets were sent ... is not confined to someone's believing that the object of his worship is like the Lord, Blessed and Exalted, in necessity of existence, or in knowledge encompassing all beings, or in being creator of the foundations of the worlds, such as the heavens and the earth, or in having disposal over all contingent things."
 
-This opening agrees with the Lucknow copy and with *al-Idrak*,^(Tr.1)^ but the other manuscript copies of *Radd al-Ishrak* begin with the words "al-ishrak" of the chapter heading "Bab al-ijtinab" [Chapter on avoiding (associationism)]. At its end these words are recorded:
+This opening agrees with the Lucknow copy and with *al-Idrak*,[^p68-1] but the other manuscript copies of *Radd al-Ishrak* begin with the words "al-ishrak" of the chapter heading "Bab al-ijtinab" [Chapter on avoiding (associationism)]. At its end these words are recorded:
 
 > قال المؤلّف: ھذہ أبواب من التزیین، قد نھی النّبی صلی اللّٰہ علیه وسلم عنھا، وأبواب أخر منه ترکناھا مخافة التّطویل
 > "The author said: These are chapters on adornment, which the Prophet ﷺ forbade; and other chapters of it we have left out for fear of lengthiness."
 
 Although the discussions as they stand are complete on both sides, one feels that the author still intended something more but did not get the opportunity, which is why the last discussions, and especially the very last pages and lines, are incomplete. If the author had ended his book on these very lines, which are the last lines of the known copies, then it would have needed the kind of words or indications that authors usually place at the end of a book, from which it becomes plain that the book is ending here. Despite the absence of these words, although each chapter of the book is satisfactory in its own place,
 
-::: {.footnotes}
-(Tr.1) No footnote is printed at the foot of this page. The note for this marker (1) is footnote (1) printed at the foot of p. 67 (*Radd al-Ishrak*, ed. Muhammad Aziz Shams; Nawab Siddiq Hasan Khan's *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*).
-:::
-
+[^p68-1]: (Tr.) No footnote is printed at the foot of this page. The note for this marker (1) is footnote (1) printed at the foot of p. 67 (*Radd al-Ishrak*, ed. Muhammad Aziz Shams; Nawab Siddiq Hasan Khan's *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*).
 
 [p. 69]
 
@@ -1454,20 +1322,17 @@ So far as my humble knowledge goes, no historian or biographer has mentioned whe
 > گوید ایں بندۂ ضعیف و رذیل — نام او ہست عاجز اسماعیل
 > ایں احادیث چند جمع شدہ — کہ ازاں اصل شرک قمع شدہ
 > طرفہ تر آنکہ ایں حدیث نبی — شد مؤید بقول رب قوی
-> آنچہ تقدیم اولاً کردم — رداشراک مجملاً کردم^(Tr.1)^
+> آنچہ تقدیم اولاً کردم — رداشراک مجملاً کردم[^p69-1]
 
 **Translation:**
 
-> This weak and lowly servant, whose name is Muhammad Ismail, says: I have collected these few hadiths, by which the root of shirk is cut. The delightful thing is that these hadiths are confirmed by the words of the Almighty. As I have said at the beginning, (through them) a brief light is thrown on the refutation of associationism.^(Tr.2)^
+> This weak and lowly servant, whose name is Muhammad Ismail, says: I have collected these few hadiths, by which the root of shirk is cut. The delightful thing is that these hadiths are confirmed by the words of the Almighty. As I have said at the beginning, (through them) a brief light is thrown on the refutation of associationism.[^p69-a]
 
 The verses quoted above have been reproduced again and again in many articles and writings, but none of those who quoted them paid any attention to their significance. It was something to think about that every single letter of *Radd al-Ishrak*, from beginning to end, is in Arabic; that its subject is the refutation of shirk and innovations with reference to the Quran and hadith; and that the work has no connection at all with Persian language and literature. If, in spite of this, the author of *Radd al-Ishrak* writes something in Persian in this Arabic book of his, it needed to be read with attention. On such occasions, even if such entries were by someone other than the author of the book, it would not be right to ignore their meaning; and when the author departs from his own manner, and against the common custom and practice of authors, writes Persian verses on a book of hadith and creed written in Arabic, this was of extraordinary importance. In this way the author certainly wishes to point to some aspect of the book that is not mentioned in the book itself. If the purpose of these verses were [only] the scholarly and useful side of the book, or its
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (2), and no footnote is printed at the foot of this page. Its note is footnote (2) printed at the foot of p. 67: *Shah Muhammad Ismail Shahid*, ed. Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE).
+[^p69-1]: (Tr.) This marker is printed as (2), and no footnote is printed at the foot of this page. Its note is footnote (2) printed at the foot of p. 67: *Shah Muhammad Ismail Shahid*, ed. Maulana Nasim Ahmad Faridi (Lucknow, 1977 CE).
 
-(Tr.2) The author's Urdu rendering is free. The Persian reads literally: "Thus says this weak and lowly servant, whose name is the helpless Ismail: These few hadiths have been gathered, by which the root of shirk has been uprooted. More remarkable still, this hadith of the Prophet has been confirmed by the word of the Mighty Lord. What I first put forward, I have made, in brief, a refutation of associationism (*radd-e ishrak*)."
-:::
-
+[^p69-a]: (Tr.) The author's Urdu rendering is free. The Persian reads literally: "Thus says this weak and lowly servant, whose name is the helpless Ismail: These few hadiths have been gathered, by which the root of shirk has been uprooted. More remarkable still, this hadith of the Prophet has been confirmed by the word of the Mighty Lord. What I first put forward, I have made, in brief, a refutation of associationism (*radd-e ishrak*)."
 
 [p. 70]
 
@@ -1481,14 +1346,11 @@ The detailed table is as follows:
 
 | گوید | ایں | بندۂ | ضعیف | ورذیل | |
 |---|---|---|---|---|---|
-| 40 | 61 | 62 | 960 | 946 | = 2069 total^(Tr.1)^ |
+| 40 | 61 | 62 | 960 | 946 | = 2069 total[^p70-a] |
 
-::: {.footnotes}
-(1) Here too one hundred and nine [109, the "spoken" (malfuzi) letter values] are intended. (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 71, on the word "ازاں" in the table of the first of the last three couplets (method C). By its letters ازاں is worth 59; the author takes 109, as he did for آں چہ in method B.
+[^p70-1]: Here too one hundred and nine [109, the "spoken" (malfuzi) letter values] are intended. (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 71, on the word "ازاں" in the table of the first of the last three couplets (method C). By its letters ازاں is worth 59; the author takes 109, as he did for آں چہ in method B.
 
-(Tr.1) The values are as printed. By its letters بندۂ (ب 2, ن 50, د 4, ہ 5) is 61; the printed 62 counts the hamza of the izafat as 1 (alif), and the total 2069 depends on this. The author treats the hamza the same way in مؤئید (61) on p. 72. The second hemistich (p. 71) checks: نام او 98 + ہست 465 + عاجز 81 + اسماعیل 212 = 856, and 2069 − 856 = 1213.
-:::
-
+[^p70-a]: (Tr.) The values are as printed. By its letters بندۂ (ب 2, ن 50, د 4, ہ 5) is 61; the printed 62 counts the hamza of the izafat as 1 (alif), and the total 2069 depends on this. The author treats the hamza the same way in مؤئید (61) on p. 72. The second hemistich (p. 71) checks: نام او 98 + ہست 465 + عاجز 81 + اسماعیل 212 = 856, and 2069 − 856 = 1213.
 
 [p. 71]
 
@@ -1513,16 +1375,14 @@ In the last couplet of this chronogram, "آنچہ تقدیم اولاً کردم
 |---|---|---|---|---|---|
 | 61 | 524 | 57 | 113 | 309 | = 1064 |
 
-| کہ | ازاں^(Tr.1)^ | اصل | شرک | قمع | شدہ |
+| کہ | ازاں[^p71-a] | اصل | شرک | قمع | شدہ |
+|---|---|---|---|---|---|
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (on Shahid Nuhi) but footnote (1) printed at the foot of p. 70: "Here too one hundred and nine [109, the 'spoken' (malfuzi) letter values] are intended". The value 109 for ازاں appears in the table on p. 72.
+[^p71-a]: (Tr.) This marker is printed as (1). Its note is not this page's footnote (1) (on Shahid Nuhi) but footnote (1) printed at the foot of p. 70: "Here too one hundred and nine [109, the 'spoken' (malfuzi) letter values] are intended". The value 109 for ازاں appears in the table on p. 72.
 
-(1) My respected Shahid Nuhi Muzaffarnagari (who was among the pupils of Nuh Narwi) guided me to this last aspect or artifice; I am obliged and grateful to him. جزاہ اللّٰہ تعالیٰ خیر الجزاء [May Allah Most High give him the best reward]. (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 72, after the final sum "230 + 794 + 189 = 1213 AH" that completes method C.
+[^p71-1]: My respected Shahid Nuhi Muzaffarnagari (who was among the pupils of Nuh Narwi) guided me to this last aspect or artifice; I am obliged and grateful to him. جزاہ اللّٰہ تعالیٰ خیر الجزاء [May Allah Most High give him the best reward]. (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 72, after the final sum "230 + 794 + 189 = 1213 AH" that completes method C.
 
-(2) Maulana Imtiyaz Ali Arshi has mentioned some features of the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi in one of his articles. See *Maqalat-e Arshi* (vol. 1, published by Majlis-e Taraqqi-e Adab, Lahore). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 73, after the statement that Hakim Ghulam Muhyi al-Din's library was distinguished for its size and special features.
-:::
-
+[^p71-2]: Maulana Imtiyaz Ali Arshi has mentioned some features of the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi in one of his articles. See *Maqalat-e Arshi* (vol. 1, published by Majlis-e Taraqqi-e Adab, Lahore). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 73, after the statement that Hakim Ghulam Muhyi al-Din's library was distinguished for its size and special features.
 
 [p. 72]
 
@@ -1531,7 +1391,7 @@ In the last couplet of this chronogram, "آنچہ تقدیم اولاً کردم
 | 25 | 109 | 121 | 520 | 210 | 309 | = 1294 |
 | | | | | | difference | 230 |
 
-**Second couplet:**^(Tr.2)^
+**Second couplet:**[^p72-b]
 
 | طرفہ | تر | آں کہ | ایں | حدیث | نبی | |
 |---|---|---|---|---|---|---|
@@ -1549,22 +1409,19 @@ In the last couplet of this chronogram, "آنچہ تقدیم اولاً کردم
 
 Now put together these differences of the three couplets, and here is the result:
 
-230 + 794 + 189 = 1213 AH^(Tr.1)^
+230 + 794 + 189 = 1213 AH[^p72-a]
 
-After this analysis no doubt remains that *Radd al-Ishrak* is a work of 1213 AH / 1797–98 CE. At that time Shah Muhammad Ismail was only nineteen or twenty years old (born 1193 AH). That is to say, even in his early youth Shah Muhammad Ismail Shahid's vision was so lofty, his thought so sound and his observation so astonishing that he had already at that time correctly grasped the disease of the Muslims, and had also chosen the one means of treating and curing it, the unfailing means of rising out of this decline and degradation, and the straight path by walking on which they could bring their boat to shore and make their journey to their destination easy and sure. It is this very excellence and this very depth of insight of Shah Shahid that has made him the imam and leader of his own age, of his contemporaries and of later times. و ذلك فضل اللّٰه [And that is the bounty of Allah].^(Tr.3)^
+After this analysis no doubt remains that *Radd al-Ishrak* is a work of 1213 AH / 1797–98 CE. At that time Shah Muhammad Ismail was only nineteen or twenty years old (born 1193 AH). That is to say, even in his early youth Shah Muhammad Ismail Shahid's vision was so lofty, his thought so sound and his observation so astonishing that he had already at that time correctly grasped the disease of the Muslims, and had also chosen the one means of treating and curing it, the unfailing means of rising out of this decline and degradation, and the straight path by walking on which they could bring their boat to shore and make their journey to their destination easy and sure. It is this very excellence and this very depth of insight of Shah Shahid that has made him the imam and leader of his own age, of his contemporaries and of later times. و ذلك فضل اللّٰه [And that is the bounty of Allah].[^p72-c]
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (1). Its note is not this page's footnote (1) (Faridi's *Tazkira*, p. 35) but footnote (1) printed at the foot of p. 71, in which the author thanks Shahid Nuhi Muzaffarnagari for pointing out "this last aspect or artifice", i.e. method C, which ends here.
+[^p72-a]: (Tr.) This marker is printed as (1). Its note is not this page's footnote (1) (Faridi's *Tazkira*, p. 35) but footnote (1) printed at the foot of p. 71, in which the author thanks Shahid Nuhi Muzaffarnagari for pointing out "this last aspect or artifice", i.e. method C, which ends here.
 
-(Tr.2) The figures in these tables are given as printed, but four of the word values contain printing errors. Recomputed: طرفہ (ط 9, ر 200, ف 80, ہ 5) = 294, not 289; حدیث (ح 8, د 4, ی 10, ث 500) = 522, not 524 (524 is the value of احادیث in the previous table); بقول (ب 2, ق 100, و 6, ل 30) = 138, not 38; and کردم in the third couplet (ک 20, ر 200, د 4, م 40) = 264, as printed on p. 71, not 364. The two errors in the first line cancel out, and the row totals are correct: 294 + 600 + 76 + 61 + 522 + 62 = 1615; 304 + 61 + 138 + 202 + 116 = 821; 59 + 554 + 38 + 264 = 915. The differences (1294 − 1064 = 230; 1615 − 821 = 794; 1104 − 915 = 189) and the final sum 1213 are therefore correct. As on p. 70, the hamza is counted as 1 (مؤئید = 61), آ as 1 (آں کہ = 76), and ازاں is taken as 109 (see footnote (1) on p. 70). The author's "first, second, third couplet" here are the second, third and fourth couplets of the poem.
+[^p72-b]: (Tr.) The figures in these tables are given as printed, but four of the word values contain printing errors. Recomputed: طرفہ (ط 9, ر 200, ف 80, ہ 5) = 294, not 289; حدیث (ح 8, د 4, ی 10, ث 500) = 522, not 524 (524 is the value of احادیث in the previous table); بقول (ب 2, ق 100, و 6, ل 30) = 138, not 38; and کردم in the third couplet (ک 20, ر 200, د 4, م 40) = 264, as printed on p. 71, not 364. The two errors in the first line cancel out, and the row totals are correct: 294 + 600 + 76 + 61 + 522 + 62 = 1615; 304 + 61 + 138 + 202 + 116 = 821; 59 + 554 + 38 + 264 = 915. The differences (1294 − 1064 = 230; 1615 − 821 = 794; 1104 − 915 = 189) and the final sum 1213 are therefore correct. As on p. 70, the hamza is counted as 1 (مؤئید = 61), آ as 1 (آں کہ = 76), and ازاں is taken as 109 (see footnote (1) on p. 70). The author's "first, second, third couplet" here are the second, third and fourth couplets of the poem.
 
-(Tr.3) A Quranic phrase: "ذَٰلِكَ فَضْلُ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ" ("That is the bounty of Allah, which He gives to whom He wills") (al-Ma'ida 5:54; al-Hadid 57:21; al-Jumu'a 62:4).
+[^p72-c]: (Tr.) A Quranic phrase: "ذَٰلِكَ فَضْلُ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ" ("That is the bounty of Allah, which He gives to whom He wills") (al-Ma'ida 5:54; al-Hadid 57:21; al-Jumu'a 62:4).
 
-(1) *Tazkira-e Shah Muhammad Ismail*, by Maulana Nasim Ahmad Faridi (Allah have mercy on him), p. 35 (Lucknow: 1977 CE). (Tr.) Although a marker (1) is printed on this page, it belongs to the note printed on p. 71 (see the note above). This note's own marker (1) stands on p. 73, at the end of the passage quoted from Maulana Faridi about the Meerut copy ("...in which 1243 AH is probably engraved").
+[^p72-1]: *Tazkira-e Shah Muhammad Ismail*, by Maulana Nasim Ahmad Faridi (Allah have mercy on him), p. 35 (Lucknow: 1977 CE). (Tr.) Although a marker (1) is printed on this page, it belongs to the note printed on p. 71 (see the note above). This note's own marker (1) stands on p. 73, at the end of the passage quoted from Maulana Faridi about the Meerut copy ("...in which 1243 AH is probably engraved").
 
-(2) *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Nadwat al-Ulama* [Catalogue of Arabic manuscripts of Nadwat al-Ulama], compiled by Idara-e Tahqiqat-e Farsi, Iran, p. 325 (Delhi: 1406 AH). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 74, after the statement that the Allama Shibli Library of Nadwat al-Ulama holds two copies of *Radd al-Ishrak*.
-:::
-
+[^p72-2]: *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Nadwat al-Ulama* [Catalogue of Arabic manuscripts of Nadwat al-Ulama], compiled by Idara-e Tahqiqat-e Farsi, Iran, p. 325 (Delhi: 1406 AH). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 74, after the statement that the Allama Shibli Library of Nadwat al-Ulama holds two copies of *Radd al-Ishrak*.
 
 [p. 73]
 
@@ -1574,13 +1431,13 @@ Although *Radd al-Ishrak* was extremely popular and well known in the time of th
 
 **1. The Meerut copy, written in the author's lifetime**
 
-This copy passed under the eyes of Maulana Nasim Ahmad Faridi in a madrasa in Meerut, and the Maulana has given a short description of it. According to the Maulana's information, this copy is the oldest copy of *Radd al-Ishrak*, probably written in the author's lifetime, and is one of the few remaining books from the library of the famous physician of Meerut, Hakim Ghulam Muhyi al-Din. In its day the library of Hakim Ghulam Muhyi al-Din was distinguished for its size and for certain special features.^(Tr.1)^ Maulana Faridi has written:
+This copy passed under the eyes of Maulana Nasim Ahmad Faridi in a madrasa in Meerut, and the Maulana has given a short description of it. According to the Maulana's information, this copy is the oldest copy of *Radd al-Ishrak*, probably written in the author's lifetime, and is one of the few remaining books from the library of the famous physician of Meerut, Hakim Ghulam Muhyi al-Din. In its day the library of Hakim Ghulam Muhyi al-Din was distinguished for its size and for certain special features.[^p73-a] Maulana Faridi has written:
 
 "I had occasion to see a manuscript copy of it in the library of an old Islamic madrasa in Meerut, on whose title page these words are written:
 
 > "*Radd al-Ishrak fi 'Ilm al-Hadith*, composed by Maulvi Muhammad Ismail, nephew of the late Hazrat Shah Abd al-Aziz Dihlawi, the hadith scholar; from the library of Hakim Ghulam Muhyi al-Din Tabib, resident of Meerut."
 
-It also bears the seal of the said Hakim Sahib, in which 1243 AH is probably engraved."^(Tr.2)^
+It also bears the seal of the said Hakim Sahib, in which 1243 AH is probably engraved."[^p73-b]
 
 According to my information this copy still exists. But unfortunately, because of certain disputes, this collection lies closed, so it was not possible for me to consult it directly. It is on this very copy that those verses are written which bear witness to the date of composition of *Radd al-Ishrak* and are a rare poetic memento of Shah Ismail.
 
@@ -1588,20 +1445,17 @@ According to my information this copy still exists. But unfortunately, because o
 
 In the library of Madrasa Saulatiyya a clean, neat copy of *Radd al-Ishrak* written in naskh script is preserved. This copy was written by "Hasan"(?), but the scribe has not [given] his nisba or any identifying suffix
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 71, on the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi (Imtiyaz Ali Arshi, *Maqalat-e Arshi*).
+[^p73-a]: (Tr.) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 71, on the collection of Hakim Ghulam Muhyi al-Din Tabib Meeruthi (Imtiyaz Ali Arshi, *Maqalat-e Arshi*).
 
-(Tr.2) This marker is printed as (1). Its note is not this page's footnote (1) (on the Nadwa copies) but footnote (1) printed at the foot of p. 72: Faridi's *Tazkira-e Shah Muhammad Ismail*, p. 35, the source of the passage just quoted.
+[^p73-b]: (Tr.) This marker is printed as (1). Its note is not this page's footnote (1) (on the Nadwa copies) but footnote (1) printed at the foot of p. 72: Faridi's *Tazkira-e Shah Muhammad Ismail*, p. 35, the source of the passage just quoted.
 
-(1) By His grace I have also had the opportunity to leaf through the above-mentioned copies at Nadwa; a facsimile of the first and last pages of the first-mentioned is in our collection. Both these copies are mentioned in *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Dar al-Ulum Nadwat al-Ulama*, Idara-e Tahqiqat-e Farsi, Iran (Delhi, 1406 AH). Janab Muhammad Shams has also described it in the introduction to *Radd al-Ishrak*, p. 1 (Lahore: 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 74, at the end of the description of the second Nadwa copy ("...it has eighteen pages").
+[^p73-1]: By His grace I have also had the opportunity to leaf through the above-mentioned copies at Nadwa; a facsimile of the first and last pages of the first-mentioned is in our collection. Both these copies are mentioned in *Fihrist-e Nuskhaha-ye Khatti-ye Arabi-ye Dar al-Ulum Nadwat al-Ulama*, Idara-e Tahqiqat-e Farsi, Iran (Delhi, 1406 AH). Janab Muhammad Shams has also described it in the introduction to *Radd al-Ishrak*, p. 1 (Lahore: 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (1) stands on p. 74, at the end of the description of the second Nadwa copy ("...it has eighteen pages").
 
-(2) Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 75, at the end of item 6 (the Dyal Singh Library copy), after "fewer miscopyings and corruptions".
+[^p73-2]: Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (2) stands on p. 75, at the end of item 6 (the Dyal Singh Library copy), after "fewer miscopyings and corruptions".
 
-(3) The same book, p. 5. (Tr.) No marker for this note is printed on this page; its marker (3) stands on p. 75, at the end of item 7 (the Khuda Bakhsh copy).
+[^p73-3]: The same book, p. 5. (Tr.) No marker for this note is printed on this page; its marker (3) stands on p. 75, at the end of item 7 (the Khuda Bakhsh copy).
 
-(4) The same reference. (Tr.) No marker for this note is printed on this page; its marker (4) stands on p. 75, at the end of item 8 (the Ghosi, Azamgarh copy).
-:::
-
+[^p73-4]: The same reference. (Tr.) No marker for this note is printed on this page; its marker (4) stands on p. 75, at the end of item 8 (the Ghosi, Azamgarh copy).
 
 [p. 74]
 
@@ -1609,7 +1463,7 @@ nor is there a date of copying on it. However, judging from the hand and the pap
 
 **3. The Nadwat al-Ulama copy, Lucknow**
 
-In the Allama Shibli Library of Dar al-Ulum Nadwat al-Ulama, Lucknow, there are two copies of *Radd al-Ishrak*.^(Tr.1)^ One is in nasta'liq script and consists of thirty pages. This copy was transcribed in 1270 AH by the pen of Abd al-Ali, resident of .........?. At the end is written:
+In the Allama Shibli Library of Dar al-Ulum Nadwat al-Ulama, Lucknow, there are two copies of *Radd al-Ishrak*.[^p74-a] One is in nasta'liq script and consists of thirty pages. This copy was transcribed in 1270 AH by the pen of Abd al-Ali, resident of .........?. At the end is written:
 
 > تمّت ھذہ الرِّسالة بید الضعیف الرّاجی رحمة اللّٰہ عبد العلی غفر اللّٰہ له ولوالدیه وأحسن إلیھا وإلیه، ضحوة یوم الخمیس، ثالث وعشرین من محرم، سنة ألف ومائتین وسبعین من الھجرة النبویة، صلی اللّٰہ علیه وسلم فی مقام موضع.....؟
 > وقد انستخ من النّسخة الممسوخة التی کان لدی الفاضل الجلیل، حاجی الحرمین الشَّریفین، مولوی عبد الباسط، جائسی زید مجدھم
@@ -1618,7 +1472,7 @@ In the Allama Shibli Library of Dar al-Ulum Nadwat al-Ulama, Lucknow, there are 
 
 **4. The second Nadwat al-Ulama copy, Lucknow**
 
-This copy too is in nasta'liq script. Its special feature is that at its beginning it includes a short preface or opening to the work, attributed to the honoured author, which is generally not found in other copies. Unfortunately, however, this copy is incomplete at the end, so its scribe and date of copying are not known. In its present state it has eighteen pages.^(Tr.2)^
+This copy too is in nasta'liq script. Its special feature is that at its beginning it includes a short preface or opening to the work, attributed to the honoured author, which is generally not found in other copies. Unfortunately, however, this copy is incomplete at the end, so its scribe and date of copying are not known. In its present state it has eighteen pages.[^p74-b]
 
 **5. The Rander copy**
 
@@ -1628,26 +1482,23 @@ In the library of Madrasa Husainiyya, Rander, there is also a copy of *Radd al-I
 
 A copy of it is also preserved in the Dyal Singh Library. Written in nasta'liq script, this copy was completed on 5 Muharram al-Haram 1257 AH / 28 February 1841 CE. This copy
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 72: the catalogue of Arabic manuscripts of Nadwat al-Ulama, p. 325 (Delhi, 1406 AH).
+[^p74-a]: (Tr.) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 72: the catalogue of Arabic manuscripts of Nadwat al-Ulama, p. 325 (Delhi, 1406 AH).
 
-(Tr.2) This marker is printed as (1). Its note is footnote (1) printed at the foot of p. 73, in which the author says he has leafed through both the Nadwa copies described above.
+[^p74-b]: (Tr.) This marker is printed as (1). Its note is footnote (1) printed at the foot of p. 73, in which the author says he has leafed through both the Nadwa copies described above.
 
-(1) [(Tr.): belongs to the first markers (1), (2) and (3) on p. 76] (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
-:::
-
+[^p74-1]: [(Tr.): belongs to the first markers (1), (2) and (3) on p. 76] (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
 
 [p. 75]
 
-is distinguished among the discovered copies for two reasons: of the copies in which a date of copying is recorded, it is the oldest; and, according to the information of Janab Muhammad Aziz Shams, it also has fewer miscopyings and corruptions.^(Tr.1)^
+is distinguished among the discovered copies for two reasons: of the copies in which a date of copying is recorded, it is the oldest; and, according to the information of Janab Muhammad Aziz Shams, it also has fewer miscopyings and corruptions.[^p75-a]
 
 **7. The Khuda Bakhsh copy, Patna**
 
-Although the copy in the Khuda Bakhsh Library is apparently complete, it is extremely faulty, indeed corrupted. Aziz Shams Sahib writes that he has not seen any other copy so full of errors and so misleading. It too has no date of copying recorded on it.^(Tr.2)^
+Although the copy in the Khuda Bakhsh Library is apparently complete, it is extremely faulty, indeed corrupted. Aziz Shams Sahib writes that he has not seen any other copy so full of errors and so misleading. It too has no date of copying recorded on it.[^p75-b]
 
 **8. The Ghosi, Azamgarh copy**
 
-Another copy exists in the personal collection of Maulana Zafar Ahmad Nadwi (Ghosi, Azamgarh). Aziz Shams Sahib has mentioned it briefly.^(Tr.3)^
+Another copy exists in the personal collection of Maulana Zafar Ahmad Nadwi (Ghosi, Azamgarh). Aziz Shams Sahib has mentioned it briefly.[^p75-c]
 
 **9. The Jamia Hamdard copy, Delhi**
 
@@ -1657,22 +1508,19 @@ In the handwritten catalogue of the Naziriyya Collection of Jamia Hamdard, New D
 
 In his work *Shah Muhammad Ismail aur Taqwiyat al-Iman*, Maulana Zaid Abul Hasan Faruqi has laid special emphasis on the claim that the movement of Sayyid Ahmad Shahid, or Shah Muhammad Ismail's message of righteousness and welfare, was in reality an extension of the reformist movement and struggle of Shaykh Muhammad ibn Abd al-Wahhab Najdi, and that Shah Muhammad Ismail's work *Taqwiyat al-Iman* is a copy of Shaykh Muhammad ibn Abd al-Wahhab's book *Radd al-Ishrak*. In support of this view, Maulana Zaid, with reference to a manuscript copy of *Radd al-Ishrak* (held in his own personal collection) on which neither the scribe's name nor a date of copying is recorded, has tried to find uniformity in the chapters, headings and topics of *Taqwiyat al-Iman* and *Radd al-Ishrak*, and through quotations and contents from both has sought to show that *Taqwiyat al-Iman*, after partial alteration,
 
-::: {.footnotes}
-(Tr.1) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 73: Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH).
+[^p75-a]: (Tr.) This marker is printed as (2). Its note is footnote (2) printed at the foot of p. 73: Introduction to *Radd al-Ishrak*, Muhammad Aziz Shams, p. 4 (Lahore, 1404 AH).
 
-(Tr.2) This marker is printed as (3). Its note is footnote (3) printed at the foot of p. 73 ("The same book, p. 5").
+[^p75-b]: (Tr.) This marker is printed as (3). Its note is footnote (3) printed at the foot of p. 73 ("The same book, p. 5").
 
-(Tr.3) This marker is printed as (4). Its note is footnote (4) printed at the foot of p. 73 ("The same reference").
+[^p75-c]: (Tr.) This marker is printed as (4). Its note is footnote (4) printed at the foot of p. 73 ("The same reference").
 
-(1) [(Tr.): belongs to the second markers (1) and (2) on p. 76] (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
+[^p75-1]: [(Tr.): belongs to the second markers (1) and (2) on p. 76] (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
 
-(3) [(Tr.): belongs to marker (3) on p. 77] *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc.
+[^p75-3]: [(Tr.): belongs to marker (3) on p. 77] *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc.
 
-(4) [(Tr.): belongs to marker (4) on p. 77] *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH).
+[^p75-4]: [(Tr.): belongs to marker (4) on p. 77] *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH).
 
-(5) [(Tr.): belongs to marker (5) on p. 77] *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE).
-:::
-
+[^p75-5]: [(Tr.): belongs to marker (5) on p. 77] *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE).
 
 [p. 76]
 
@@ -1696,10 +1544,7 @@ In another place he says:
 
 Maulana Zayd has [sought to show] that Shah Muhammad Ismail and
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 78] *Al-Furqan*, Maulana Nasim Ahmad Faridi (Allah have mercy on him) Number: footnote, p. 184.
-:::
-
+[^p76-1]: [(Tr.): belongs to marker (1) on p. 78] *Al-Furqan*, Maulana Nasim Ahmad Faridi (Allah have mercy on him) Number: footnote, p. 184.
 
 [p. 77]
 
@@ -1711,16 +1556,10 @@ The second point is that no writing or treatise named *Radd al-Ishrak* is record
 
 To find out the truth of this would-be revelation of Maulana Zayd's, Hazrat Maulana Muhammad Manzur Nomani turned to the collected works of Shaykh Muhammad b. Abd al-Wahhab and compared the passages of each treatise, one by one, with the passages quoted by Maulana Zayd. It then became clear that the attribution of the passages quoted by Maulana Zayd to Shaykh Muhammad b. Abd al-Wahhab is
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 78] *Saif al-Jabbar*, Maulvi Fazl-e Rasul Badayuni, p. 94 (Institute Press, Aligarh, 1287 AH).
-
-(2) [(Tr.): belongs to marker (2) on p. 78] For example, Ahmad Raza Khan Sahib Fazil-e Barelwi, *al-Kawkaba al-Shihabiyya fi Kufriyyat Abi al-Wahhabiyya*, composed 1312 AH, pp. 59–60, second printing (Matba' Ahl-e Sunnat wa Jama'at, Bareilly: Jumada al-Akhira 1320 AH).
-
-(3) [(Tr.): belongs to marker (3) on p. 79] *Ithaf al-Nubala' al-Muttaqin bi-Ihya' Ma'athir al-Fuqaha' al-Muhaddithin*, p. 80 (Nizami, Kanpur: 1290 AH).
-
-(4) [(Tr.): belongs to marker (4) on p. 79] See *Silsilat al-Asjad*, p. 62 (Matba'-e Shahjahani, Bhopal, 1293 AH). In it, *al-Idrak* is mentioned on p. 67, *Qatf al-Thamar* on p. 88, and the manuscript of *Taqwiyat al-Iman* on p. 86; *Radd al-Ishrak* is mentioned nowhere in this whole list.
-:::
-
+[^p77-1]: [(Tr.): belongs to marker (1) on p. 78] *Saif al-Jabbar*, Maulvi Fazl-e Rasul Badayuni, p. 94 (Institute Press, Aligarh, 1287 AH).
+[^p77-2]: [(Tr.): belongs to marker (2) on p. 78] For example, Ahmad Raza Khan Sahib Fazil-e Barelwi, *al-Kawkaba al-Shihabiyya fi Kufriyyat Abi al-Wahhabiyya*, composed 1312 AH, pp. 59–60, second printing (Matba' Ahl-e Sunnat wa Jama'at, Bareilly: Jumada al-Akhira 1320 AH).
+[^p77-3]: [(Tr.): belongs to marker (3) on p. 79] *Ithaf al-Nubala' al-Muttaqin bi-Ihya' Ma'athir al-Fuqaha' al-Muhaddithin*, p. 80 (Nizami, Kanpur: 1290 AH).
+[^p77-4]: [(Tr.): belongs to marker (4) on p. 79] See *Silsilat al-Asjad*, p. 62 (Matba'-e Shahjahani, Bhopal, 1293 AH). In it, *al-Idrak* is mentioned on p. 67, *Qatf al-Thamar* on p. 88, and the manuscript of *Taqwiyat al-Iman* on p. 86; *Radd al-Ishrak* is mentioned nowhere in this whole list.
 
 [p. 78]
 
@@ -1734,10 +1573,7 @@ Although Maulana Zayd Sahib has not reproduced the particulars of this manuscrip
 
 To call *Taqwiyat al-Iman* a plagiarised imitation of the books of Shaykh Muhammad b. Abd al-Wahhab is an old habit and practice of the people of bid'a. Maulvi Fazl-e Rasul Badayuni(1) [(Tr.): footnote (1) is printed on p. 77] and the scholars who echoed him(2) [(Tr.): footnote (2) is printed on p. 77] had also declared *Taqwiyat al-Iman* to be a translation or imitation of Muhammad b. Abd al-Wahhab's well-known work *Kitab al-Tawhid*. At the time this was said, Shaykh Muhammad b. Abd al-Wahhab's *Kitab al-Tawhid* was not generally available in India at all. Now that the text of *Kitab al-Tawhid*, together with its translations...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the first marker (1) on p. 80] *Arwah-e Thalatha*, p. 80, Maktaba Talifat-e Ashrafiyya (Thana Bhawan: n.d.).
-:::
-
+[^p78-1]: [(Tr.): belongs to the first marker (1) on p. 80] *Arwah-e Thalatha*, p. 80, Maktaba Talifat-e Ashrafiyya (Thana Bhawan: n.d.).
 
 [p. 79]
 
@@ -1759,10 +1595,7 @@ Three more copies of *Radd al-Ishrak* are known from *Arwah-e Thalatha*. Amir Sh
 
 "Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it was with me, one copy with Maulana Gangohi, and one copy was in Maulvi Nasr Allah Khan Khurjawi...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the second marker (1) on p. 80] *Al-Tahqiq al-Jadid 'ala al-Tasannuf al-Shahid*, p. 28 (Matba'-e Majidi, Kanpur: 1931 CE).
-:::
-
+[^p79-1]: [(Tr.): belongs to the second marker (1) on p. 80] *Al-Tahqiq al-Jadid 'ala al-Tasannuf al-Shahid*, p. 28 (Matba'-e Majidi, Kanpur: 1931 CE).
 
 [p. 80]
 
@@ -1790,12 +1623,8 @@ The Hakim Sahib wrote that "a copy of *Radd al-Ishrak* is in his personal collec
 
 Two pieces of work have been done on the takhrij (tracing of sources) of the narrations of *Radd al-Ishrak*. First of all, Nawab Siddiq Hasan Khan made a brief takhrij of its hadiths under the title *al-Idrak li-Takhrij Ahadith Radd al-Ishrak*. *Al-Idrak*, which is in Arabic in keeping with the original book, was published together with another work of Nawab Siddiq Hasan Khan, *Qatf al-Thamar fi 'Aqidat Ahl al-Athar*, by Matba'-e Nizami, Kanpur, in 1290 AH / 1873–74 CE, in large format and in nasta'liq calligraphy. The combined volume of *Qatf al-Thamar* and *al-Idrak* consists of sixty-five (65) pages...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 81] *Ithaf al-Nubala'*, p. 44 (Nizami, Kanpur, 1288 AH).
-
-(2) [(Tr.): belongs to marker (2) on p. 82] *Radd al-Ishrak*, p. 16 (first edition, Lahore: 1404 AH).
-:::
-
+[^p80-1]: [(Tr.): belongs to marker (1) on p. 81] *Ithaf al-Nubala'*, p. 44 (Nizami, Kanpur, 1288 AH).
+[^p80-2]: [(Tr.): belongs to marker (2) on p. 82] *Radd al-Ishrak*, p. 16 (first edition, Lahore: 1404 AH).
 
 [p. 81]
 
@@ -1813,12 +1642,8 @@ The prescription for healing that was compiled for the Indian Muslim community i
 
 It is widely held that *Taqwiyat al-Iman* is a translation of *Radd al-Ishrak*. This was probably first written by Nawab Siddiq Hasan Khan.(1) [(Tr.): footnote (1) is printed on p. 80] After that, whenever *Radd al-Ishrak* and *Taqwiyat al-Iman* were mentioned, the same thing was repeated. This may be partly right, but it is not wholly correct: The fact is that *Taqwiyat al-Iman* is not a literal translation of *Radd al-Ishrak*; rather it is a comprehensive explanation, with emendations and additions, of its first chapter. And this first chapter, which is explained in *Taqwiyat al-Iman*, is, even compared with a quarter of *Radd al-Ishrak*,
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 82] *Taqwiyat al-Iman*, p. 25 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.); Lucknow edition, pp. 42–43 (1412 AH).
-
-(2) [(Tr.): belongs to marker (2) on p. 83] *Al-Idrak [li-]Takhrij Ahadith Radd al-Ishrak* (included in *Qatf al-Thamar*), pp. 32–33 (Nizami, Kanpur: 1290 AH).
-:::
-
+[^p81-1]: [(Tr.): belongs to marker (1) on p. 82] *Taqwiyat al-Iman*, p. 25 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.); Lucknow edition, pp. 42–43 (1412 AH).
+[^p81-2]: [(Tr.): belongs to marker (2) on p. 83] *Al-Idrak [li-]Takhrij Ahadith Radd al-Ishrak* (included in *Qatf al-Thamar*), pp. 32–33 (Nizami, Kanpur: 1290 AH).
 
 [p. 82]
 
@@ -1840,10 +1665,7 @@ But when this narration came in *Taqwiyat al-Iman*, it carries only the referenc
 
 Moreover, in most copies of *Radd al-Ishrak* there is no preface or introduction. Only in one copy, which is defective at the end,...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 84] *Takmil al-Iman*, p. 1, Matba'-e Ahmadi, under the management of Amujan [?], Delhi: n.d.
-:::
-
+[^p82-1]: [(Tr.): belongs to marker (1) on p. 84] *Takmil al-Iman*, p. 1, Matba'-e Ahmadi, under the management of Amujan [?], Delhi: n.d.
 
 [p. 83]
 
@@ -1857,14 +1679,9 @@ In my view, the name of this book, *Taqwiyat al-Iman*, is taken from *Takmil al-
 
 Moreover, Shaykh Abd al-Haqq and Shah Muhammad Ismail also share a common purpose; both works, *Taqwiyat al-Iman* and *Takmil al-Iman*...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 85] *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, pp. 57–67 (Rampur: 1967 CE).
-
-(2) [(Tr.): belongs to marker (2) on p. 85] See *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 120 (Lahore: 1979 CE); also *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, Ayyub Qadiri, p. 125 (Lahore, 1988 CE).
-
-(3) [(Tr.): belongs to marker (3) on p. 85] *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, the same page (citing the introduction to *Taqwiyat al-Iman*, ed. Mihr, p. 121 (Ahl-e Hadith Academy, Lahore, 1971 CE)).
-:::
-
+[^p83-1]: [(Tr.): belongs to marker (1) on p. 85] *Fihrist-e Makhtutat-e Urdu*, Raza Library, Rampur, pp. 57–67 (Rampur: 1967 CE).
+[^p83-2]: [(Tr.): belongs to marker (2) on p. 85] See *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 120 (Lahore: 1979 CE); also *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, Ayyub Qadiri, p. 125 (Lahore, 1988 CE).
+[^p83-3]: [(Tr.): belongs to marker (3) on p. 85] *Urdu Nasr ke Irtiqa' men Ulama ka Hissa*, the same page (citing the introduction to *Taqwiyat al-Iman*, ed. Mihr, p. 121 (Ahl-e Hadith Academy, Lahore, 1971 CE)).
 
 [p. 84]
 
@@ -1880,10 +1697,7 @@ Shah Shahid too is seen to act on this same principle in *Taqwiyat al-Iman*. In 
 
 When was *Taqwiyat al-Iman* written? What is its date of composition? This question is most important and calls for attention. Neither *Taqwiyat al-Iman* nor Shah Shahid's other writings and works contain any statement or hint that could give some guidance in this direction. On the basis of various sources, historians and cataloguers have expressed various views. In this connection the greatest acceptance [has been gained by the view of] Maulana Imtiyaz Ali...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 86] *Arwah-e Thalatha*, pp. 80–81 (Thana Bhawan: n.d.).
-:::
-
+[^p84-1]: [(Tr.): belongs to marker (1) on p. 86] *Arwah-e Thalatha*, pp. 80–81 (Thana Bhawan: n.d.).
 
 [p. 85]
 
@@ -1895,10 +1709,7 @@ Most cataloguers and historians since then have relied on this.(2) [(Tr.): footn
 
 "Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it was with me, one copy with Maulana Gangohi, and one copy was also in the library of Maulvi Nasr Allah Khan Khurjawi. After that the Maulana wrote it in Urdu, and after writing it he gathered his close associates, among whom were the Sayyid, Maulvi Abd al-Hayy Sahib, Shah Ishaq Sahib, Maulana Muhammad Yaqub Sahib, Maulvi Farid al-Din Sahib Muradabadi, Momin Khan, and Abd Allah Khan Alawi (teacher of Imam Bakhsh Sahba'i and of Maulana Mamluk Ali Sahib). He presented *Taqwiyat al-Iman* before them and said: 'I have written this book, and I know that in some places harsh words have come into it, and in some places there is also excessive severity; for example, matters that were hidden shirk have been written down as open shirk. For these reasons I fear that its publication will certainly cause an uproar. If I were staying here, I would set out these matters gradually over eight or ten years; but at present my intention is to go for Hajj, and after returning from there
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 87] *Waqa'i'-e Ahmadi*, p. 313, vol. 2 (Nadwa, Lucknow copy, a transcript of the Tonk copy).
-:::
-
+[^p85-1]: [(Tr.): belongs to marker (1) on p. 87] *Waqa'i'-e Ahmadi*, p. 313, vol. 2 (Nadwa, Lucknow copy, a transcript of the Tonk copy).
 
 [p. 86]
 
@@ -1914,10 +1725,7 @@ To accept this report as correct just as it stands, however, would not be right.
 
 (1) In the light of the kind of relationship Shah Muhammad Ismail had with Sayyid Ahmad Shahid and Shah Muhammad Ishaq, and the degree of respect he had for both of them, it does not seem acceptable that he should have made such a request in the presence of these two personages. Further, if these questions and discussions were true and in accordance with the Quran and Sunna (which they undoubtedly are), and Shah Muhammad Ismail considered it necessary to teach and spread them, what need was there for these personages' counsel? Such counsel is sought only when either the scholarly ability of the compiler and author is not of a degree that allows him to speak decisively on the questions under discussion, or his proofs are weak and doubtful. As regards Hazrat Shah Shahid and the contents of *Taqwiyat al-Iman*, of these [conditions]...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 88] Article by Maulana Manzur Nomani (Allah have mercy on him), included in *al-Furqan*, Maulana Nasim Ahmad Faridi (Allah have mercy on him) Number, [p.] 229 (Lucknow, 1409 AH – 1979 CE).
-:::
-
+[^p86-1]: [(Tr.): belongs to marker (1) on p. 88] Article by Maulana Manzur Nomani (Allah have mercy on him), included in *al-Furqan*, Maulana Nasim Ahmad Faridi (Allah have mercy on him) Number, [p.] 229 (Lucknow, 1409 AH – 1979 CE).
 
 [p. 87]
 
@@ -1939,12 +1747,8 @@ But *Taqwiyat al-Iman* does not bear this out. Although his opponents objected t
 
 These certainly cannot be the words of Shah Shahid. I suspect they are not Amir Shah Khan's either. If their attribution to Amir Shah Khan is correct, then probably at the time of this conversation the contents and meanings of *Taqwiyat al-Iman* were not present in the Khan Sahib's mind, and he said something casually. For, in the first place, whether it be Shah Muhammad Ismail or...
 
-::: {.footnotes}
-(1) [(Tr.): no marker (1) for this note is printed; like footnote (2), it refers to the *Taqwiyat al-Iman* passage quoted on pp. 88–90] *Taqwiyat al-Iman*, p. 24 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.).
-
-(2) [(Tr.): belongs to marker (2) on p. 90] *Taqwiyat al-Iman*, p. 24 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.).
-:::
-
+[^p87-1]: [(Tr.): no marker (1) for this note is printed; like footnote (2), it refers to the *Taqwiyat al-Iman* passage quoted on pp. 88–90] *Taqwiyat al-Iman*, p. 24 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.).
+[^p87-2]: [(Tr.): belongs to marker (2) on p. 90] *Taqwiyat al-Iman*, p. 24 (Mir Muhammad Kutub Khana, Markaz-e Ilm o Adab, Karachi: n.d.).
 
 [p. 88]
 
@@ -1960,12 +1764,9 @@ In the same discussion Maulana Nomani also says:
 
 This view of Maulana Nomani is also incidentally confirmed by Shah Shahid's own writing. In *Taqwiyat al-Iman*, the very first verse entered under "*al-Fasl al-Awwal fi al-Ijtinab 'an al-Ishrak*": [إنّ اللّٰهَ لَا يَغْفِرُ أن
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the first marker (1) on p. 89] *Armughan-e Ahbab* (travelogue of Maulana Abd al-Hayy Hasani), p. 161 (first edition, Delhi, 1958 CE).
-:::
+[^p88-1]: [(Tr.): belongs to the first marker (1) on p. 89] *Armughan-e Ahbab* (travelogue of Maulana Abd al-Hayy Hasani), p. 161 (first edition, Delhi, 1958 CE).
 
-
-[p. 90]^(Tr.1)^
+[p. 90][^p90-tr1]
 
 یُشرَكَ بِهٖ الخ] ["Indeed Allah does not forgive that partners be associated with Him..." (al-Nisa 4:116)], after giving its translation he writes in the comment (fa'ida):
 
@@ -1979,12 +1780,9 @@ That Shah Shahid should have spoken the above words, or words like them, in the 
 
 There is no doubt that Shah Muhammad Ismail was the mainstay and right hand of the movement of Sayyid Ahmad Shahid and of its reforming and preaching effort, and that no matter was carried out without his opinion and participation. Yet despite this extraordinary fact and distinction, it is also an undeniable fact that Shah Shahid had effaced and sacrificed his own self before Hazrat Sayyid Ahmad Shahid to a degree that has no parallel. It never happened that Shah Shahid tried to set his own opinion apart from the Sayyid Sahib's...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the second marker (1) on p. 89] *Karwan-e Iman o Azimat*, p. 35 (first edition, Lahore, 1400 AH).
+[^p90-1]: [(Tr.): belongs to the second marker (1) on p. 89] *Karwan-e Iman o Azimat*, p. 35 (first edition, Lahore, 1400 AH).
 
-(Tr.1) From this page on, the original's page numbers are out of order (88, 90, 89, 92, 91, 94, 93, 96, 95, 98, 97, 98, 99, with 98 used twice); normal numbering resumes at p. 99. The text nevertheless runs on continuously in the order given here; each page keeps the number printed on it.
-:::
-
+[^p90-tr1]: (Tr.) From this page on, the original's page numbers are out of order (88, 90, 89, 92, 91, 94, 93, 96, 95, 98, 97, 98, 99, with 98 used twice); normal numbering resumes at p. 99. The text nevertheless runs on continuously in the order given here; each page keeps the number printed on it.
 
 [p. 89]
 
@@ -1996,14 +1794,9 @@ Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi says:
 
 "During the stay at Takiya (Rae Bareli), this peerless scholar (Shah Ismail Shahid) would write on a wooden tablet the matter dictated by the Sayyid Sahib and read it out to him. The Sayyid Sahib would sometimes have it washed off and rewritten five times over, and not a frown would come on his brow. In *Sirat-e Mustaqim* he mentions the Sayyid Sahib's name with titles three and four lines long."(1) [(Tr.): footnote (1) for this marker is printed on p. 90]
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 91] *Sayyid Ahmad Shahid*, vol. 1, pp. 178–179 (first edition, Lahore: n.d.).
-
-(2) [(Tr.): belongs to marker (2) on p. 91] The work cited, p. 183, vol. 1.
-
-(3) [(Tr.): belongs to marker (3) on p. 91] *Sirat-e Sayyid Ahmad Shahid*, Maulana Sayyid Abu al-Hasan Ali Nadwi, vol. 1, p. 175 (Lucknow, 1397 AH). It is possible that this date is not of Sha'ban, but that the departure from Delhi took place in Jumada al-Akhira or Rajab 1234 AH. For the same source also reports that immediately after leaving Delhi, at Ghaziabad, the Sayyid Sahib received news of the death of his elder brother Sayyid Ishaq (which occurred on 7 Jumada al-Akhira) (*Sirat-e Ahmad Shahid*, p. 176, vol. 1). This news was brought from Rae Bareli by a special messenger. It is likely that this man was dispatched a day or two after the event, and the journey would have taken about a week. It can therefore be said that the departure from Delhi took place around the middle of Jumada al-Akhira, or thereabouts, up to the beginning of Rajab.
-:::
-
+[^p89-1]: [(Tr.): belongs to marker (1) on p. 91] *Sayyid Ahmad Shahid*, vol. 1, pp. 178–179 (first edition, Lahore: n.d.).
+[^p89-2]: [(Tr.): belongs to marker (2) on p. 91] The work cited, p. 183, vol. 1.
+[^p89-3]: [(Tr.): belongs to marker (3) on p. 91] *Sirat-e Sayyid Ahmad Shahid*, Maulana Sayyid Abu al-Hasan Ali Nadwi, vol. 1, p. 175 (Lucknow, 1397 AH). It is possible that this date is not of Sha'ban, but that the departure from Delhi took place in Jumada al-Akhira or Rajab 1234 AH. For the same source also reports that immediately after leaving Delhi, at Ghaziabad, the Sayyid Sahib received news of the death of his elder brother Sayyid Ishaq (which occurred on 7 Jumada al-Akhira) (*Sirat-e Ahmad Shahid*, p. 176, vol. 1). This news was brought from Rae Bareli by a special messenger. It is likely that this man was dispatched a day or two after the event, and the journey would have taken about a week. It can therefore be said that the departure from Delhi took place around the middle of Jumada al-Akhira, or thereabouts, up to the beginning of Rajab.
 
 [p. 92]
 
@@ -2029,12 +1822,8 @@ Further, if *Taqwiyat al-Iman* had been composed at that time, that was the peri
 
 After a detailed study of the above report, this much has become entirely clear: it is not right to rely on this report of Amir Shah Khan for fixing the date of composition of *Taqwiyat al-Iman*. Those who have made it their source did not consider the weaknesses of this report. Nor did they consider that the date of composition fixed with its help cannot in any way be 1235 AH; it would be either the middle of 1234 AH or the end of 1236 AH! So the claim, based on this report, that it was composed in 1235 AH is not correct.
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 94] *Sirat-e Mustaqim*, p. 3 (Matba'-e Mujtaba'i, Delhi, 1322 AH).
-
-(2) [(Tr.): belongs to marker (2) on p. 93, at the end of the *Masnawi Silk-e Nur* quotation] *Masnawi Silk-e Nur*, p. 5 (Matba'-e Haidari, Delhi, under the management of Mir Mahbub Ali, 1266 AH).
-:::
-
+[^p91-1]: [(Tr.): belongs to marker (1) on p. 94] *Sirat-e Mustaqim*, p. 3 (Matba'-e Mujtaba'i, Delhi, 1322 AH).
+[^p91-2]: [(Tr.): belongs to marker (2) on p. 93, at the end of the *Masnawi Silk-e Nur* quotation] *Masnawi Silk-e Nur*, p. 5 (Matba'-e Haidari, Delhi, under the management of Mir Mahbub Ali, 1266 AH).
 
 [p. 94]
 
@@ -2054,16 +1843,10 @@ through which the garden of faith laughed and burst into bloom.
 [illegible]
 [illegible] in describing [illegible] the tongue [illegible]
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 93] Letter of Shah Makhsus Allah, included in *[illegible] Ismail Dihlawi aur Taqwiyat al-Iman*, Maulana Zayd Abu al-Hasan Faruqi [illegible], p. 10 (first edition [illegible]) [illegible]. How far the words attributed to Shah Abd al-Aziz in [this] extract are founded on truth and accord with fact will be discussed, God willing, in the following pages. Here the reference has been reproduced for those who attribute this forged writing to Shah Makhsus Allah and regard it as genuine.
-
-(2) [(Tr.): belongs to the second marker (2) on p. 93, after Hakim Mahmud Ahmad Barakati's name] *Shah Wali Allah aur un ka Khandan*, p. [illegible] ([illegible] Lahore [illegible]).
-
-(3) [(Tr.): belongs to marker (3) on p. 96] *Fazl-e Haqq Khairabadi aur San Sattawan* [Fazl-e Haqq Khairabadi and 1857], [illegible] Hakim Mahmud Ahmad Barakati, p. 103 (Karachi, 1975 CE).
-
-(4) [(Tr.): belongs to marker (4) on p. 96 (Fazl-e Rasul Badayuni's statement)] [Only the number (4) is printed; no text is visible, even in the 300-dpi crops.]
-:::
-
+[^p94-1]: [(Tr.): belongs to marker (1) on p. 93] Letter of Shah Makhsus Allah, included in *[illegible] Ismail Dihlawi aur Taqwiyat al-Iman*, Maulana Zayd Abu al-Hasan Faruqi [illegible], p. 10 (first edition [illegible]) [illegible]. How far the words attributed to Shah Abd al-Aziz in [this] extract are founded on truth and accord with fact will be discussed, God willing, in the following pages. Here the reference has been reproduced for those who attribute this forged writing to Shah Makhsus Allah and regard it as genuine.
+[^p94-2]: [(Tr.): belongs to the second marker (2) on p. 93, after Hakim Mahmud Ahmad Barakati's name] *Shah Wali Allah aur un ka Khandan*, p. [illegible] ([illegible] Lahore [illegible]).
+[^p94-3]: [(Tr.): belongs to marker (3) on p. 96] *Fazl-e Haqq Khairabadi aur San Sattawan* [Fazl-e Haqq Khairabadi and 1857], [illegible] Hakim Mahmud Ahmad Barakati, p. 103 (Karachi, 1975 CE).
+[^p94-4]: [(Tr.): belongs to marker (4) on p. 96 (Fazl-e Rasul Badayuni's statement)] [Only the number (4) is printed; no text is visible, even in the 300-dpi crops.]
 
 [p. 93]
 
@@ -2098,10 +1881,7 @@ a writing attributed to Shah Makhsus Allah, son of Shah Rafi al-Din, also gives 
 
 A report(2) [(Tr.): footnote (2) is printed on p. 94] of Hakim Mahmud Ahmad Barakati also supports this same date of composition. Hakim Barakati Sahib has...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 96] *Sirat-e Sayyid Ahmad Shahid*, p. 177, vol. 1 (Lucknow: 1397 AH).
-:::
-
+[^p93-1]: [(Tr.): belongs to marker (1) on p. 96] *Sirat-e Sayyid Ahmad Shahid*, p. 177, vol. 1 (Lucknow: 1397 AH).
 
 [p. 96]
 
@@ -2130,12 +1910,8 @@ At the time of writing, the present writer knows of eleven copies written during
 
 By the order of the dates of copying, this copy ought to have come last of all, but its distinctive character and uniqueness require that it be
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 97] *Matraq al-Hadid 'ala Sahib al-Tasnif al-Shahid*, by Hafiz Aziz al-Din Muradabadi, pp. 73–74 (1st ed., Delhi, 1351 AH); also *Akmal al-Bayan*, p. 800 (1st ed., Lahore, 1385 AH / 1965 CE).
-
-(2) [(Tr.): belongs to marker (2) on p. 97] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], p. 126 (Lahore, 1988 CE).
-:::
-
+[^p95-1]: [(Tr.): belongs to marker (1) on p. 97] *Matraq al-Hadid 'ala Sahib al-Tasnif al-Shahid*, by Hafiz Aziz al-Din Muradabadi, pp. 73–74 (1st ed., Delhi, 1351 AH); also *Akmal al-Bayan*, p. 800 (1st ed., Lahore, 1385 AH / 1965 CE).
+[^p95-2]: [(Tr.): belongs to marker (2) on p. 97] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], p. 126 (Lahore, 1988 CE).
 
 [p. 98]
 discussed first. This copy is distinguished among the copies under description not only by the beauty of its writing and the accuracy of its transcription; one important distinction that gives it precedence over the other copies is that it is probably a transcript of the author's own copy. In one or two places it contains notes and additions that are not found in the other copies. Its scribe, who was a learned scholar of some standing, has added useful marginal notes and comments to it. For all the Quranic verses that occur, a Persian translation is given in the margin; in most places it is the translation of Shah Wali Allah that has been copied. For some hadiths, explanations are also written with reference to the commentators on hadith. In the discussion of intercession (shafa'a), the margin cites as authority the statements of the exegete al-Baghawi and Imam al-Razi. In several places the scribe of the copy has also recorded his own findings, and at all such places the word "li-katibihi" [by its scribe] is stated explicitly. With the verse on folio 28,
@@ -2162,12 +1938,8 @@ A photocopy of this copy is held in our collection.
 
 The oldest manuscript copy of *Taqwiyat al-Iman* that I know of was written in Ramadan al-Mubarak 1233 AH (15 July 1818 CE). The present writer saw this important copy, written in a fluent yet neat and clean hand on thick, earth-coloured paper of small size, in the manuscript collection of the Madrasa Saulatiyya, Makka al-Mukarrama. At the end the date of copying is written as Ramadan al-Mubarak 1225 Fasli, which corresponds to Ramadan al-Mubarak 1233 AH. I regret that I was unable to obtain a reproduction of it.
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the second marker (1) on p. 97] That Ghulam Muhammad was the son of Sayyid Ahmad is stated explicitly at the end of another piece in the same collection, the letter of Maulana Mirza Hasan Ali Muhaddith.
-
-(2) [(Tr.): belongs to marker (2) on the second page numbered 98] This copy is in the possession of a member of the same family, Patwari Israr Ahmad Sahib of Nakur. He kindly gave permission to make use of this copy, for which I am grateful.
-:::
-
+[^p98-1]: [(Tr.): belongs to the second marker (1) on p. 97] That Ghulam Muhammad was the son of Sayyid Ahmad is stated explicitly at the end of another piece in the same collection, the letter of Maulana Mirza Hasan Ali Muhaddith.
+[^p98-2]: [(Tr.): belongs to marker (2) on the second page numbered 98] This copy is in the possession of a member of the same family, Patwari Israr Ahmad Sahib of Nakur. He kindly gave permission to make use of this copy, for which I am grateful.
 
 [p. 97]
 ### 3. The Rampur copy, 1239 AH
@@ -2192,12 +1964,8 @@ But the words the scribe has recorded on the first page of this copy of *Taqwiya
 
 "The first part of the treatise *Taqwiyat al-Iman*, composed by Maulana Muhammad Ismail Dihlawi, may Allah preserve him, was set down in writing in 1240 AH, corresponding to 1825 CE, in the town of Banda, of the dominions of the Deccan, at the residence of the revered Mufti Muhammad Ali Khan Sahib, may his glory endure, at the time when I had arrived [there] in search of a livelihood. The servant of students, Ghulam Muhammad, may he be pardoned, 1240 AH."(1) [(Tr.): footnote (1) is printed on the first page numbered 98]
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the first marker (1) on p. 99] *Fihrist-e Makhtutat-e Urdu, Khuda Bakhsh Library, Patna*, compiled by Abid Imam Zaidi, p. 21 (Patna, 1962 CE).
-
-(2) [(Tr.): belongs to the first marker (2) on p. 99] *Dihli ke Urdu Makhtutat*, p. 198, Dr. Salah al-Din Ahmadi (Delhi, 1975 CE). The books of the Naziriyya Library have been transferred to the Islamic Studies library of Hamdard University, and this collection is kept separately under the name Naziriyya Collection. I have not, however, verified whether the copy under description is present in this collection.
-:::
-
+[^p97-1]: [(Tr.): belongs to the first marker (1) on p. 99] *Fihrist-e Makhtutat-e Urdu, Khuda Bakhsh Library, Patna*, compiled by Abid Imam Zaidi, p. 21 (Patna, 1962 CE).
+[^p97-2]: [(Tr.): belongs to the first marker (2) on p. 99] *Dihli ke Urdu Makhtutat*, p. 198, Dr. Salah al-Din Ahmadi (Delhi, 1975 CE). The books of the Naziriyya Library have been transferred to the Islamic Studies library of Hamdard University, and this collection is kept separately under the name Naziriyya Collection. I have not, however, verified whether the copy under description is present in this collection.
 
 [p. 98]
 I have examined this original copy closely, and our revered Hazrat Maulana Muhammad Manzur Nomani kindly gave me an excellent photocopy of this entire composite volume. In addition, a photocopy of this same copy of *Taqwiyat al-Iman* contained in the volume was also in the collection of my esteemed Professor Nisar Ahmad Faruqi; that reproduction too has been before me.
@@ -2220,12 +1988,8 @@ Taufiq Ahmad Sahib obliged me by sending a photocopy of the last two pages of th
 
 The world-famous Khuda Bakhsh Library, Patna, holds a copy of *Taqwiyat al-Iman* written in 1241 AH:
 
-::: {.footnotes}
-(1) [(Tr.): belongs to the second marker (1) on p. 99] *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 130, vol. 1 (Lahore, 1979 CE).
-
-(2) [(Tr.): belongs to the second marker (2) on p. 99] *Tazkira-e Shah Muhammad Ismail* (Allah have mercy on him), p. 39 (Lucknow, 1977 CE).
-:::
-
+[^p98b-1]: [(Tr.): belongs to the second marker (1) on p. 99] *Ja'iza-e Makhtutat-e Urdu*, Mushfiq Khwaja, p. 130, vol. 1 (Lahore, 1979 CE).
+[^p98b-2]: [(Tr.): belongs to the second marker (2) on p. 99] *Tazkira-e Shah Muhammad Ismail* (Allah have mercy on him), p. 39 (Lucknow, 1977 CE).
 
 [p. 99]
 a worm-eaten copy running to eighty-seven pages, in a very poor hand.(1) [(Tr.): footnote (1) is printed on p. 97]
@@ -2290,12 +2054,8 @@ Not only was *Taqwiyat al-Iman* copied in great numbers during the lifetime of S
 
 *Taqwiyat al-Iman*
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 103] *Waqa'i-e Ahmadi*, vol. 1, p. 818, Nadwa copy.
-
-(2) [(Tr.): belongs to marker (2) on p. 104] I know of four copies of *Taqwiyat al-Iman* printed by the Matba'-e Ahmadi, Calcutta, 1242 AH, and of these complete photocopies of two separate copies are before me. The first-mentioned copy lacks its last few pages and is badly worm-eaten. The second copy, although complete and in very good condition, with very few traces of age and insects, had probably lost a few pages in the middle; someone has completed the copy by copying those pages in the same size as this printed copy, in the same hand and the same script. The copy matches the original so closely that the difference between print and manuscript becomes apparent only on very careful inspection. The seal of "Masih Yar Jang Hikmat Amoz Khan Bahadur" is stamped on the title page of this copy.
-:::
-
+[^p102-1]: [(Tr.): belongs to marker (1) on p. 103] *Waqa'i-e Ahmadi*, vol. 1, p. 818, Nadwa copy.
+[^p102-2]: [(Tr.): belongs to marker (2) on p. 104] I know of four copies of *Taqwiyat al-Iman* printed by the Matba'-e Ahmadi, Calcutta, 1242 AH, and of these complete photocopies of two separate copies are before me. The first-mentioned copy lacks its last few pages and is badly worm-eaten. The second copy, although complete and in very good condition, with very few traces of age and insects, had probably lost a few pages in the middle; someone has completed the copy by copying those pages in the same size as this printed copy, in the same hand and the same script. The copy matches the original so closely that the difference between print and manuscript becomes apparent only on very careful inspection. The seal of "Masih Yar Jang Hikmat Amoz Khan Bahadur" is stamped on the title page of this copy.
 
 [p. 103]
 > In this book
@@ -2316,12 +2076,8 @@ Whether this printing agrees with the manuscript copies, or whether there are so
 
 The popularity of Shah Muhammad Ismail and his works was in no way less than that of the person and writings of Sayyid Ahmad Sahib.
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 104] *Al-'Allama Fazl-e Haqq Khairabadi ma'a Tahqiq Kitab al-Thaura al-Hindiyya*, pp. 187–188 (Lahore, 1399 AH).
-
-(2) [(Tr.): belongs to marker (2) on p. 105] *Maulana Muhammad Ismail aur Taqwiyat al-Iman*, p. 51, 2nd ed. (Delhi, 1404 AH). However, Maulana Zayd Sahib has translated only part of this passage; the translation of the rest, the opening part of the passage, is this: "*Taqwiyat al-Iman* was first printed by the Royal Asiatic Society (Calcutta)."
-:::
-
+[^p103-1]: [(Tr.): belongs to marker (1) on p. 104] *Al-'Allama Fazl-e Haqq Khairabadi ma'a Tahqiq Kitab al-Thaura al-Hindiyya*, pp. 187–188 (Lahore, 1399 AH).
+[^p103-2]: [(Tr.): belongs to marker (2) on p. 105] *Maulana Muhammad Ismail aur Taqwiyat al-Iman*, p. 51, 2nd ed. (Delhi, 1404 AH). However, Maulana Zayd Sahib has translated only part of this passage; the translation of the rest, the opening part of the passage, is this: "*Taqwiyat al-Iman* was first printed by the Royal Asiatic Society (Calcutta)."
 
 [p. 104]
 Therefore the books of Maulana Shahid too must certainly have been printed in thousands (five or ten thousand).(2) [(Tr.): footnote (2) is printed on p. 102]
@@ -2340,12 +2096,8 @@ It is appropriate to quote the words of Maulana Zayd Abu al-Hasan in his transla
 
 "Professor Muhammad Shuja al-Din, head of the department of history, Dyal Singh College, Lahore, whose death
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 106] *Maghribi Zabanon ke Mahir Ulama* [Scholars Expert in Western Languages], by Sayyid Muhammad Salim, Lahore, 1993 CE.
-
-(2) [(Tr.): belongs to marker (2) on p. 106] This translation was later published two or three more times. In the last few years new printings of it have also appeared in India and Pakistan.
-:::
-
+[^p104-1]: [(Tr.): belongs to marker (1) on p. 106] *Maghribi Zabanon ke Mahir Ulama* [Scholars Expert in Western Languages], by Sayyid Muhammad Salim, Lahore, 1993 CE.
+[^p104-2]: [(Tr.): belongs to marker (2) on p. 106] This translation was later published two or three more times. In the last few years new printings of it have also appeared in India and Pakistan.
 
 [p. 105]
 occurred in 1965 CE, wrote in one of his letters to Professor Khalid Barni (who was then in Lahore) and acknowledged that the English had distributed the book *Taqwiyat al-Iman* without charge." (2) [(Tr.): footnote (2) is printed on p. 103]
@@ -2365,24 +2117,16 @@ The truth about the printing of *Taqwiyat al-Iman* by the Asiatic Society is thi
 
 Just as the manuscript copies of *Taqwiyat al-Iman* were immensely popular, so too its printings met with an extraordinary welcome and general acceptance. The continuous and uninterrupted printing of it that began after the first printing in 1242 AH continues to this day without any break, and it can be said without hesitation that in the Islamic religious literature of Urdu there is no other religious book whose circulation and popularity have remained at roughly the same level from the time of its composition until today (when two hundred years have passed since it was written), and for which the same respect and the same attachment have endured as at the time of its first printing. In any case, this series of printings continues. How many editions of it have been printed from the first printing to the present day, and how many times each press and each institution has published it, is impossible to estimate accurately. By a cautious estimate it has certainly been printed a hundred to a hundred and fifty times. More than forty printings issued by various institutions have passed before my eyes, and I feel no shame in admitting that I have so far been deprived of seeing probably two thirds of the editions of *Taqwiyat al-Iman*. Taken all together, *Taqwiyat al-Iman* has certainly been printed a hundred and twenty-five to a hundred and fifty times.
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 107] In a large but private library in Pakistan (the Abd al-Majid Khokhar Library, Gujranwala) one hundred and fifty separate printings of *Taqwiyat al-Iman* are held, and the library has also published a short list of them. But it does not include the names of scores of important printings that have passed before my eyes. From this alone the frequency of the printing of *Taqwiyat al-Iman*, the breadth of its readership, and its influence and reach can be gauged.
-
-(2) [(Tr.): belongs to marker (2) on p. 108] *Maktubat-e Mahmud Ahmad Khan Shirani*, compiled by Mazhar Mahmud Shirani, p. 252, vol. 1 (Lahore, 1981 AH [sic]).
-:::
-
+[^p106-1]: [(Tr.): belongs to marker (1) on p. 107] In a large but private library in Pakistan (the Abd al-Majid Khokhar Library, Gujranwala) one hundred and fifty separate printings of *Taqwiyat al-Iman* are held, and the library has also published a short list of them. But it does not include the names of scores of important printings that have passed before my eyes. From this alone the frequency of the printing of *Taqwiyat al-Iman*, the breadth of its readership, and its influence and reach can be gauged.
+[^p106-2]: [(Tr.): belongs to marker (2) on p. 108] *Maktubat-e Mahmud Ahmad Khan Shirani*, compiled by Mazhar Mahmud Shirani, p. 252, vol. 1 (Lahore, 1981 AH [sic]).
 
 [p. 107]
 Calcutta was the first and the largest centre of book printing and publishing in the subcontinent of India and Pakistan. As soon as the facility of printing presses became available, many people from different parts of the country came to Calcutta, and all of them set up their own presses and began the book trade. Owing to the continuous services of the scholars of the family of Shah Wali Allah and the extraordinary influence of the movement of Sayyid Ahmad Shahid, ordinary Muslims had developed an immense inclination towards religion, so the sale of and demand for Islamic religious books was increasing day by day. Since *Taqwiyat al-Iman* had a close and deep connection both with the Wali Allahi family and with the movement of Sayyid Ahmad Shahid, the demand for it too probably grew far more than for other books. For this reason *Taqwiyat al-Iman* went on being published by several presses and commercial establishments of Calcutta one after another, and sometimes simultaneously. In the same way the presses of Delhi were also in the forefront of printing and publishing *Taqwiyat al-Iman*. At one and the same time *Taqwiyat al-Iman* was being printed and issued, and sold, by several presses and (in the terminology of the time) commercial "factories". The ups and downs of the age, its rise and decline, 1857 CE and the revolutions and calamities that followed, had no effect whatever on this, and the process continues in the same way to this day. The only difference is that the commercial and publishing centres and places of printing are now different from what they were then. But the booksellers and presses of Delhi, Lahore and Lucknow were in the list of the publishers of *Taqwiyat al-Iman* before, and are in it today too; only the place of Calcutta, Kanpur and others has been taken by Deoband and Karachi.
 
 The truth is that it is not possible to count all the printings of *Taqwiyat al-Iman* and the total number of their printed copies; Allah alone knows how many editions of *Taqwiyat al-Iman*, in what quantities, were published and sold by these establishments. (1) [(Tr.): footnote (1) is printed on p. 106] It is unnecessary to discuss here all the editions I know of; I therefore pass over the description of most printings and mention a handful of important editions, of which three or four belong to the early period and three or four to the recent
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 190 (sic, for 109)] *Suba-e Shimali aur Maghribi ke Akhbarat o Matbu'at* [Newspapers and Publications of the North-Western Province], p. 196 (Delhi, 1963 CE). *Hindustani Press*, Dr. Nadir Ali Khan, p. 169 (Lucknow, 1990 CE).
-
-(2) [(Tr.): belongs to marker (2) on p. 190 (sic, for 109)] Let it be clear that the press referred to above is the first press and commercial establishment founded under the name Matba'-e Siddiqi. Some time after it was founded, two further separate presses were founded on separate occasions under the name Matba'-e Siddiqi, and by a strange coincidence both of these also published *Taqwiyat al-Iman*; but those two printings are not meant here.
-:::
-
+[^p107-1]: [(Tr.): belongs to marker (1) on p. 190 (sic, for 109)] *Suba-e Shimali aur Maghribi ke Akhbarat o Matbu'at* [Newspapers and Publications of the North-Western Province], p. 196 (Delhi, 1963 CE). *Hindustani Press*, Dr. Nadir Ali Khan, p. 169 (Lucknow, 1990 CE).
+[^p107-2]: [(Tr.): belongs to marker (2) on p. 190 (sic, for 109)] Let it be clear that the press referred to above is the first press and commercial establishment founded under the name Matba'-e Siddiqi. Some time after it was founded, two further separate presses were founded on separate occasions under the name Matba'-e Siddiqi, and by a strange coincidence both of these also published *Taqwiyat al-Iman*; but those two printings are not meant here.
 
 [p. 108]
 printings, and one or two to the intermediate period.
@@ -2401,14 +2145,10 @@ Two features of this copy deserve mention. First, its calligraphy is better than
 
 "Praise be to Allah that the first chapter of *Taqwiyat al-Iman*, with great accuracy, under the supervision of Hafiz Muhammad Pir Khan
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 110] For example, *Shah Muhammad Ismail aur Taqwiyat al-Iman*, Maulana Zayd Abu al-Hasan Faruqi, p. 11; also the Maulana Nasim Faridi Number (*Al-Furqan*, Lucknow), article by Hazrat Maulana Muhammad Manzur Nomani, p. 229; *Shah Muhammad Ismail Shahid aur unke Naqid* [Shah Muhammad Ismail Shahid and his Critics], Maulana Akhlaq Husain Qasmi (Lahore, 1985 CE), etc.
+[^p108-1]: [(Tr.): belongs to marker (1) on p. 110] For example, *Shah Muhammad Ismail aur Taqwiyat al-Iman*, Maulana Zayd Abu al-Hasan Faruqi, p. 11; also the Maulana Nasim Faridi Number (*Al-Furqan*, Lucknow), article by Hazrat Maulana Muhammad Manzur Nomani, p. 229; *Shah Muhammad Ismail Shahid aur unke Naqid* [Shah Muhammad Ismail Shahid and his Critics], Maulana Akhlaq Husain Qasmi (Lahore, 1985 CE), etc.
+[^p108-2]: [(Tr.): belongs to marker (2) on p. 110] *Ja'iza-e Makhtutat-e Urdu*, Janab Mushfiq Khwaja, p. 123, vol. 1 (Lahore, 1979 CE).
 
-(2) [(Tr.): belongs to marker (2) on p. 110] *Ja'iza-e Makhtutat-e Urdu*, Janab Mushfiq Khwaja, p. 123, vol. 1 (Lahore, 1979 CE).
-:::
-
-
-[p. 190]^(Tr.1)^
+[p. 190][^p109sic-tr]
 was printed on the twelfth of Muharram 1267 AH at the Matba'-e Muhammadi, Wahidat al-Akhbar, Chhatta Mom Garan, Shahjahanabad. Written by the most humble Inayat Ali, Mir Imam Ali. May Allah Most High have mercy on the author and the annotator, may Allah preserve them, and on those who read and hear [it], set everyone on the path of guidance and save them from unbelief, shirk and bid'a. Amen, O Lord of the worlds."
 
 A copy of this printing is in our book collection.
@@ -2425,10 +2165,7 @@ It appears that the sale of and demand for *Taqwiyat al-Iman* were growing day b
 
 The same marginal notes that the Matba'-e Muhammadi had published are printed in the margins of this printing; in them Maulana Sayyid Mahbub Ali
 
-::: {.footnotes}
-(Tr.1) The page number is printed "190", out of sequence: the page follows p. 108 and precedes p. 110, so 109 is meant. The printed number is kept here and in the cross-references.
-:::
-
+[^p109sic-tr]: (Tr.) The page number is printed "190", out of sequence: the page follows p. 108 and precedes p. 110, so 109 is meant. The printed number is kept here and in the cross-references.
 
 [p. 110]
 Ja'fari's notes are also included. Along with *Taqwiyat al-Iman*, this press had also published (probably for the first time) *Tazkir al-Ikhwan* [it will be discussed under *Tazkir al-Ikhwan*]. The Matba'-e Siddiqi printing of *Taqwiyat al-Iman* has been quite well known and widely current; several scholars have mentioned this printing. (1) [(Tr.): footnote (1) is printed on p. 108] A copy of it too is preserved in our book collection.
@@ -2443,14 +2180,9 @@ This copy was published by the Matba'-e Muhsini of Calcutta in Dhu al-Hijja 1275
 
 The Matba'-e Faruqi was a distinguished scholarly publishing centre of Delhi which rendered invaluable services, particularly in publishing books of hadith. *Taqwiyat al-Iman* is included in the long list of this press's publications. I do not know when *Taqwiyat al-Iman* was first published by the Matba'-e Faruqi, but the oldest printing of *Taqwiyat al-Iman* from this press that has passed before my eyes is of 1291 AH. After that too *Taqwiyat al-Iman* went on being printed continually by this press, sometimes two or three times in a year. For example, I know of two copies printed in 1302 AH: one of them has *Tazkir al-Ikhwan*, the treatise *Hariq al-Ashrar* and others included with it, while the other edition, printed by the same press in the same 1291 AH, consists of *Taqwiyat al-Iman* alone. The same
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 111] A fond memory: this is the same Matba'-e Nizami which, besides fine, accurate editions of hundreds of important books, also published the Quran that for about a hundred and fifty years has been the apple of the eye of those who serve the Quran and of the huffaz in the Indian subcontinent, and which has been published hundreds of times under the name "*Misl-e Nizami*, *Naql-e Nizami*". This Quran was printed with the joint correction of the eminent scholars of Delhi of that time, Hazrat Maulana Ahmad Ali Muhaddith Saharanpuri, Hazrat Maulana Muhammad Mazhar Nanautawi (students of Shah Muhammad Ishaq Sahib) and others, and of Hazrat Maulana Muhammad Qasim Nanautawi and Maulana Muhammad Yaqub Nanautawi, all the leading scholars of Deoband and Saharanpur; and it is to this day the most accurate copy of the Quran published.
-
-(2) [(Tr.): belongs to marker (2) on p. 112] *Qamus al-Kutub*, p. 203, vol. 1 (Karachi, 1961 CE).
-
-(3) [(Tr.): belongs to marker (3) on p. 112] *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 257 [Lahore, 1983 CE].
-:::
-
+[^p110-1]: [(Tr.): belongs to marker (1) on p. 111] A fond memory: this is the same Matba'-e Nizami which, besides fine, accurate editions of hundreds of important books, also published the Quran that for about a hundred and fifty years has been the apple of the eye of those who serve the Quran and of the huffaz in the Indian subcontinent, and which has been published hundreds of times under the name "*Misl-e Nizami*, *Naql-e Nizami*". This Quran was printed with the joint correction of the eminent scholars of Delhi of that time, Hazrat Maulana Ahmad Ali Muhaddith Saharanpuri, Hazrat Maulana Muhammad Mazhar Nanautawi (students of Shah Muhammad Ishaq Sahib) and others, and of Hazrat Maulana Muhammad Qasim Nanautawi and Maulana Muhammad Yaqub Nanautawi, all the leading scholars of Deoband and Saharanpur; and it is to this day the most accurate copy of the Quran published.
+[^p110-2]: [(Tr.): belongs to marker (2) on p. 112] *Qamus al-Kutub*, p. 203, vol. 1 (Karachi, 1961 CE).
+[^p110-3]: [(Tr.): belongs to marker (3) on p. 112] *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 257 [Lahore, 1983 CE].
 
 [p. 111]
 Another printing by this press, of 1313 AH, has also passed before my eyes. From this it appears that *Taqwiyat al-Iman* was printed by this press again and again and in great numbers.
@@ -2526,12 +2258,9 @@ Shahid, were made against it, some of which are repeated even today.
 
 Whether this gloss was detailed, or only as extensive as what is within our reach, in either case its importance cannot be overlooked. The reason is that the author of this gloss, Maulana Sayyid Mahbub Ali Ja'fari (born 1201 AH), was one of the distinguished students of the later period of Hazrat Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him). By Maulana Ja'fari's own account, he also studied some books together with Maulana Shah Muhammad Ismail as a fellow student. Besides this, for about 30 years he had the good fortune of constant attendance upon, and learning from, the Hazrat Shah Sahibs, especially Hazrat Shah Abd al-Aziz. Maulana Ja'fari was also thoroughly well acquainted with the views and teachings of the scholars of the Wali Allahi family. It is also known that Maulana Ja'fari had travelled to take part in the jihad caravan of Sayyid Ahmad Shahid, but returned because of a disagreement with the Sayyid over the question of leadership (imarat), and after reaching Delhi remained active against the jihad movement. Yet at the same time, towards Shah Shahid, he
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 117] Several books on different subjects have been written under the title *Tanbih al-Dallin* [Warning to Those Who Go Astray] and titles similar to it; for example, *Tanbih al-Ghalin wa Hidayat al-Halin*, which deals with the debates over taqlid [following a school of law] and its rejection, and in which the legal school of thought of the scholars of the family of Hazrat Shah Wali Allah is set out in the light of their own writings and personal observations. It contains fatwas and writings of scholars attached to the training of Shah Muhammad Ishaq and of Hazrat Shah Abd al-Aziz (Allah have mercy on him), among others. This collection was compiled by Nawab Qutb al-Din Dihlawi and first published at the Matba'-e Sayyid al-Akhbar, Shahjahanabad.
+[^p115-1]: [(Tr.): belongs to marker (1) on p. 117] Several books on different subjects have been written under the title *Tanbih al-Dallin* [Warning to Those Who Go Astray] and titles similar to it; for example, *Tanbih al-Ghalin wa Hidayat al-Halin*, which deals with the debates over taqlid [following a school of law] and its rejection, and in which the legal school of thought of the scholars of the family of Hazrat Shah Wali Allah is set out in the light of their own writings and personal observations. It contains fatwas and writings of scholars attached to the training of Shah Muhammad Ishaq and of Hazrat Shah Abd al-Aziz (Allah have mercy on him), among others. This collection was compiled by Nawab Qutb al-Din Dihlawi and first published at the Matba'-e Sayyid al-Akhbar, Shahjahanabad.
 
-(2) [(Tr.): belongs to marker (2) on p. 117] *Zakhira-e Karamat*, p. 227, vol. 2 (Qayyumi wa Majidi, Kanpur, 1334 AH).
-:::
-
+[^p115-2]: [(Tr.): belongs to marker (2) on p. 117] *Zakhira-e Karamat*, p. 227, vol. 2 (Qayyumi wa Majidi, Kanpur, 1334 AH).
 
 [p. 116]
 
@@ -2545,12 +2274,9 @@ One more point also emerges from this gloss: what is set down in *Taqwiyat al-Im
 
 ### *Akmal al-Bayan fi Ta'yid Taqwiyat al-Iman* [The Most Complete Exposition in Support of *Taqwiyat al-Iman*], by Maulvi Aziz al-Din Sahib Muradabadi
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 118] *Akmal al-Bayan*, p. 7 (first edition, Lahore, 1385 AH).
+[^p116-1]: [(Tr.): belongs to marker (1) on p. 118] *Akmal al-Bayan*, p. 7 (first edition, Lahore, 1385 AH).
 
-(2) [(Tr.): belongs to marker (2) on p. 118] *Akmal al-Bayan*, p. 559.
-:::
-
+[^p116-2]: [(Tr.): belongs to marker (2) on p. 118] *Akmal al-Bayan*, p. 559.
 
 [p. 117]
 
@@ -2564,24 +2290,21 @@ One more point also emerges from this gloss: what is set down in *Taqwiyat al-Im
 
 Although some of its glosses were sufficient for explaining and interpreting the condensed passages of *Taqwiyat al-Iman*, the stream of objections concerning *Taqwiyat al-Iman* continued despite these explanations, and a number of scholars also wrote detailed books in reply to these objections, in which every aspect and every corner of each single objection was laid bare. Against this background, the present writer knows of the following three commentaries on *Taqwiyat al-Iman*.
 
-### *Tanbih al-Ghalin 'an Tariq Sayyid al-Mursalin* [Warning to the Extremists against [Departing from] the Way of the Master of the Messengers]^(1)^ [(Tr.): footnote (1) is printed on p. 115]
+### *Tanbih al-Ghalin 'an Tariq Sayyid al-Mursalin* [Warning to the Extremists against [Departing from] the Way of the Master of the Messengers][^p117-1] [(Tr.): footnote (1) is printed on p. 115]
 
-This commentary was written by some scholar of South India and was printed at some time in the last quarter of the thirteenth Hijri century. I have not had the chance to see it. Maulana Karamat Ali Jaunpuri has mentioned it briefly.^(2)^ [(Tr.): footnote (2) is printed on p. 115]
+This commentary was written by some scholar of South India and was printed at some time in the last quarter of the thirteenth Hijri century. I have not had the chance to see it. Maulana Karamat Ali Jaunpuri has mentioned it briefly.[^p117-2] [(Tr.): footnote (2) is printed on p. 115]
 
 ### *Tauqit al-Iqan fi Sharh Taqwiyat al-Iman*
 
 By Maulana Abd al-Qahhar ibn Abd al-Jabbar. This is a very good and comprehensive commentary on *Taqwiyat al-Iman*. I have had the opportunity to consult its printed copy in a general way, and found that some points in it are excellent and valuable, and that it also contains some information not mentioned in other sources. *Tauqit al-Iqan* was published by the Matba'-e Muhammadiyya, Bangalore, in 1292 AH, and runs to 268 pages of the old book size.
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 119] For example, *Aziz al-Hadith*.
-:::
-
+[^p117-1]: [(Tr.): belongs to marker (1) on p. 119] For example, *Aziz al-Hadith*.
 
 [p. 118]
 
-A scholar of the Barelwi school of thought, Mufti Na'im al-Din Sahib Na'imi Muradabadi, compiled a book in refutation of *Taqwiyat al-Iman* under the title *Atyab al-Bayan*. Although it was composed and compiled in Jumada al-Akhira 1351 AH, for some reason it was given a date two years earlier, 1348 AH.^(1)^ [(Tr.): footnote (1) is printed on p. 116] The author of *Atyab al-Bayan* made every effort, indeed conspired, with consummate cunning, to declare the correct wrong and the wrong correct. But the omissions and alterations in the statements and words of the early scholars, the Quran commentators and the hadith scholars, and his misplaced interpretation and explaining-away of them, were not such that learned people would fail to perceive and recognise them. Accordingly, at that very time an Ahl-e Hadith scholar, Maulvi Aziz al-Din Sahib Muradabadi, began writing a detailed reply to *Atyab al-Bayan*, which was given the name *Akmal al-Bayan*.
+A scholar of the Barelwi school of thought, Mufti Na'im al-Din Sahib Na'imi Muradabadi, compiled a book in refutation of *Taqwiyat al-Iman* under the title *Atyab al-Bayan*. Although it was composed and compiled in Jumada al-Akhira 1351 AH, for some reason it was given a date two years earlier, 1348 AH.[^p118-1] [(Tr.): footnote (1) is printed on p. 116] The author of *Atyab al-Bayan* made every effort, indeed conspired, with consummate cunning, to declare the correct wrong and the wrong correct. But the omissions and alterations in the statements and words of the early scholars, the Quran commentators and the hadith scholars, and his misplaced interpretation and explaining-away of them, were not such that learned people would fail to perceive and recognise them. Accordingly, at that very time an Ahl-e Hadith scholar, Maulvi Aziz al-Din Sahib Muradabadi, began writing a detailed reply to *Atyab al-Bayan*, which was given the name *Akmal al-Bayan*.
 
-The writing of *Akmal al-Bayan* began at the end of 1351 AH (beginning of 1933 CE). As it was being written it began to be printed in instalments in the weekly *Ahl-e Hadith* of Amritsar, but the publication of the whole book there could not be accomplished; roughly half of it was printed and it stopped there. The last instalment of the printed portion appeared in the issue of 5 Muharram al-Haram 1356 AH, 19 March 1937 CE. After that, according to information from Maulana Muhammad Hanif Bhojiani, no further instalment of the articles in this series was printed in the weekly *Ahl-e Hadith*.^(2)^ [(Tr.): footnote (2) is printed on p. 116]
+The writing of *Akmal al-Bayan* began at the end of 1351 AH (beginning of 1933 CE). As it was being written it began to be printed in instalments in the weekly *Ahl-e Hadith* of Amritsar, but the publication of the whole book there could not be accomplished; roughly half of it was printed and it stopped there. The last instalment of the printed portion appeared in the issue of 5 Muharram al-Haram 1356 AH, 19 March 1937 CE. After that, according to information from Maulana Muhammad Hanif Bhojiani, no further instalment of the articles in this series was printed in the weekly *Ahl-e Hadith*.[^p118-2] [(Tr.): footnote (2) is printed on p. 116]
 
 About 20 years after this publication, Maulana Muhammad Ata Allah Hanif learned that its draft was extant, and the Maulana decided to publish it in book form. The Maulana obtained the draft from the heirs of Hafiz Aziz al-Din, corrected and verified its sources and references, and published the whole book together in 1385 AH / 1965 CE. It runs to 885 large-format pages and was printed by Maktaba Salafiyya, Lahore (Pakistan).
 
@@ -2591,10 +2314,7 @@ Maulvi Aziz al-Din Sahib has made a detailed examination of all the objections a
 
 ### 2. Translation by Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi, Lucknow, 1394 AH / 1974 CE
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 120] Monthly *Burhan*, Delhi, January 1973 CE, p. 69.
-:::
-
+[^p118-1]: [(Tr.): belongs to marker (1) on p. 120] Monthly *Burhan*, Delhi, January 1973 CE, p. 69.
 
 [p. 119]
 
@@ -2602,7 +2322,7 @@ Maulvi Aziz al-Din Sahib has made a detailed examination of all the objections a
 
 ## Abridgements of *Taqwiyat al-Iman*
 
-On the one hand, the idea of detailed commentaries on *Taqwiyat al-Iman* was a cause of joy for some people; on the other hand, some persons were concerned with producing abridgements and summaries of it. One of these abridgements was made by Aziz Ahmad Siddiqi of Karachi under the title *Armughan-e Arab*, printed in Karachi in 1966 CE. I have not had the opportunity to consult *Armughan-e Arab*, but the other writings and works of Aziz Ahmad Siddiqi that have come before me^(1)^ [(Tr.): footnote (1) is printed on p. 117] give the impression of Aziz Ahmad Sahib's self-opinionatedness, of irreligion of the highest degree, indeed of misguidance. He seems to have deviated from the very fundamental principles of religion and the Shari'a: he neither believes in the truthfulness and authority of hadith, nor do the statements of the early generations (salaf) and the opinions of the hadith scholars and the scholars carry any weight in his eyes. Hence it is difficult to rely on this abridgement. Apparently the defect in the compiler's thinking and the corruption of his belief arose after *Armughan-e Arab* was compiled and published; otherwise he would not have taken the trouble of abridging *Taqwiyat al-Iman*.
+On the one hand, the idea of detailed commentaries on *Taqwiyat al-Iman* was a cause of joy for some people; on the other hand, some persons were concerned with producing abridgements and summaries of it. One of these abridgements was made by Aziz Ahmad Siddiqi of Karachi under the title *Armughan-e Arab*, printed in Karachi in 1966 CE. I have not had the opportunity to consult *Armughan-e Arab*, but the other writings and works of Aziz Ahmad Siddiqi that have come before me[^p119-1] [(Tr.): footnote (1) is printed on p. 117] give the impression of Aziz Ahmad Sahib's self-opinionatedness, of irreligion of the highest degree, indeed of misguidance. He seems to have deviated from the very fundamental principles of religion and the Shari'a: he neither believes in the truthfulness and authority of hadith, nor do the statements of the early generations (salaf) and the opinions of the hadith scholars and the scholars carry any weight in his eyes. Hence it is difficult to rely on this abridgement. Apparently the defect in the compiler's thinking and the corruption of his belief arose after *Armughan-e Arab* was compiled and published; otherwise he would not have taken the trouble of abridging *Taqwiyat al-Iman*.
 
 ## Translations of *Taqwiyat al-Iman* into Various Languages
 
@@ -2616,18 +2336,15 @@ Although *Taqwiyat al-Iman* represented, explained and interpreted an Arabic boo
 
 The first translation of *Taqwiyat al-Iman*, the one that speaks for the scholars of ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 121] *Fihrist-e Mushtarak-e Nuskhaha-e Khatti-e Farsi-e Pakistan* [Union Catalogue of Persian Manuscripts in Pakistan], compiled by Ahmad Munzawi [printed "Fanzawi"], pp. 1067/1068, vol. 2 (Islamabad: 1405 AH / 1984 CE).
+[^p119-1]: [(Tr.): belongs to marker (1) on p. 121] *Fihrist-e Mushtarak-e Nuskhaha-e Khatti-e Farsi-e Pakistan* [Union Catalogue of Persian Manuscripts in Pakistan], compiled by Ahmad Munzawi [printed "Fanzawi"], pp. 1067/1068, vol. 2 (Islamabad: 1405 AH / 1984 CE).
 
-(2) [(Tr.): belongs to marker (2) on p. 121] *Fihrist-e Nuskhaha-e Khatti-e Farsi* [Catalogue of Persian Manuscripts], under the auspices of the Markaz-e Tahqiqat-e Farsi dar Hind [Centre for Persian Research in India], p. 138 (Delhi, 1986 CE).
-:::
-
+[^p119-2]: [(Tr.): belongs to marker (2) on p. 121] *Fihrist-e Nuskhaha-e Khatti-e Farsi* [Catalogue of Persian Manuscripts], under the auspices of the Markaz-e Tahqiqat-e Farsi dar Hind [Centre for Persian Research in India], p. 138 (Delhi, 1986 CE).
 
 [p. 120]
 
 ... of the Ahl-e Hadith, was made by Maulana Abd al-Wahid Rahmani. Maulana Sa'id Ahmad Sahib Akbarabadi, reviewing it, wrote:
 
-> "*Taqwiyat al-Iman*, [translated by] Maulana Abd al-Wahid Rahmani Sahib; small format; Jami'a Salafiyya, Benares. The translation is easy, fluent and flowing. At the beginning there is an introduction from the pen of Maulana Muqtada Hasan al-Azhari, which gives an account of the life of Hazrat Shahid and of the social conditions of the Muslims of that time."^(1)^ [(Tr.): footnote (1) is printed on p. 118]
+> "*Taqwiyat al-Iman*, [translated by] Maulana Abd al-Wahid Rahmani Sahib; small format; Jami'a Salafiyya, Benares. The translation is easy, fluent and flowing. At the beginning there is an introduction from the pen of Maulana Muqtada Hasan al-Azhari, which gives an account of the life of Hazrat Shahid and of the social conditions of the Muslims of that time."[^p120-1] [(Tr.): footnote (1) is printed on p. 118]
 
 As is evident from the wording of the review quoted above, this translation runs to 70 small-format pages, and its first edition was published by Jami'a Salafiyya, Benares, in 1392 AH / 1972 CE.
 
@@ -2656,18 +2373,15 @@ and the [prose] text ends [sic] thus:
 
 Janab Ahmad Munzawi has described three copies of this translation. One copy is in the Kutub Khana Sirajiyya, Khanqah Ahmadiyya, Musa Zai Sharif, Dera Ismail Khan. This copy is written in *shikasta nasta'liq* and runs to 98 pages; it seems to be the oldest of the copies being described.
 
-Two copies are in the Ganj Bakhsh Library, Islamabad, of which the first runs to 130 pages and the second to 143 pages. But on none of the three copies are the scribe's name, the date of copying and so on recorded, any more than the translator's name.^(1)^ [(Tr.): footnote (1) is printed on p. 119]
+Two copies are in the Ganj Bakhsh Library, Islamabad, of which the first runs to 130 pages and the second to 143 pages. But on none of the three copies are the scribe's name, the date of copying and so on recorded, any more than the translator's name.[^p121-1] [(Tr.): footnote (1) is printed on p. 119]
 
 ### Correction of an Erroneous Report Concerning the Persian Translation
 
-In the catalogue of Persian manuscripts of Nadwat al-Ulama, Lucknow, a book is entered under the title *Taqwiyat al-Iman Farsi* in such a way as if it were a Persian translation of *Taqwiyat al-Iman*.^(2)^ [(Tr.): footnote (2) is printed on p. 119] But this entry is not correct. The book mentioned at this place is not a translation of *Taqwiyat al-Iman*; rather, it is a collection of the two fatwas which, after the death of Shah Muhammad Ismail, the scholars of Calcutta [issued] concerning *Taqwiyat al-Iman* ...
+In the catalogue of Persian manuscripts of Nadwat al-Ulama, Lucknow, a book is entered under the title *Taqwiyat al-Iman Farsi* in such a way as if it were a Persian translation of *Taqwiyat al-Iman*.[^p121-2] [(Tr.): footnote (2) is printed on p. 119] But this entry is not correct. The book mentioned at this place is not a translation of *Taqwiyat al-Iman*; rather, it is a collection of the two fatwas which, after the death of Shah Muhammad Ismail, the scholars of Calcutta [issued] concerning *Taqwiyat al-Iman* ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 123] Maulana Ghulam Muhammad was a distinguished and celebrated student of Maulana Ahmad Hasan Kanpuri and had taken bay'a with Hazrat Haji Imdad Allah (Allah have mercy on him). He died suddenly on Friday, 12 Rabi al-Thani 1334 AH / 17 March 1916 CE, at the age of 53. Hazrat Mufti Kifayat Allah Shahjahanpuri Dihlawi, in *Atyab al-Qatarat*, has listed the names of 24 works and translations of Maulana Ghulam Muhammad (Allah have mercy on him), calling it a short list of his works, and after the list he has also written "etc., etc.", from which one gathers that the complete list of the Maulana's translations and works must be quite long. In any case, this list includes "a Gujarati translation of *Taqwiyat al-Iman*". For further information about the Maulana, please refer to: *Atyab al-Qatarat* (a biographical account of some accomplished people of Gujarat, composed 1337 AH), pp. 20–22, included in *al-Jawahir al-Zawahir*, the translation of *al-Basa'ir fi Tazkir al-'Ashair*, by Maulana Mufti Abd al-Hayy Kafletwi, translated by Maulana Ashiq Ilahi Mirathi (Rander, 1389 AH).
+[^p121-1]: [(Tr.): belongs to marker (1) on p. 123] Maulana Ghulam Muhammad was a distinguished and celebrated student of Maulana Ahmad Hasan Kanpuri and had taken bay'a with Hazrat Haji Imdad Allah (Allah have mercy on him). He died suddenly on Friday, 12 Rabi al-Thani 1334 AH / 17 March 1916 CE, at the age of 53. Hazrat Mufti Kifayat Allah Shahjahanpuri Dihlawi, in *Atyab al-Qatarat*, has listed the names of 24 works and translations of Maulana Ghulam Muhammad (Allah have mercy on him), calling it a short list of his works, and after the list he has also written "etc., etc.", from which one gathers that the complete list of the Maulana's translations and works must be quite long. In any case, this list includes "a Gujarati translation of *Taqwiyat al-Iman*". For further information about the Maulana, please refer to: *Atyab al-Qatarat* (a biographical account of some accomplished people of Gujarat, composed 1337 AH), pp. 20–22, included in *al-Jawahir al-Zawahir*, the translation of *al-Basa'ir fi Tazkir al-'Ashair*, by Maulana Mufti Abd al-Hayy Kafletwi, translated by Maulana Ashiq Ilahi Mirathi (Rander, 1389 AH).
 
-(2) [(Tr.): belongs to marker (2) on p. 124] Introduction to *Hidayat al-Mustafid*, the Urdu translation of *Fath al-Majid* (commentary on *Kitab al-Tawhid* of Shaykh Muhammad ibn Abd al-Wahhab Najdi), translated by Ata Allah Saqib, introduction by Pir Badi al-Din Rashidi Sindhi, p. 98, vol. 1 (first edition, Lahore, 1396 AH).
-:::
-
+[^p121-2]: [(Tr.): belongs to marker (2) on p. 124] Introduction to *Hidayat al-Mustafid*, the Urdu translation of *Fath al-Majid* (commentary on *Kitab al-Tawhid* of Shaykh Muhammad ibn Abd al-Wahhab Najdi), translated by Ata Allah Saqib, introduction by Pir Badi al-Din Rashidi Sindhi, p. 98, vol. 1 (first edition, Lahore, 1396 AH).
 
 [p. 122]
 
@@ -2683,10 +2397,7 @@ Probably because of the relevance of these discussions to *Taqwiyat al-Iman*, th
 
 ### *Takmila-e Taqwiyat al-Iman*, *Tazkir al-Ikhwan*, and Its Author Maulana Muhammad Sultan Shahabadi
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 124] See, for example, *Jama'at-e Mujahidin*, Ghulam Rasul Mihr, p. 117 (Ghulam Ali and Sons, Lahore, n.d.).
-:::
-
+[^p122-1]: [(Tr.): belongs to marker (1) on p. 124] See, for example, *Jama'at-e Mujahidin*, Ghulam Rasul Mihr, p. 117 (Ghulam Ali and Sons, Lahore, n.d.).
 
 [p. 123]
 
@@ -2700,26 +2411,23 @@ Besides Arabic and Persian, I have partial knowledge of translations into Englis
 
 ### Gujarati Translation
 
-Maulana Ghulam Muhammad Bhanja Randeri was an eminent scholar, preacher and author of Gujarat. The Maulana was expert in a number of national and international languages, and he had devoted all this ability to the service of religion, from which the people of Gujarat benefited extraordinarily. The Maulana translated the most important religious and scholarly books from various languages into Gujarati and had them published. Among these books is *Taqwiyat al-Iman* as well; this translation was published long ago.^(1)^ [(Tr.): footnote (1) is printed on p. 121]
+Maulana Ghulam Muhammad Bhanja Randeri was an eminent scholar, preacher and author of Gujarat. The Maulana was expert in a number of national and international languages, and he had devoted all this ability to the service of religion, from which the people of Gujarat benefited extraordinarily. The Maulana translated the most important religious and scholarly books from various languages into Gujarati and had them published. Among these books is *Taqwiyat al-Iman* as well; this translation was published long ago.[^p123-1] [(Tr.): footnote (1) is printed on p. 121]
 
 ### Sindhi Translation
 
-The well-known scholar and man of letters of the Sindhi language, Maulana Din Muhammad Wafa'i (d. 1329 AH),^(Tr.1)^ translated *Taqwiyat al-Iman* into Sindhi. From the extraordinary command the Maulana had over Sindhi, and the respect he enjoyed among the scholars of Sind, one can gauge what quality this translation must have had. Pir Badi al-Din Rashidi Sahib has briefly mentioned this translation ...
+The well-known scholar and man of letters of the Sindhi language, Maulana Din Muhammad Wafa'i (d. 1329 AH),[^p123-tr1] translated *Taqwiyat al-Iman* into Sindhi. From the extraordinary command the Maulana had over Sindhi, and the respect he enjoyed among the scholars of Sind, one can gauge what quality this translation must have had. Pir Badi al-Din Rashidi Sahib has briefly mentioned this translation ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 125] Maulana Muhammad Sultan is usually described as Shahjahanpuri. The reason for this is that Shahabad, the Maulana's home town, was formerly attached to Shahjahanpur district and is now included in Hardoi district. If the present affiliation is considered, the suffix Shahjahanpuri is not correct. It is correct to write Shahabadi without reference to Shahjahanpur or Hardoi. It is surprising that no introduction to Maulana Muhammad Sultan is included in the well-known printed histories of Shahjahanpur.
+[^p123-1]: [(Tr.): belongs to marker (1) on p. 125] Maulana Muhammad Sultan is usually described as Shahjahanpuri. The reason for this is that Shahabad, the Maulana's home town, was formerly attached to Shahjahanpur district and is now included in Hardoi district. If the present affiliation is considered, the suffix Shahjahanpuri is not correct. It is correct to write Shahabadi without reference to Shahjahanpur or Hardoi. It is surprising that no introduction to Maulana Muhammad Sultan is included in the well-known printed histories of Shahjahanpur.
 
-(2) [(Tr.): belongs to marker (2) on p. 125] *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 358 (Lahore, 1983 CE).
+[^p123-2]: [(Tr.): belongs to marker (2) on p. 125] *Tazkira-e Shahid*, Muhammad Khalid Saif, p. 358 (Lahore, 1983 CE).
 
-(3) [(Tr.): belongs to marker (3) on p. 125] Mufti Wali Allah Farrukhabadi, author of *Tarikh-e Farrukhabad*, had met him. The Mufti Sahib has written that Maulana Abd al-Jabbar Khan came to Farrukhabad several times and was from a family of learning and accomplishment. *Ahd-e Bangash ki Siyasi, Ilmi aur Saqafati Tarikh* [The Political, Scholarly and Cultural History of the Bangash Period] (translation of *Tarikh-e Farrukhabad*), edited by Muhammad Ayyub Qadiri, p. 333 (Karachi, 1965 CE). In *Nuzhat al-Khawatir* there is a very brief account of, indeed only an allusion to, Maulana Abd al-Jabbar, p. 237, vol. 7 (Hyderabad, 1378 AH).
+[^p123-3]: [(Tr.): belongs to marker (3) on p. 125] Mufti Wali Allah Farrukhabadi, author of *Tarikh-e Farrukhabad*, had met him. The Mufti Sahib has written that Maulana Abd al-Jabbar Khan came to Farrukhabad several times and was from a family of learning and accomplishment. *Ahd-e Bangash ki Siyasi, Ilmi aur Saqafati Tarikh* [The Political, Scholarly and Cultural History of the Bangash Period] (translation of *Tarikh-e Farrukhabad*), edited by Muhammad Ayyub Qadiri, p. 333 (Karachi, 1965 CE). In *Nuzhat al-Khawatir* there is a very brief account of, indeed only an allusion to, Maulana Abd al-Jabbar, p. 237, vol. 7 (Hyderabad, 1378 AH).
 
-(Tr.1) Thus printed. Maulana Din Muhammad Wafa'i (b. 1894 CE) died at Sukkur on 10 April 1950 CE, that is, in 1369 AH; 1329 AH (1911 CE) is evidently a misprint.
-:::
-
+[^p123-tr1]: (Tr.) Thus printed. Maulana Din Muhammad Wafa'i (b. 1894 CE) died at Sukkur on 10 April 1950 CE, that is, in 1369 AH; 1329 AH (1911 CE) is evidently a misprint.
 
 [p. 124]
 
-...^(2)^ [(Tr.): footnote (2) is printed on p. 121]
+...[^p124-2] [(Tr.): footnote (2) is printed on p. 121]
 
 ### Hindi Translations
 
@@ -2727,28 +2435,25 @@ At least three translations of *Taqwiyat al-Iman* have been made into Hindi.
 
 ### English Translations
 
-In English, Mir Shahamat Ali's translation of *Taqwiyat al-Iman* has gained considerable fame. It was first printed in the journal of the Asiatic Society [printed "Asiatic ki Society Jarnal"], and later, in 1854 CE, it was published in book form for the first time. A number of discerning scholars have made use of it and cited it.^(1)^ [(Tr.): footnote (1) is printed on p. 122] This translation was also printed in Lahore about thirty years ago; probably an edition also came out later, and it has also been published in Delhi. Besides this old translation, a new translation has also been published.
+In English, Mir Shahamat Ali's translation of *Taqwiyat al-Iman* has gained considerable fame. It was first printed in the journal of the Asiatic Society [printed "Asiatic ki Society Jarnal"], and later, in 1854 CE, it was published in book form for the first time. A number of discerning scholars have made use of it and cited it.[^p124-1] [(Tr.): footnote (1) is printed on p. 122] This translation was also printed in Lahore about thirty years ago; probably an edition also came out later, and it has also been published in Delhi. Besides this old translation, a new translation has also been published.
 
 This is a very brief and incomplete account of the translations of *Taqwiyat al-Iman* into various languages. Besides these, translations have been made and printed in a number of other international and regional languages, several of which are in the present writer's possession. An introduction to all of them will, God willing, be included in the book edition of this writing. Even from the brief introduction to the copies and translations mentioned above, the fact is plainly evident that the field of *Taqwiyat al-Iman*'s usefulness was extremely wide, and that the influence of its teachings spread very, very far, and in such a way that no other book in Urdu has been granted so wide a reach.
 
 Hazrat Shah Muhammad Ismail had arranged his momentous work "*Radd al-Ishrak*" in two chapters. The first was on the reality of tawhid, its protection and safeguarding, and the evil of shirk and avoiding it. The second chapter dealt with care in following the Sunna and with shunning and guarding against innovations. The author himself had compiled a comprehensive commentary on the first chapter, with necessary alterations and additions, under the name *Taqwiyat al-Iman*; but the author did not turn his attention to commenting on and translating the second chapter. People were aware of the need for its translation and explanation, yet during Shah Muhammad Ismail's lifetime no one else took up the pen for it, [thinking] that perhaps the author himself would write a commentary on it too, which would be something else altogether. But that occasion did not come: in 1246 AH Shah Muhammad Ismail was martyred and vindicated in the battle of Balakot and went into the presence of the Originator of the heavens and the earth, and this work remained exactly as it was. Then one of Shah Shahid's associates, Maulana
 
-::: {.footnotes}
-(1) [(Tr.): belongs to markers (1)–(4) on p. 126] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], Professor Muhammad Ayyub Qadiri, p. 364 (Lahore, 1988 CE). [Printed as note "(1 to 4)".]
+[^p124-1]: [(Tr.): belongs to markers (1)–(4) on p. 126] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], Professor Muhammad Ayyub Qadiri, p. 364 (Lahore, 1988 CE). [Printed as note "(1 to 4)".]
 
-(5) [(Tr.): belongs to marker (5) on p. 126] Preface to *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, first page (Matba'-e Munshi Nawal Kishor, Lucknow: 1309 AH / 1892 CE).
-:::
-
+[^p124-5]: [(Tr.): belongs to marker (5) on p. 126] Preface to *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, first page (Matba'-e Munshi Nawal Kishor, Lucknow: 1309 AH / 1892 CE).
 
 [p. 125]
 
 Muhammad Sultan Khan Shahabadi wrote a commentary on "the second chapter of *Radd al-Ishrak*", following the same method and arrangement as *Taqwiyat al-Iman*; it is named and known as *Tazkir al-Ikhwan*.
 
-Maulana Muhammad Sultan was a native^(1)^ [(Tr.): footnote (1) is printed on p. 123] of Shahabad, Hardoi district, eastern U.P. He belonged to a Pathan family there, as the suffix Khan in his name shows. His year of birth has not been established. Of his education it is known in outline that he acquired the standard sciences from Maulana Abd al-Jabbar Khan (d. Muharram 1252 AH / April 1836 CE), a quite distinguished scholar of Shahjahanpur, and that he had completed his study of the standard sciences by the age of eighteen. Muhammad Khalid Saif Sahib has written that Maulana Muhammad Sultan was a student of Shah Muhammad Ismail;^(2)^ [(Tr.): footnote (2) is printed on p. 123] where he took this information from is not known, and the present writer hesitates to confirm it.
+Maulana Muhammad Sultan was a native[^p125-1] [(Tr.): footnote (1) is printed on p. 123] of Shahabad, Hardoi district, eastern U.P. He belonged to a Pathan family there, as the suffix Khan in his name shows. His year of birth has not been established. Of his education it is known in outline that he acquired the standard sciences from Maulana Abd al-Jabbar Khan (d. Muharram 1252 AH / April 1836 CE), a quite distinguished scholar of Shahjahanpur, and that he had completed his study of the standard sciences by the age of eighteen. Muhammad Khalid Saif Sahib has written that Maulana Muhammad Sultan was a student of Shah Muhammad Ismail;[^p125-2] [(Tr.): footnote (2) is printed on p. 123] where he took this information from is not known, and the present writer hesitates to confirm it.
 
 After his education Maulana Sultan entered government service and was *sarrishtadar* [head clerk] to the Collector at Aligarh; after some time he resigned. Dr Muhammad Ayyub Sahib Qadiri has written, on the authority of the history of Shahabad entitled *Nama-e Muzaffari* (vol. 2, p. 42):
 
-> "The Maulvi Sahib is a scholar and author, strictly observant of his duties. His house was in Mohalla Ahata (Shahabad). Abd al-Rahman Khan was his son. He performed the duties of his office in strict observance of the Shari'a, and kept entirely clear of unlawful wealth."^(3)^ [(Tr.): footnote (3) is printed on p. 123]
+> "The Maulvi Sahib is a scholar and author, strictly observant of his duties. His house was in Mohalla Ahata (Shahabad). Abd al-Rahman Khan was his son. He performed the duties of his office in strict observance of the Shari'a, and kept entirely clear of unlawful wealth."[^p125-3] [(Tr.): footnote (3) is printed on p. 123]
 
 [(Tr.): the following boxed side heading is printed here, beside text it does not concern. It belongs to the discussion of *Rashid al-Mu'minin* on pp. 127–128, where two empty heading frames are printed.]
 
@@ -2756,12 +2461,9 @@ After his education Maulana Sultan entered government service and was *sarrishta
 
 Maulana Muhammad Sultan compiled several books on the explanation and simplification of scholarly and religious questions and on the correction and inculcation of [Islamic] beliefs. The following books are known from the sources found so far:
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 127] Catalogue of the Matba'-e Munshi Nawal Kishor, p. 67 (1886 CE). In introducing *Nur al-Iman* it must be made clear that various persons have compiled several treatises under exactly this name, whose titles are entered in various catalogues and sources. Two such treatises are also in our collection of books. One is the work of Mir Hayat Ali (d. 1281 AH); it was printed, as part of the collection of his works, by the Matba'-e Karimi, Bombay, in 1316 AH ...... The second treatise of the same name was compiled by Mir Bahadur Ali, a student of Zauq; an edition of it was printed by the Matba'-e Ram Prakash, Delhi, and no year of printing is given on it.
+[^p125-1]: [(Tr.): belongs to marker (1) on p. 127] Catalogue of the Matba'-e Munshi Nawal Kishor, p. 67 (1886 CE). In introducing *Nur al-Iman* it must be made clear that various persons have compiled several treatises under exactly this name, whose titles are entered in various catalogues and sources. Two such treatises are also in our collection of books. One is the work of Mir Hayat Ali (d. 1281 AH); it was printed, as part of the collection of his works, by the Matba'-e Karimi, Bombay, in 1316 AH ...... The second treatise of the same name was compiled by Mir Bahadur Ali, a student of Zauq; an edition of it was printed by the Matba'-e Ram Prakash, Delhi, and no year of printing is given on it.
 
-(2) [(Tr.): belongs to marker (2) on p. 127] *Qamus al-Kutub* (citing the library of Sardar al-Hukama, Hyderabad, Deccan), p. 304, vol. 1 (Karachi: 1961 CE).
-:::
-
+[^p125-2]: [(Tr.): belongs to marker (2) on p. 127] *Qamus al-Kutub* (citing the library of Sardar al-Hukama, Hyderabad, Deccan), p. 304, vol. 1 (Karachi: 1961 CE).
 
 [p. 126]
 
@@ -2778,28 +2480,25 @@ Maulana Muhammad Sultan compiled several books on the explanation and simplifica
 
 ❁ 1. No manuscript or printed copy of the *Risala-e Fara'iz* is known. Professor Muhammad Ayyub Qadiri has written, on the authority of a manuscript of *Tuhfat al-Ajam* preserved in the Shirani Collection (Punjab University, Lahore, Pakistan):
 
-> "Maulana Muhammad Sultan had intended to write a treatise on *fara'iz* (inheritance), but it has not been established whether or not he was able to write it."^(1)^ [(Tr.): footnote (1) is printed on p. 124, as part of the note numbered "(1 to 4)"]
+> "Maulana Muhammad Sultan had intended to write a treatise on *fara'iz* (inheritance), but it has not been established whether or not he was able to write it."[^p126-1] [(Tr.): footnote (1) is printed on p. 124, as part of the note numbered "(1 to 4)"]
 
-❁ 2. *Shajara-e Afaghina* is mentioned by Muzaffar Husain Shahabadi in *Nama-e Muzaffari* (the history of Shahabad). The said author had seen this book.^(2)^ [(Tr.): footnote (2) is printed on p. 124, as part of the note numbered "(1 to 4)"]
+❁ 2. *Shajara-e Afaghina* is mentioned by Muzaffar Husain Shahabadi in *Nama-e Muzaffari* (the history of Shahabad). The said author had seen this book.[^p126-2] [(Tr.): footnote (2) is printed on p. 124, as part of the note numbered "(1 to 4)"]
 
-❁ 3. Janab Muhammad Ayyub Qadiri has also counted this title in his list of the Maulana's works;^(3)^ [(Tr.): footnote (3) is printed on p. 124, as part of the note numbered "(1 to 4)"] no details of it are known.
+❁ 3. Janab Muhammad Ayyub Qadiri has also counted this title in his list of the Maulana's works;[^p126-3] [(Tr.): footnote (3) is printed on p. 124, as part of the note numbered "(1 to 4)"] no details of it are known.
 
-❁ 4. *Qisas al-Anbiya wa Ahwal al-Asfiya*: Muzaffar Husain Shahabadi has mentioned this too, and has written that the book is incomplete at the end.^(4)^ [(Tr.): footnote (4) is printed on p. 124, as part of the note numbered "(1 to 4)"]
+❁ 4. *Qisas al-Anbiya wa Ahwal al-Asfiya*: Muzaffar Husain Shahabadi has mentioned this too, and has written that the book is incomplete at the end.[^p126-4] [(Tr.): footnote (4) is printed on p. 124, as part of the note numbered "(1 to 4)"]
 
-❁ 5. Urdu translation of *Sharh-e Aqa'id-e Nasafi*. Among the works and translations of his own that Maulana Muhammad Sultan mentions in the preface to *Tuhfat al-Ajam*, the Urdu translation of *Sharh-e Aqa'id* heads the list,^(5)^ [(Tr.): footnote (5) is printed on p. 124] which gives the impression that this book was the Maulana's ...
+❁ 5. Urdu translation of *Sharh-e Aqa'id-e Nasafi*. Among the works and translations of his own that Maulana Muhammad Sultan mentions in the preface to *Tuhfat al-Ajam*, the Urdu translation of *Sharh-e Aqa'id* heads the list,[^p126-5] [(Tr.): footnote (5) is printed on p. 124] which gives the impression that this book was the Maulana's ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 128] *Fihrist-e Makhtutat-e Urdu* [Catalogue of Urdu Manuscripts] (Raza Library, Rampur), compiled by Maulana Imtiyaz Ali Arshi, p. 65, vol. 1 (Rampur, 1967 CE).
-:::
-
+[^p126-1]: [(Tr.): belongs to marker (1) on p. 128] *Fihrist-e Makhtutat-e Urdu* [Catalogue of Urdu Manuscripts] (Raza Library, Rampur), compiled by Maulana Imtiyaz Ali Arshi, p. 65, vol. 1 (Rampur, 1967 CE).
 
 [p. 127]
 
 ... very first, and an important, scholarly effort. It may also be gauged that the translation of *Sharh-e Aqa'id* must have been accomplished roughly between 1245 and 1250 AH. This translation has been published at least once.
 
-❁ 6. *Nur al-Iman*. Maulana Muhammad Sultan also mentions this work (apparently a short treatise) in the preface to *Tuhfat al-Ajam*. It was compiled after the translation of *Sharh-e Aqa'id-e Nasafi* and before *Rashid al-Mu'minin*. An edition of it was printed in 1874 CE, and its title appears in the Matba'-e Munshi Nawal Kishor's catalogue for 1886 CE.^(1)^ [(Tr.): footnote (1) is printed on p. 125]
+❁ 6. *Nur al-Iman*. Maulana Muhammad Sultan also mentions this work (apparently a short treatise) in the preface to *Tuhfat al-Ajam*. It was compiled after the translation of *Sharh-e Aqa'id-e Nasafi* and before *Rashid al-Mu'minin*. An edition of it was printed in 1874 CE, and its title appears in the Matba'-e Munshi Nawal Kishor's catalogue for 1886 CE.[^p127-1] [(Tr.): footnote (1) is printed on p. 125]
 
-❁ 7. *Zinat al-Iman*. This too must be a short treatise, but we have not found a description of it. *Qamus al-Kutub* enters it as "compiled by Muhammad Sultan Khan".^(2)^ [(Tr.): footnote (2) is printed on p. 125]
+❁ 7. *Zinat al-Iman*. This too must be a short treatise, but we have not found a description of it. *Qamus al-Kutub* enters it as "compiled by Muhammad Sultan Khan".[^p127-2] [(Tr.): footnote (2) is printed on p. 125]
 
 ❁ 8. *Rashid al-Mu'minin* may be counted among the important works of Maulana Muhammad Sultan Khan. In his earlier work *Nur al-Iman* the Maulana had written, in summary form and without naming sources or reports, some accounts of the Resurrection and the Gathering. Doubts arose about some of its contents, and the Maulana was asked about their authority; he therefore thought it necessary to write a reliable and detailed book on the states of the Hereafter. "*Rashid al-Mu'minin*" is the realisation of this idea.
 
@@ -2811,14 +2510,11 @@ It is evident from Maulana Muhammad Sultan's statements cited above that this bo
 
 > "Let it not remain hidden that formerly this lowliest and most abject, weak and destitute [servant], the dust under the feet of the Muslims, the know-nothing Muhammad Rashid al-Din, gave in the treatise *Nur al-Iman*, in summary form and without proof or authority, some account of the Gathering ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 129] *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, p. 3 (second edition, Munshi Nawal Kishor, Lucknow, 1309 AH / 1892 CE).
-:::
-
+[^p127-1]: [(Tr.): belongs to marker (1) on p. 129] *Tuhfat al-Ajam*, translation of *Kanz al-Daqa'iq*, p. 3 (second edition, Munshi Nawal Kishor, Lucknow, 1309 AH / 1892 CE).
 
 [p. 128]
 
-> ... and some friends and sincere well-wishers, when reading or hearing [it], were unsure of the authority for this matter. I therefore wished to compile a separate treatise on this subject, with authority and proof. Praise be to Allah that in the year twelve hundred and twenty-four Hijri this treatise was compiled."^(1)^ [(Tr.): footnote (1) is printed on p. 126]
+> ... and some friends and sincere well-wishers, when reading or hearing [it], were unsure of the authority for this matter. I therefore wished to compile a separate treatise on this subject, with authority and proof. Praise be to Allah that in the year twelve hundred and twenty-four Hijri this treatise was compiled."[^p128-1] [(Tr.): footnote (1) is printed on p. 126]
 
 The copy from which this extract is quoted is preserved in the Raza Library, Rampur. Nothing is written on it about the scribe's name, the date of copying, or the exemplar it was copied from. It is nevertheless certain that both these pieces of information in this copy are entirely wrong and baseless. *Rashid al-Mu'minin* is not among the works of Maulana Rashid al-Din Khan, and it was not composed in 1224 AH either.
 
@@ -2832,10 +2528,7 @@ But this statement of the Maulana is not correct, and the oversight is due to th
 
 In the passage just quoted, Maulana Arshi relied only on the copy that was in Rampur, and, as can be gathered from his writing, the Maulana ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 130] *Urdu Nasr ke Irtiqa men Ulama ka Hissa*, p. 368 (Lahore: 1988 CE).
-:::
-
+[^p128-1]: [(Tr.): belongs to marker (1) on p. 130] *Urdu Nasr ke Irtiqa men Ulama ka Hissa*, p. 368 (Lahore: 1988 CE).
 
 [p. 129]
 
@@ -2847,7 +2540,7 @@ The preface of the Raza Library manuscript states explicitly:
 
 That is, the author wrote *Rashid al-Mu'minin* to clarify and verify certain topics of his earlier work, *Nur al-Iman*. To learn who compiled these two books, *Rashid al-Mu'minin* and *Nur al-Iman*, it is appropriate to turn to *Tuhfat al-Ajam*. At the beginning of *Tuhfat al-Ajam* Maulana Muhammad Sultan writes:
 
-> "This humble one translated the text of *Sharh-e Aqa'id-e Nasafi* into Hindi [i.e. Urdu]; after that he composed *Nur al-Iman*, a treatise on the importance of prayer, and *Rashid al-Mu'minin*, a treatise on the state of the Resurrection."^(1)^ [(Tr.): footnote (1) is printed on p. 127]
+> "This humble one translated the text of *Sharh-e Aqa'id-e Nasafi* into Hindi [i.e. Urdu]; after that he composed *Nur al-Iman*, a treatise on the importance of prayer, and *Rashid al-Mu'minin*, a treatise on the state of the Resurrection."[^p129-1] [(Tr.): footnote (1) is printed on p. 127]
 
 *Rashid al-Mu'minin* is thus an important link in Maulana Muhammad Sultan's series of works and translations, composed one after another. There is no reason to think this information of Maulana Muhammad Sultan's incorrect, or to attribute the book to Maulana Rashid al-Din Khan on the strength of the false information in the Rampur copy.
 
@@ -2869,14 +2562,11 @@ Having finished *Rashid al-Mu'minin*, Maulana Muhammad Sultan turned to translat
 
 Ayyub Qadiri Sahib has made a critical and evaluative survey of the prose of Maulana Muhammad Sultan and of the Muslim scholars of that period. He found Maulana Muhammad Sultan's prose distinguished from that of his contemporaries, and gave this opinion:
 
-> "Maulvi Muhammad Sultan has used very clean, neat and fluent language. There is neither rhyme-mongering nor verbal ornament. He has full command of forceful expression and of conveying his ideas. Nor is there an excess of Arabic and Persian words, nor does it read like a translation."^(1)^ [(Tr.): footnote (1) is printed on p. 128]
+> "Maulvi Muhammad Sultan has used very clean, neat and fluent language. There is neither rhyme-mongering nor verbal ornament. He has full command of forceful expression and of conveying his ideas. Nor is there an excess of Arabic and Persian words, nor does it read like a translation."[^p130-1] [(Tr.): footnote (1) is printed on p. 128]
 
 "*Tuhfat al-Ajam*" was printed at least twice by Maulana Muhammad Ahsan Nanautawi's Matba'-e Siddiqi, Bareilly, and by the Matba'-e Munshi Nawal ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 132] "Printed Works on Islamic Subjects from before 1857 CE in the Salar Jung Library", Janab Nasir al-Din Hashimi, monthly *Burhan*, Delhi, March 1960 CE, p. 552, vol. 44, no. 3.
-:::
-
+[^p130-1]: [(Tr.): belongs to marker (1) on p. 132] "Printed Works on Islamic Subjects from before 1857 CE in the Salar Jung Library", Janab Nasir al-Din Hashimi, monthly *Burhan*, Delhi, March 1960 CE, p. 552, vol. 44, no. 3.
 
 [p. 131]
 
@@ -2896,10 +2586,7 @@ Several authoritative old manuscript copies of "*Tuhfat al-Ajam*" are also avail
 
 > "After this it should be known that a learned and eminent man, observant of the Shari'a and pious, wrote another treatise, named *Taqwiyat al-Iman*, setting out the evil of shirk and bid'a, and in it only ...
 
-::: {.footnotes}
-(1) [(Tr.): belongs to marker (1) on p. 133] Photocopies of the first and last eight pages of the copy, and related information, were received through the kindness of Janab Dr Rahmat Ali Khan (former Director), Salar Jung Museum, for which I am most grateful.
-:::
-
+[^p131-1]: [(Tr.): belongs to marker (1) on p. 133] Photocopies of the first and last eight pages of the copy, and related information, were received through the kindness of Janab Dr Rahmat Ali Khan (former Director), Salar Jung Museum, for which I am most grateful.
 
 [p. 132]
 
@@ -2909,7 +2596,7 @@ Several authoritative old manuscript copies of "*Tuhfat al-Ajam*" are also avail
 
 When *Tazkir al-Ikhwan* was first published is not known to the present writer, but on the first edition this information of Janab Nasir al-Din Hashimi is not correct:
 
-> "'*Tazkir al-Ikhwan Taqwiyat al-Iman*': its author is Muhammad Sultan; it was printed in Calcutta in 1250 AH."^(1)^ [(Tr.): footnote (1) is printed on p. 130]
+> "'*Tazkir al-Ikhwan Taqwiyat al-Iman*': its author is Muhammad Sultan; it was printed in Calcutta in 1250 AH."[^p132-1] [(Tr.): footnote (1) is printed on p. 130]
 
 Hashimi Sahib mentions that this copy is in the Salar Jung collection (Hyderabad, Deccan), but here too he slipped: the Salar Jung [collection] has no copy of *Tazkir al-Ikhwan* printed in 1250 AH. Its oldest printed copy of *Tazkir al-Ikhwan* was printed in 1266 AH / 1850 CE, by the Matba'-e Karimi. A further description follows below.
 
@@ -2921,7 +2608,7 @@ The oldest edition of *Tazkir al-Ikhwan* (known to the present writer) is that o
 
 ### Printed in Calcutta, 1266 AH
 
-A few months after the Matba'-e Mirza'i edition of *Tazkir al-Ikhwan*, another copy was printed by the Matba'-e Karimi, Calcutta. It is printed in type, as was usual with the Calcutta presses, and runs to four hundred and ninety-six (496) small-format pages.^(1)^ [(Tr.): footnote (1) is printed on p. 131] This is the very copy that Janab Nasir al-Din Hashimi took to have been printed in 1250 AH. *Taqwiyat al-Iman* had also been printed by this press before *Tazkir al-Ikhwan*; it has already been described.
+A few months after the Matba'-e Mirza'i edition of *Tazkir al-Ikhwan*, another copy was printed by the Matba'-e Karimi, Calcutta. It is printed in type, as was usual with the Calcutta presses, and runs to four hundred and ninety-six (496) small-format pages.[^p133-1] [(Tr.): footnote (1) is printed on p. 131] This is the very copy that Janab Nasir al-Din Hashimi took to have been printed in 1250 AH. *Taqwiyat al-Iman* had also been printed by this press before *Tazkir al-Ikhwan*; it has already been described.
 
 ### Printed at the Matba'-e Siddiqi, Delhi, 1270 AH
 
@@ -3022,7 +2709,7 @@ was raised against it. But when Hazrat Shah Sahib died, some people made an unsu
 
 Six months after the death of Hazrat Shah Abd al-Aziz [Shawwal 1239 AH], [on 29 Rabi al-Thani 1240 AH / 21 December 1824 CE] the first voice was raised against Shah Ismail Shahid. One aspect of it is most important and deserves attention: it was organised by Nawab Amir Khan, a well-known Shi'i notable of Delhi. For it, Hazrat Shah Muhammad Ismail and his senior companion and fellow traveller, Maulana Shah Abd al-Hayy Budhanawi, were suddenly seized and surrounded in the Jami Masjid of Delhi, and, according to a plan settled beforehand, debate, discussion and question-and-answer were begun with these two gentlemen. This is not the place for the names of those who took part in that gathering or for the disputed discussion; God willing, it will come in its proper place in this book. But this assembly too, though it had been organised with such effort that more than twenty thousand people took part in it, turned out contrary to the aims of those who held it. Maulana Zayd Abu al-Hasan Faruqi has quoted from Shah Makhsus Allah [on the authority of a treatise attributed to him] that:
 
-> "Up to this assembly everyone was on our side; then, hearing their falsehood, the half-baked people gradually began to turn away."^(1)^
+> "Up to this assembly everyone was on our side; then, hearing their falsehood, the half-baked people gradually began to turn away."[^p152-1]
 
 That is, the holding of this assembly too turned out only to benefit Hazrat Shah Ismail and his call to tawhid, and here too it became one more demonstration of:
 
@@ -3033,10 +2720,7 @@ That is, the holding of this assembly too turned out only to benefit Hazrat Shah
 
 When a gathering and debate against Shah Shahid were organised in the Jami Masjid of Delhi, Maulana Fazl-e Haqq Khairabadi was present in Delhi at the time; yet he neither took part in that assembly, nor, with reference to the Shahid's movement, did any
 
-::: {.footnotes}
-(1) *Maulana Ismail Dihlawi aur Taqwiyat al-Iman*, p. 10 [Delhi: 1404 AH / 1984 CE]. The amusing thing about this piece of writing is that people, on hearing falsehood, began to turn away from the truth. Yet the rule is that it is a man's realising that his own way is wrong, and his certainty that his path is false, that usually leads him towards the truth; no one with any sense can turn away from the truth because of a falsehood.
-:::
-
+[^p152-1]: *Maulana Ismail Dihlawi aur Taqwiyat al-Iman*, p. 10 [Delhi: 1404 AH / 1984 CE]. The amusing thing about this piece of writing is that people, on hearing falsehood, began to turn away from the truth. Yet the rule is that it is a man's realising that his own way is wrong, and his certainty that his path is false, that usually leads him towards the truth; no one with any sense can turn away from the truth because of a falsehood.
 
 [PDF p. 153]
 
@@ -3080,7 +2764,7 @@ In that period, when Badayuni Sahib was running his movement to refute "Wahhabis
 
 ### (9) Until 1290 AH There Was No Disagreement: The Imam of the Two Eids and the Mufti of Bareilly City Was Maulana Muhammad Ahsan Nanautawi, and Also...
 
-This fact becomes clear as follows. At that time there was Maulana Muhammad Ahsan Nanautawi, a distinguished scholar of Nanauta, a first cousin of Hazrat Maulana Muhammad Qasim Nanautawi, and a graduate of Delhi College. In knowledge and practice, in thought and outlook alike, he was the helper and fellow traveller of his companions Hazrat Maulana Muhammad Qasim and Hazrat Maulana Rashid Ahmad Gangohi; a pupil of the family of Shah Wali Allah; one who held fast to the skirt of the movement of Sayyid Ahmad Shahid and of Shah Muhammad Ismail; a vigorous supporter of their aims, their struggle, and their call to reform and revolution; and he had a particular taste for publishing writings and books of this school. In 1852 CE^(1)^ [1268 AH] he was appointed professor of Arabic at Bareilly College. Owing to his high scholarly standing and, besides his teaching, his great ability and selfless service in preaching and guidance, exhortation and reform, and fiqh and fatwas, within a few years he became the authority and leader of the elite and the common people of Bareilly city alike. The people of the city relied on Maulana Ahsan's fatwas alone and regarded him as their authority for fatwas. Because of the Maulana's accomplishments he was also chosen as the imam of the two Eid prayers for the city of Bareilly; for more than ten years the Maulana discharged the imamate of the two Eids and the responsibility of mufti of the city, along with other services.
+This fact becomes clear as follows. At that time there was Maulana Muhammad Ahsan Nanautawi, a distinguished scholar of Nanauta, a first cousin of Hazrat Maulana Muhammad Qasim Nanautawi, and a graduate of Delhi College. In knowledge and practice, in thought and outlook alike, he was the helper and fellow traveller of his companions Hazrat Maulana Muhammad Qasim and Hazrat Maulana Rashid Ahmad Gangohi; a pupil of the family of Shah Wali Allah; one who held fast to the skirt of the movement of Sayyid Ahmad Shahid and of Shah Muhammad Ismail; a vigorous supporter of their aims, their struggle, and their call to reform and revolution; and he had a particular taste for publishing writings and books of this school. In 1852 CE[^p156-1] [1268 AH] he was appointed professor of Arabic at Bareilly College. Owing to his high scholarly standing and, besides his teaching, his great ability and selfless service in preaching and guidance, exhortation and reform, and fiqh and fatwas, within a few years he became the authority and leader of the elite and the common people of Bareilly city alike. The people of the city relied on Maulana Ahsan's fatwas alone and regarded him as their authority for fatwas. Because of the Maulana's accomplishments he was also chosen as the imam of the two Eid prayers for the city of Bareilly; for more than ten years the Maulana discharged the imamate of the two Eids and the responsibility of mufti of the city, along with other services.
 
 ### The Father of Fazil-e Barelwi, Maulana Ahmad Raza Khan, Maulvi Naqi Ali Khan, and the Scholars of Deoband
 
@@ -3088,10 +2772,7 @@ At that time the father of Fazil-e Barelwi, Maulvi Naqi Ali Khan Sahib, was livi
 
 There was no disagreement or dispute, no mention or talk of the business of Barelwism and Deobandism, nor any feeling or thought that those attached to the line of Sayyid Ahmad Shahid
 
-::: {.footnotes}
-(1) Dr Ayyub Qadiri has given the year of the Maulana's appointment at Bareilly as 1851 CE (p. 43, *Maulana Muhammad Ahsan Nanautawi* [Karachi: 1966 CE]), but this is not correct. The correct position is that the Maulana's appointment at Bareilly College took place after August 1852 CE [Shawwal 1268 AH]. See: *Maktubat-e [Ma]shahir ba-Nam-e Sprenger* [Letters of Notable Men to Sprenger], compiled by Dr Muhammad Ikram Chaghatai, quarterly *Urdu*, Karachi [1986–87 CE], p. 104.
-:::
-
+[^p156-1]: Dr Ayyub Qadiri has given the year of the Maulana's appointment at Bareilly as 1851 CE (p. 43, *Maulana Muhammad Ahsan Nanautawi* [Karachi: 1966 CE]), but this is not correct. The correct position is that the Maulana's appointment at Bareilly College took place after August 1852 CE [Shawwal 1268 AH]. See: *Maktubat-e [Ma]shahir ba-Nam-e Sprenger* [Letters of Notable Men to Sprenger], compiled by Dr Muhammad Ikram Chaghatai, quarterly *Urdu*, Karachi [1986–87 CE], p. 104.
 
 [PDF p. 157]
 
@@ -3133,17 +2814,14 @@ continued to give their assistance to Fazil-e Barelwi's refutation of the Wahhab
 
 The special, deep attachment of the Shi'a gentlemen to every effort of this kind, their warm reception of every individual doing this sort of work, and this unseemly practice of raising these movements and of fanning and inflaming dissension among Muslims, especially religious division, was certainly carried out deliberately, with far-reaching interests in view.
 
-These are the headings and discussions which, God Most High willing, with certain further details and related matters, will be included, together with reliable references and explicit citations of sources, when "*Taqwiyat al-Iman* and the Agitation Raised against Shah Muhammad Ismail Shahid, in the Mirror of History and Fact" is published in book form; that is, roughly a hundred more pages will be written. They will be of particular help in reaching a judgement as to on whom, and in what way, the responsibility lies for the dissension and disarray, the discord and division, in the community. And further, [whether] the solution to this division lies in adhering to and following the Noble Quran and the Sharia and Prophetic Sunna [upon its bearer be blessings and peace], or in accepting the word of every person who regards as unworthy of attention the noble saying, indeed the bequest, of the Messenger of Allah ﷺ: "ما انا علیه واصحابی" ["that on which I and my Companions are"]^(Tr.1)^ ............???
+These are the headings and discussions which, God Most High willing, with certain further details and related matters, will be included, together with reliable references and explicit citations of sources, when "*Taqwiyat al-Iman* and the Agitation Raised against Shah Muhammad Ismail Shahid, in the Mirror of History and Fact" is published in book form; that is, roughly a hundred more pages will be written. They will be of particular help in reaching a judgement as to on whom, and in what way, the responsibility lies for the dissension and disarray, the discord and division, in the community. And further, [whether] the solution to this division lies in adhering to and following the Noble Quran and the Sharia and Prophetic Sunna [upon its bearer be blessings and peace], or in accepting the word of every person who regards as unworthy of attention the noble saying, indeed the bequest, of the Messenger of Allah ﷺ: "ما انا علیه واصحابی" ["that on which I and my Companions are"][^p159-1] ............???
 
 > میر کیا سادہ ہیں بیمار ہوئے، جس کے سبب
 > اسی عطّار کے لونڈے سے، دوا لیتے ہیں
 > How simple Mir is! From the very druggist's boy
 > who made him ill, he goes to take his cure.
 
-::: {.footnotes}
-(Tr.1) Part of the hadith on the sects of the community, in which the saved group is described as "ما أنا عليه وأصحابي"; al-Tirmidhi, *Jami'*, no. 2641. The author gives no reference.
-:::
-
+[^p159-1]: (Tr.) Part of the hadith on the sects of the community, in which the saved group is described as "ما أنا عليه وأصحابي"; al-Tirmidhi, *Jami'*, no. 2641. The author gives no reference.
 
 [p. 1]
 
@@ -3246,14 +2924,11 @@ But Shah Muhammad Ismail, in the most unfavourable and severe circumstances and 
 
 > انا اغنی الشرکاء عن الشرك
 
-"I am, of all partners, the One most free of need of any partnership",^(Tr.1)^ and formed the courageous resolve to haul with powerful hands to the shore of its goal the ship that was about to sink in the tossing of the storm. He acted on this with such strength and majesty that those who until yesterday considered it the perfection of religion to remember and call upon others along with the blessed name of Allah Most High (exalted and hallowed be His majesty), and even to ask them for their wishes; and those who regarded some departed saints of Allah and holy men as the very objects of their worship and prostration; and those who believed that various unseen forces and powers had a hand in the governance of the natural order and were effective in their own right: all of these, through Shah Shahid's struggle, came onto the right path in such a way that afterwards even the angels must have envied the excellence and sincerity of their belief, their unadulterated bond and attachment to Allah Most High, and their state and conviction that the One Being, without partner, is beyond, utterly beyond, every kind of shirk.
+"I am, of all partners, the One most free of need of any partnership",[^p6-tr1] and formed the courageous resolve to haul with powerful hands to the shore of its goal the ship that was about to sink in the tossing of the storm. He acted on this with such strength and majesty that those who until yesterday considered it the perfection of religion to remember and call upon others along with the blessed name of Allah Most High (exalted and hallowed be His majesty), and even to ask them for their wishes; and those who regarded some departed saints of Allah and holy men as the very objects of their worship and prostration; and those who believed that various unseen forces and powers had a hand in the governance of the natural order and were effective in their own right: all of these, through Shah Shahid's struggle, came onto the right path in such a way that afterwards even the angels must have envied the excellence and sincerity of their belief, their unadulterated bond and attachment to Allah Most High, and their state and conviction that the One Being, without partner, is beyond, utterly beyond, every kind of shirk.
 
 This was Shah Muhammad Ismail's second important achievement in the reform of belief. Even today, despite the weakening of this movement and struggle on the part of those who claim his name, and despite the entry of certain faults into their own ideas and practice, its effects are so bright and prominent that hundreds of thousands of people are finding the straight path through it, and countless people unacquainted [with religion] are still today travelling the road of guidance by its means.
 
-::: {.footnotes}
-(Tr.1) Opening words of a hadith qudsi narrated by Abu Hurayra: Sahih Muslim, Kitab al-Zuhd wa al-Raqa'iq, no. 2985 ("أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ، مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي، تَرَكْتُهُ وَشِرْكَهُ": "... Whoever does a deed in which he associates another with Me, I abandon him and his association"); also Ibn Majah, no. 4202. The author gives no reference.
-:::
-
+[^p6-tr1]: (Tr.) Opening words of a hadith qudsi narrated by Abu Hurayra: Sahih Muslim, Kitab al-Zuhd wa al-Raqa'iq, no. 2985 ("أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ، مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي، تَرَكْتُهُ وَشِرْكَهُ": "... Whoever does a deed in which he associates another with Me, I abandon him and his association"); also Ibn Majah, no. 4202. The author gives no reference.
 
 [p. 7]
 
@@ -3331,28 +3006,23 @@ I have already discussed the dates of composition and the manuscript copies of *
 
 > مشفقی ومکرمی مولوی تفضّل علی صاحب خواہش تمیز، فیما بین السنۃ والبدعت مذکور، بہمرسید
 
-"My kind and honoured friend Maulvi Tafazzul Ali Sahib came to desire a distinguishing between Sunna and bid'a, as mentioned."^(1)^
+"My kind and honoured friend Maulvi Tafazzul Ali Sahib came to desire a distinguishing between Sunna and bid'a, as mentioned."[^p13-1]
 
-Maulana Tafazzul Ali was among the close friends and companions of Shah Muhammad Ismail and Maulana Abd al-Hayy Budhanawi. After the death of Hazrat Shah Abd al-Aziz, and some time before Shah Muhammad Ismail and Maulana Abd al-Hayy set out from Delhi on their journey of hijra and jihad, a few people and scholars who were aggrieved with Shah Ismail and the movement of Sayyid Ahmad Shahid held a debating session in the Jami Masjid of Delhi [29 Rabi al-Thani 1240 AH, 21 December 1824 CE] against Shah Abd al-Hayy and Shah Shahid. Maulana Tafazzul Ali is also named among the supporters and helpers of Shah Shahid and Maulana Abd al-Hayy on that occasion. Abd al-Hayy Dewi,^(Tr.1)^ who was with the group opposed to Shah Shahid in that gathering, in his account of the meeting has also mentioned "Maulvi Tafazzul Ali Sahib" among the important scholars and notables present. Since all these debates had, as it were, only just come to the fore at that time, and men of learning were eager to gain full knowledge of them and to investigate them, it was probably at that very time that Maulana Tafazzul Ali Sahib too requested this of Shah Muhammad Ismail, and in reply Shah Sahib composed *Izah al-Haqq al-Sarih*.
+Maulana Tafazzul Ali was among the close friends and companions of Shah Muhammad Ismail and Maulana Abd al-Hayy Budhanawi. After the death of Hazrat Shah Abd al-Aziz, and some time before Shah Muhammad Ismail and Maulana Abd al-Hayy set out from Delhi on their journey of hijra and jihad, a few people and scholars who were aggrieved with Shah Ismail and the movement of Sayyid Ahmad Shahid held a debating session in the Jami Masjid of Delhi [29 Rabi al-Thani 1240 AH, 21 December 1824 CE] against Shah Abd al-Hayy and Shah Shahid. Maulana Tafazzul Ali is also named among the supporters and helpers of Shah Shahid and Maulana Abd al-Hayy on that occasion. Abd al-Hayy Dewi,[^p13-tr1] who was with the group opposed to Shah Shahid in that gathering, in his account of the meeting has also mentioned "Maulvi Tafazzul Ali Sahib" among the important scholars and notables present. Since all these debates had, as it were, only just come to the fore at that time, and men of learning were eager to gain full knowledge of them and to investigate them, it was probably at that very time that Maulana Tafazzul Ali Sahib too requested this of Shah Muhammad Ismail, and in reply Shah Sahib composed *Izah al-Haqq al-Sarih*.
 
 (8) The date of composition of *Sirat-e Mustaqim* is stated clearly, in passing, in the book itself. Shah Sahib wrote:
 
 > حالِ ہندوستان را دریں جزو زمان کہ سنہ یک ہزار ودوصد سی وسوم [۱۲۳۳ھ] است
 
-"[...] the state of India at this point of time, which is the year one thousand two hundred and thirty-three [1233 AH]."^(2)^
+"[...] the state of India at this point of time, which is the year one thousand two hundred and thirty-three [1233 AH]."[^p13-2]
 
 The oldest known copy of *Sirat-e Mustaqim*, which was transcribed immediately after its composition, in the same year, is in our collection.
 
 (9) *Mansab-e Imamat* [setting aside Shah Sahib's sermons and letters] is his last work, which was probably compiled and completed in 1245–46 AH. That is all; and praise be to Allah, first and last.
 
-::: {.footnotes}
-(1) *Izah al-Haqq al-Sarih* [first printing, Matba'-e Afzal al-Matabi', under the supervision of Ilahi Bakhsh], with no statement of name or year of printing.
-
-(2) *Sirat-e Mustaqim*, Persian, p. 95 [Matba'-e Mujtaba'i, Delhi: 1322 AH].
-
-(Tr.1) So printed here ("عبدالحی دیوی"); on p. 9 above the same author of the opposing party's account is printed "عبداللہ دیوی". Both readings are clear in the print; one of them is evidently a misprint, and the source does not show which.
-:::
-
+[^p13-1]: *Izah al-Haqq al-Sarih* [first printing, Matba'-e Afzal al-Matabi', under the supervision of Ilahi Bakhsh], with no statement of name or year of printing.
+[^p13-2]: *Sirat-e Mustaqim*, Persian, p. 95 [Matba'-e Mujtaba'i, Delhi: 1322 AH].
+[^p13-tr1]: (Tr.) So printed here ("عبدالحی دیوی"); on p. 9 above the same author of the opposing party's account is printed "عبداللہ دیوی". Both readings are clear in the print; one of them is evidently a misprint, and the source does not show which.
 
 [p. 1]
 
@@ -3374,14 +3044,11 @@ and treasury of excellence and accomplishment at a glance, and to make a scholar
 
 The matter is not only one of surveys, reviews and information about their writings and scholarly work; the state of the biographies and authoritative accounts of these figures is even worse. There are barely a few of them for whom genuinely good accounts and worthwhile biographies exist. Most of the books written on the other great elders and scholars should be called either the authors' tributes of devotion or collections of events and stories, true and false, whose writers perhaps know neither the beginning nor the end.
 
-Among such fairly well-known biographies is, in particular, [probably the very first] biography of Hazrat Shah Muhammad Ismail Shahid, *Hayat-e Tayyiba*, by Mirza Hairat. Shah Muhammad Ismail was a great servant of the Indian Muslim community, a great scholar, a great reformer, a great author and a very great preacher of tawhid and the Sunna. It was a duty, indeed a religious and Shar'i responsibility, of the figures and scholars who had drunk their fill from Shah Sahib's table of learning and from his river of tawhid and adherence to the Shari'a and Sunna, that they should compile a true and clear biography of Hazrat Shah Sahib, seek out the detailed particulars of [his] way of Shari'a and Sunna, and present such an account of him as would be a model of practice and an example on the path for the community. But, as I have said, we have been negligent in all these matters to a criminal degree, and have without reason neglected even such biographical writing as we could easily have undertaken. Indeed the tragedy is that many people considered it a bad thing and even tried to discourage those who wished to step forward on this path. That is why, to this day, no regular, balanced biography of Shah Shahid has been written that could be called a fair assessment of his life and services.^(1)^
+Among such fairly well-known biographies is, in particular, [probably the very first] biography of Hazrat Shah Muhammad Ismail Shahid, *Hayat-e Tayyiba*, by Mirza Hairat. Shah Muhammad Ismail was a great servant of the Indian Muslim community, a great scholar, a great reformer, a great author and a very great preacher of tawhid and the Sunna. It was a duty, indeed a religious and Shar'i responsibility, of the figures and scholars who had drunk their fill from Shah Sahib's table of learning and from his river of tawhid and adherence to the Shari'a and Sunna, that they should compile a true and clear biography of Hazrat Shah Sahib, seek out the detailed particulars of [his] way of Shari'a and Sunna, and present such an account of him as would be a model of practice and an example on the path for the community. But, as I have said, we have been negligent in all these matters to a criminal degree, and have without reason neglected even such biographical writing as we could easily have undertaken. Indeed the tragedy is that many people considered it a bad thing and even tried to discourage those who wished to step forward on this path. That is why, to this day, no regular, balanced biography of Shah Shahid has been written that could be called a fair assessment of his life and services.[^p2-1]
 
 The first to take up the pen on Shah Shahid's biography was a person whom it is not right to rely on in scholarly matters: this was Mirza Hairat. His well-known work, *Hayat-e Tayyiba*, is called the biography of Shah Muhammad Ismail. When this book was printed, there happened what has often happened and will go on happening: when, despite a particular demand and need, no good, authoritative and reliable book exists on a subject, the first book published on that subject is itself taken to be authoritative and reliable. This is just what happened with *Hayat-e Tayyiba*
 
-::: {.footnotes}
-(1) I beg leave to submit here that everything written in Urdu concerning Shah Muhammad Ismail Shahid and his movement (excepting one or two books of which I have no knowledge) has, by the grace of Allah Most High, passed before my eyes, and a very considerable part of it is, by His grace, before me. Therefore this submission concerns not only *Hayat-e Tayyiba*: there are major oversights in other well-known works and books as well.
-:::
-
+[^p2-1]: I beg leave to submit here that everything written in Urdu concerning Shah Muhammad Ismail Shahid and his movement (excepting one or two books of which I have no knowledge) has, by the grace of Allah Most High, passed before my eyes, and a very considerable part of it is, by His grace, before me. Therefore this submission concerns not only *Hayat-e Tayyiba*: there are major oversights in other well-known works and books as well.
 
 [p. 3]
 
@@ -3389,16 +3056,13 @@ as well: it was printed and reached all our circles, although that book was not 
 
 The author of *Hayat-e Tayyiba*, Mirza Imrao Beg, who became famous as Mirza Hairat, was a resident of Delhi. The details of his early circumstances, family and so on are not known to me, but Mirza Hairat's family was one of the old families of Delhi. Mirza had not received much formal education, either traditional or modern, but in writing and speaking he had no equal. The well-known prose stylist of the subcontinent, Mulla Wahidi Sahib, mentioning Mirza Hairat, wrote:
 
-> "Mirza Hairat was a very sharp-witted man; he took no account of anyone. And there is no doubt that, had he studied properly and put his abilities to right use, there would have been no match for him in the whole of India."^(1)^
+> "Mirza Hairat was a very sharp-witted man; he took no account of anyone. And there is no doubt that, had he studied properly and put his abilities to right use, there would have been no match for him in the whole of India."[^p3-1]
 
 Mirza Hairat's abilities found wings when he began to publish his weekly newspaper, the *Curzon Gazette*, from Delhi. The *Curzon Gazette* began to be published in 1912 CE from Kalan Mahal, Delhi, and came to dominate the journalistic horizon of northern India, especially Delhi.
 
 The popular success and reception of the *Curzon Gazette* greatly encouraged Mirza Hairat. Along with the newspaper, he set up a large programme of printing and publishing books and of translation and authorship, and started a regular house of authorship, which within a short time had become a fairly large and well-known house of authorship and publication. Scores of books and compilations, and perhaps dozens upon dozens of translations, were printed by the Curzon Press, although most of these writings and translations [were the work of] those men of learning
 
-::: {.footnotes}
-(1) *Mere Zamane ki Dilli* [The Delhi of My Time], Mulla Wahidi, p. 188 (first edition, Karachi: 1956 CE).
-:::
-
+[^p3-1]: *Mere Zamane ki Dilli* [The Delhi of My Time], Mulla Wahidi, p. 188 (first edition, Karachi: 1956 CE).
 
 [p. 4]
 
@@ -3408,7 +3072,7 @@ This series of writings and translations extended from books of history, biograp
 
 The most important of the translations published under Mirza Hairat's name are those of the Noble Quran and of *Sahih al-Bukhari*. The translation of the Noble Quran in particular has been a subject of debate from several angles. Its printing began in 1325 AH [1906 CE] and was completed in 1326 AH [1907 CE]. In terms of printing it came in several kinds: a very large size, a medium one, and a small one [*hama'il*, pocket size].
 
-The finest and highest-quality copy was the one printed in a fairly large size on seven hundred and sixty-eight pages. Its calligraphy is in a good bold hand, with eleven lines to each page; the translation is below the text of the Noble Quran. At the very beginning a few pages also have marginal notes, which later stop entirely. [The calligraphy of] this copy was done by Munshi Abd al-Ghani, son of Munshi Mumtaz Ali Nuzhat Raqam [founder and owner of the Matba'-e Mujtaba'i, Delhi, Meerut etc.], one of the very great calligraphers of India of that period.^(1)^ On the title page the year of printing is given in these words:
+The finest and highest-quality copy was the one printed in a fairly large size on seven hundred and sixty-eight pages. Its calligraphy is in a good bold hand, with eleven lines to each page; the translation is below the text of the Noble Quran. At the very beginning a few pages also have marginal notes, which later stop entirely. [The calligraphy of] this copy was done by Munshi Abd al-Ghani, son of Munshi Mumtaz Ali Nuzhat Raqam [founder and owner of the Matba'-e Mujtaba'i, Delhi, Meerut etc.], one of the very great calligraphers of India of that period.[^p4-1] On the title page the year of printing is given in these words:
 
 > فی سنته ست وعشرین وثلث مائة بعد الالف
 
@@ -3416,14 +3080,10 @@ The finest and highest-quality copy was the one printed in a fairly large size o
 
 After this the publisher is stated: "Printed at the Curzon Press under the supervision of the said translator."
 
-Maulvi Abd al-Haqq [Baba-e Urdu, "Father of Urdu"] wrote in *Qamus al-Kutub* that in this translation Maulvi Abd al-Rahim Dihlawi was Mirza Hairat's assistant [?].^(2)^ Several later biographers have also reproduced this information, but no clarification has been found as to which Maulana Abd al-Rahim this was; at that time there were several scholars named Abd al-Rahim in Delhi.
+Maulvi Abd al-Haqq [Baba-e Urdu, "Father of Urdu"] wrote in *Qamus al-Kutub* that in this translation Maulvi Abd al-Rahim Dihlawi was Mirza Hairat's assistant [?].[^p4-2] Several later biographers have also reproduced this information, but no clarification has been found as to which Maulana Abd al-Rahim this was; at that time there were several scholars named Abd al-Rahim in Delhi.
 
-::: {.footnotes}
-(1) Mulla Wahidi Sahib has also mentioned Munshi Abd al-Ghani: *Mere Zamane ki Dilli*, p. 131.
-
-(2) *Qamus al-Kutub*, p. [no number given], vol. 2 (Karachi: 1974–75 CE).
-:::
-
+[^p4-1]: Mulla Wahidi Sahib has also mentioned Munshi Abd al-Ghani: *Mere Zamane ki Dilli*, p. 131.
+[^p4-2]: *Qamus al-Kutub*, p. [no number given], vol. 2 (Karachi: 1974–75 CE).
 
 [p. 5]
 
@@ -3435,18 +3095,14 @@ That is, it can be said that Mirza Hairat wrote this translation of the Noble Qu
 
 Although Mirza Hairat printed this translation in several sizes, just like Deputy Nazir Ahmad Sahib's translation, probably precisely in order to compete with it, the translation attributed to Mirza Hairat was not published more than two or three times, and it met with no reception at all in either learned or popular circles. On certain oversights in this translation Hazrat Maulana Ashraf Ali Thanawi wrote a very useful treatise entitled *Islah-e Tarjama-e Dihlawiyya* [Correction of the Dihlawi Translation], which was published at that very time and is now practically lost.
 
-It is commonly said that the renowned scholar and author Maulana Abd al-Shakur Sahib Faruqi, of Kakori and Lucknow [editor of *al-Najm* etc.], had a large share in the translation attributed to Mirza Hairat. But the Maulana's grandson and biographer, Maulana Dr Abd al-Hayy Faruqi Sahib, has forcefully denied this;^(1)^ this report should therefore be called baseless.
+It is commonly said that the renowned scholar and author Maulana Abd al-Shakur Sahib Faruqi, of Kakori and Lucknow [editor of *al-Najm* etc.], had a large share in the translation attributed to Mirza Hairat. But the Maulana's grandson and biographer, Maulana Dr Abd al-Hayy Faruqi Sahib, has forcefully denied this;[^p5-1] this report should therefore be called baseless.
 
-An English translation of the Quran Majid in three volumes, under Mirza Hairat's name, also began to be printed by the I.M.H. Press, Delhi {I,M,H-PREES} in 1916 CE [in 1334 AH].^(2)^ Abd Allah Minhas Sahib, author of a well-known article in Urdu on English translations of the Quran Majid, gave the year of printing of this translation as 1919 CE; but the first printing of its first volume bears the printed date 1916 CE. It can therefore be said that the printing of this translation began in 1916 CE, and the printing of the last volume was completed in 1919 CE.
+An English translation of the Quran Majid in three volumes, under Mirza Hairat's name, also began to be printed by the I.M.H. Press, Delhi {I,M,H-PREES} in 1916 CE [in 1334 AH].[^p5-2] Abd Allah Minhas Sahib, author of a well-known article in Urdu on English translations of the Quran Majid, gave the year of printing of this translation as 1919 CE; but the first printing of its first volume bears the printed date 1916 CE. It can therefore be said that the printing of this translation began in 1916 CE, and the printing of the last volume was completed in 1919 CE.
 
 The title page of the first volume states that this translation was made by a group of scholars, and that Mirza Hairat arranged and completed it. It says:
 
-::: {.footnotes}
-(1) See: *Imam-e Ahl-e Sunnat, Maulana Abd al-Shakur Faruqi Lakhnawi, Hayat o Khidmat* ...... p. 123. p. 566 [first edition, Lucknow 2000 CE].
-
-(2) A copy of the first volume is in the Shibli Library, Dar al-Ulum Nadwat al-Ulama, Lucknow; the present writer has seen it. With the help of the librarian, Maulana Qazi Harun Sahib Nadwi Faruqi, who has always been a patron of learning, photocopies of its opening and closing pages were also obtained. I am grateful for this kindness and favour. May Allah Most High reward him. Thank you!
-:::
-
+[^p5-1]: See: *Imam-e Ahl-e Sunnat, Maulana Abd al-Shakur Faruqi Lakhnawi, Hayat o Khidmat* ...... p. 123. p. 566 [first edition, Lucknow 2000 CE].
+[^p5-2]: A copy of the first volume is in the Shibli Library, Dar al-Ulum Nadwat al-Ulama, Lucknow; the present writer has seen it. With the help of the librarian, Maulana Qazi Harun Sahib Nadwi Faruqi, who has always been a patron of learning, photocopies of its opening and closing pages were also obtained. I am grateful for this kindness and favour. May Allah Most High reward him. Thank you!
 
 [p. 6]
 
@@ -3471,20 +3127,17 @@ The title page of the first volume states that this translation was made by a gr
 
 Abd Allah Minhas has also made this comment on the translation:
 
-> "This translation is in fluent English and for the most part follows traditional views."^(1)^
+> "This translation is in fluent English and for the most part follows traditional views."[^p6-1]
 
 Among the important scholarly works published under Mirza Hairat's name is also an English translation of *Bukhari Sharif*.
 
-::: {.footnotes}
-(1) "Qur'an-e Karim ke Tarajim Mashriqi aur Maghribi Zabanon men" [Translations of the Noble Quran in Eastern and Western Languages], included in the *Quran-e Karim* special issue, [p.] 251, of the monthly *Nizam*, Kanpur [March–April 1966 CE]; also the *Quran-e Majid* special issue of the monthly *Khatun-e Pakistan*, p. 284, vol. 1 [Karachi: 1384 AH].
-:::
-
+[^p6-1]: "Qur'an-e Karim ke Tarajim Mashriqi aur Maghribi Zabanon men" [Translations of the Noble Quran in Eastern and Western Languages], included in the *Quran-e Karim* special issue, [p.] 251, of the monthly *Nizam*, Kanpur [March–April 1966 CE]; also the *Quran-e Majid* special issue of the monthly *Khatun-e Pakistan*, p. 284, vol. 1 [Karachi: 1384 AH].
 
 [p. 7]
 
 Maulana Abd al-Salam Mubarakpuri, introducing it in *Sirat al-Bukhari*, wrote:
 
-> "*Sahih Bukhari*, translated by Mirza Hairat (may he be kept safe). The translation brings out the meaning very well, and here and there [difficulties] have also been resolved in brackets [parentheses], and for further clarity marginal notes and annotations have also been written. Its index, [in] large [format], 144 [consisting of one hundred and forty-four large pages], has been printed separately from the translation and text."^(1)^
+> "*Sahih Bukhari*, translated by Mirza Hairat (may he be kept safe). The translation brings out the meaning very well, and here and there [difficulties] have also been resolved in brackets [parentheses], and for further clarity marginal notes and annotations have also been written. Its index, [in] large [format], 144 [consisting of one hundred and forty-four large pages], has been printed separately from the translation and text."[^p7-1]
 
 Besides these books and translations, Mirza Hairat had a fairly wide series of writings and translations, including a voluminous book on the life of the Messenger ﷺ, *Siyar al-Rasul*, which was printed by the Curzon Press in 1325 AH [1906 CE]. One book is on the caliphate of the two Shaykhs [Abu Bakr and Umar] (Allah be pleased with them both); it too was printed by the same press in 1901 CE. Several other books, small and large, were also printed on historical subjects and personalities: for example *Tuzuk-e Amiri* [on the life of Abd al-Rahman Khan, ruler of Kabul], translated by Mirza Hairat, printed in 1904 CE, which runs to four hundred and thirty pages; *Hayat-e Hamidiyya* [on the life of Sultan Abd al-Hamid], a detailed book in three volumes, published between 1899 CE and 1902 CE. He also compiled [books on] the lives of Jahangir and Nur Jahan and others, and minor works and translations on the history of the philosophers were also published.
 
@@ -3492,10 +3145,7 @@ One controversial work in this series of writings is *Shahadat-e Husain* (Allah 
 
 > "Mirza Hairat is that same worthy who had denied the martyrdom of our master Hazrat Imam Husain (Allah be pleased with him), and had even written a voluminous book on that denial. The marvel was that in the very period when he was writing the book denying the martyrdom, he was, every Friday, giving speeches on the martyrdom, and such speeches
 
-::: {.footnotes}
-(1) *Sirat al-Bukhari*, p. 76 [first edition, Matba'-e Ahmadi, Patna: no date]. See also: *Sirat al-Bukhari*, edited (tahqiq) by Dr Abd al-Alim Abd al-Azim Bastawi, p. 294 [Nashriyat, Lahore: 209 CE].
-:::
-
+[^p7-1]: *Sirat al-Bukhari*, p. 76 [first edition, Matba'-e Ahmadi, Patna: no date]. See also: *Sirat al-Bukhari*, edited (tahqiq) by Dr Abd al-Alim Abd al-Azim Bastawi, p. 294 [Nashriyat, Lahore: 209 CE].
 
 [p. 8]
 
@@ -3503,7 +3153,7 @@ One controversial work in this series of writings is *Shahadat-e Husain* (Allah 
 
 That is, when he sat at home with pen in hand, he would write refuting the event of Hazrat Husain's martyrdom; and when he went out and found the atmosphere opposed to this view of his, he would make the importance and details of the martyrdom of Husain (Allah be pleased with him) the subject of his talk. These speeches of Mirza Hairat were no ordinary speeches; they were delivered in such style that the streets would be blocked. Mulla Wahidi Sahib has also recorded an eyewitness account of this; see:
 
-> "In the period when [Mirza Hairat] was writing the denial of the martyrdom and speaking on the martyrdom, the office [of the *Curzon Gazette*] was in the Shish Mahal, opposite the northern gate of the Jami Masjid, near Paiwalan.^(Tr.1)^ The Shish Mahal is a magnificent building; the whole building and its courtyard would be packed with listeners, and crowds would stand outside on the street in the hope that some faint sound might reach their ears. There were no microphones [loudspeakers] at that time, otherwise the roads might perhaps have been blocked."
+> "In the period when [Mirza Hairat] was writing the denial of the martyrdom and speaking on the martyrdom, the office [of the *Curzon Gazette*] was in the Shish Mahal, opposite the northern gate of the Jami Masjid, near Paiwalan.[^p8-tr1] The Shish Mahal is a magnificent building; the whole building and its courtyard would be packed with listeners, and crowds would stand outside on the street in the hope that some faint sound might reach their ears. There were no microphones [loudspeakers] at that time, otherwise the roads might perhaps have been blocked."
 
 **Mulla Wahidi also says:**
 
@@ -3513,10 +3163,7 @@ He has also written that Mirza Hairat was famous for his oratory too, and was wi
 
 Mirza Hairat ran a campaign against almost every one of the well-known leaders of his time, tried to dishonour and discredit each of them, and shot the arrows of lies and slander at each of them. He opened a front against so acknowledged and dignified a leader as Hakim Ajmal Khan, and for a long time published articles against Hakim Sahib and his supporters. Allama Shibli Nomani
 
-::: {.footnotes}
-(Tr.1) The print reads "پالوں کے پاس". It is taken as Paiwalan (پائے والان), the bazaar opposite the northern gate of the Jami Masjid. The same passage, quoted in full on p. 13, prints "پائے والوں".
-:::
-
+[^p8-tr1]: (Tr.) The print reads "پالوں کے پاس". It is taken as Paiwalan (پائے والان), the bazaar opposite the northern gate of the Jami Masjid. The same passage, quoted in full on p. 13, prints "پائے والوں".
 
 [p. 9]
 
@@ -3524,49 +3171,41 @@ he took to task, and Khwaja Hasan Nizami he disgraced. Those people suffered no 
 
 What a tragedy it is that the man who paid no regard to such eminent figures, indeed figures who were the pride of the community, as Hakim Ajmal Khan and Allama Shibli Nomani, and who was himself of such ability and standing that discerning people thought there was perhaps no match for him in the whole country, fell so low in the eyes of his contemporaries and biographers, because of his biting temperament and his objectionable, indeed reprehensible, taste for lying and fabrication, that today it is difficult even to find mention of his name or to trace an account of his life. Meanwhile those great figures whose honour he spared no effort to tarnish still have their names and achievements shining as brightly as ever, and they can be seen glittering in the community's history of that age.
 
-In any case, Mirza Hairat spent his life amid these very tumults, and after reaching a great age he died on [4 May 1928 CE, 13 Dhu al-Qa'da 1346 AH]. Some writers have recorded other dates for Mirza's death, but they are not correct.^(1)^
+In any case, Mirza Hairat spent his life amid these very tumults, and after reaching a great age he died on [4 May 1928 CE, 13 Dhu al-Qa'da 1346 AH]. Some writers have recorded other dates for Mirza's death, but they are not correct.[^p9-1]
 
 The real purpose of this piece was to present some observations and information concerning Mirza Hairat's work *Hayat-e Tayyiba* [the biography of Hazrat Shah Muhammad Ismail Shahid]. Since this is a comparatively detailed discussion, it seemed appropriate to take it up at the end.
 
-The biography of Hazrat Shah Muhammad Ismail is the work of Mirza Hairat. The author of *Hayat al-Nazir* has written that Mirza Hairat was at a loss to find a suitable name for it, and that Deputy Nazir Ahmad Sahib suggested the name *Hayat-e Tayyiba* for it.^(2)^
+The biography of Hazrat Shah Muhammad Ismail is the work of Mirza Hairat. The author of *Hayat al-Nazir* has written that Mirza Hairat was at a loss to find a suitable name for it, and that Deputy Nazir Ahmad Sahib suggested the name *Hayat-e Tayyiba* for it.[^p9-2]
 
-
+[^p9-1]: For example, Dr Abd al-Alim Abd al-Azim Bastawi Sahib, the editor of *Sirat al-Bukhari* [Hazrat Imam Bukhari (Allah have mercy on him)] by Maulana Abd al-Salam Mubarakpuri, while introducing Mirza Hairat's English translation of *Sahih al-Bukhari*, has given Mirza's year of death as 1899 CE: *Sirat al-Bukhari*, p. 294 [Nashriyat, Lahore: 2009 CE], which is undoubtedly wrong.
 Most of Mirza's books and translations came into being after that date, and, more significantly, Mirza's important newspaper, the *Curzon Gazette*, began publication from Delhi in February 1912 CE. See: *Tarikh-e Sahafat-e Urdu*, Imdad Sabri, p. 497, vol. 3 [Delhi: 1963 CE].
 It is also known that the *Curzon Gazette* ran for about twenty years, and that the Curzon Press continued working even after that. Dr Abd al-Alim Sahib's information is therefore not correct. Some others have also recorded other years, but these too do not appear to be correct.
 
-::: {.footnotes}
-(1) For example, Dr Abd al-Alim Abd al-Azim Bastawi Sahib, the editor of *Sirat al-Bukhari* [Hazrat Imam Bukhari (Allah have mercy on him)] by Maulana Abd al-Salam Mubarakpuri, while introducing Mirza Hairat's English translation of *Sahih al-Bukhari*, has given Mirza's year of death as 1899 CE: *Sirat al-Bukhari*, p. 294 [Nashriyat, Lahore: 2009 CE], which is undoubtedly wrong.
-
-(2) *Hayat al-Nazir*, Iftikhar Alam, appendix, p. 594 [first edition, Delhi: n.d.].
-:::
-
+[^p9-2]: *Hayat al-Nazir*, Iftikhar Alam, appendix, p. 594 [first edition, Delhi: n.d.].
 
 [p. 10]
 
-*Hayat-e Tayyiba* was first printed by the Matba-e Faruqi, Delhi, in 1324 AH, in two separate parts bound together, in a small format of about three hundred pages.^(1)^ Some time later another edition was printed. A comparatively fine and clean edition was printed under the supervision of Ata Allah Sahib, son of Maulana Sana Allah Amritsari, in Ramadan al-Mubarak 1351 AH / January 1933 CE, at the Sanai Barqi Press, office of the newspaper *Ahl-e Hadith*, Amritsar. This printing runs to three hundred and fifteen (315) pages. After the Amritsar printing the popularity of *Hayat-e Tayyiba* grew considerably, and after 1947 CE several publishers in Lahore, Karachi and elsewhere brought it out. Another printing before me is that of the Islami Academy, Lahore, of May 1984 CE. Its preface states:
+*Hayat-e Tayyiba* was first printed by the Matba-e Faruqi, Delhi, in 1324 AH, in two separate parts bound together, in a small format of about three hundred pages.[^p10-1] Some time later another edition was printed. A comparatively fine and clean edition was printed under the supervision of Ata Allah Sahib, son of Maulana Sana Allah Amritsari, in Ramadan al-Mubarak 1351 AH / January 1933 CE, at the Sanai Barqi Press, office of the newspaper *Ahl-e Hadith*, Amritsar. This printing runs to three hundred and fifteen (315) pages. After the Amritsar printing the popularity of *Hayat-e Tayyiba* grew considerably, and after 1947 CE several publishers in Lahore, Karachi and elsewhere brought it out. Another printing before me is that of the Islami Academy, Lahore, of May 1984 CE. Its preface states:
 
-"Maulana Abd al-Aziz Sahib Nizami had himself purchased the rights to its manuscript from Janab Mirza Hayat [sic: Hairat] Dihlawi,^(Tr.1)^ and after publishing two editions he sold them to us."^(2)^
+"Maulana Abd al-Aziz Sahib Nizami had himself purchased the rights to its manuscript from Janab Mirza Hayat [sic: Hairat] Dihlawi,[^p10-tr1] and after publishing two editions he sold them to us."[^p10-2]
 
 Yet despite its several printings, one aspect of this work deserves attention: until 1947 CE, *Hayat-e Tayyiba* was not counted at all among reliable books, and especially not among reference works. Hardly any scholar or writer drew on it as a source in his own works and writings. But for the last ten or fifteen years [ever since we have grown used to looking at and reading every source book from a particular sectarian, partisan point of view, ignoring its weight and importance, its evidence and research] the practice of drawing on it and citing it has been increasing. Yet in the eyes of distinguished scholars and researchers it never enjoyed any esteem or standing: they neither cited it nor considered it worthy of attention. It is true that a number of historians, eminent and celebrated scholars, and biographers mentioned the unsupported information of *Hayat-e Tayyiba* in passing wherever occasion arose, and also refuted and criticised it.
 
 A number of such reviews and critiques by scholars of Mirza Hairat's writings, especially *Hayat-e Tayyiba*, are known; a few of them are presented here. It will be fitting to begin with the opinion of Maulana Abu al-Kalam Azad, who among the discerning men of his age was probably the best acquainted with Shah Muhammad Ismail (Allah have mercy on him), had a deep knowledge of the manuscripts and sources relating to Shah Shahid (Allah have mercy on him), and was also among those who had seen and known Mirza Hairat well. Ajmal Khan has written: When Hazrat Maulana saw this book, he said:
 
-::: {.footnotes}
-(1) Maulvi Abd al-Haqq has mentioned this first printing in *Qamus al-Kutub*, vol. 2 (Karachi: 1974–75 CE). A copy of this printing, lacking its title page, was in Maulana Abu al-Kalam Azad's personal book collection [Azad Bhavan, New Delhi]. The present writer has seen it.
+[^p10-1]: Maulvi Abd al-Haqq has mentioned this first printing in *Qamus al-Kutub*, vol. 2 (Karachi: 1974–75 CE). A copy of this printing, lacking its title page, was in Maulana Abu al-Kalam Azad's personal book collection [Azad Bhavan, New Delhi]. The present writer has seen it.
 
-(2) Publisher's note, *Hayat-e Tayyiba* [Islami Academy, Lahore: 1984 CE].
+[^p10-2]: Publisher's note, *Hayat-e Tayyiba* [Islami Academy, Lahore: 1984 CE].
 
-(Tr.1) The quoted publisher's note prints "مرزا حیات دہلوی" (Mirza Hayat Dihlawi). This is evidently a misprint for "مرزا حیرت" (Mirza Hairat), the author of *Hayat-e Tayyiba*, and the passage has been read in that sense.
-:::
-
+[^p10-tr1]: (Tr.) The quoted publisher's note prints "مرزا حیات دہلوی" (Mirza Hayat Dihlawi). This is evidently a misprint for "مرزا حیرت" (Mirza Hairat), the author of *Hayat-e Tayyiba*, and the passage has been read in that sense.
 
 [p. 11]
 
-"It contains fictitious stories, and the books it cites are fictitious too; they never came into existence."^(1)^
+"It contains fictitious stories, and the books it cites are fictitious too; they never came into existence."[^p11-1]
 
 Hakim Mahmud Sahib Barakati has also recorded, on the authority of Khwaja Hasan Nizami, the impression of Allama Shibli Nomani. Khwaja Hasan Nizami writes:
 
-"He [Mirza Hairat] is notorious for inserting fictitious passages, fictitious anecdotes and fictitious references into historical books, and even Shams al-Ulama Allama Shibli Nomani used to be astonished at his daring in telling lies and his brazenness in writing them."^(2)^
+"He [Mirza Hairat] is notorious for inserting fictitious passages, fictitious anecdotes and fictitious references into historical books, and even Shams al-Ulama Allama Shibli Nomani used to be astonished at his daring in telling lies and his brazenness in writing them."[^p11-2]
 
 The renowned author and translator Janab Ghulam Rasul Mehr, the eminent historian of the movement of Sayyid Ahmad Shahid, has in several places in his book criticised Mirza Hairat's lapses, his false statements and his fabrications. In one place he writes:
 
@@ -3577,42 +3216,36 @@ After this Mehr Sahib says:
 
 "Perhaps Mirza Sahib's view was that embellishment would make events more effective. But an event that needs embellishment in order to make an impression is not even worthy
 
-::: {.footnotes}
-(1) This passage, which also bears Ajmal Khan Sahib's signature, is written on a sheet attached to the binding of Maulana Azad's own copy of the first printing of *Hayat-e Tayyiba*. This copy is in Maulana Azad's library, Azad Bhavan, New Delhi.
+[^p11-1]: This passage, which also bears Ajmal Khan Sahib's signature, is written on a sheet attached to the binding of Maulana Azad's own copy of the first printing of *Hayat-e Tayyiba*. This copy is in Maulana Azad's library, Azad Bhavan, New Delhi.
 
-(2) *Maulana Fazl-e Haqq Khairabadi aur San Sattawan* [Maulana Fazl-e Haqq Khairabadi and [18]57], Hakim Mahmud Ahmad Barakati, p. 118 [Karachi: 1975 CE], citing *Ghadar ke Akhbar*, Khwaja Hasan Nizami, p. 6, printed Delhi: 1923 CE. But in the later printings of *Ghadar ke Akhbar* that the present writer has found, this passage is not present. Nur
-:::
-
+[^p11-2]: *Maulana Fazl-e Haqq Khairabadi aur San Sattawan* [Maulana Fazl-e Haqq Khairabadi and [18]57], Hakim Mahmud Ahmad Barakati, p. 118 [Karachi: 1975 CE], citing *Ghadar ke Akhbar*, Khwaja Hasan Nizami, p. 6, printed Delhi: 1923 CE. But in the later printings of *Ghadar ke Akhbar* that the present writer has found, this passage is not present. Nur
 
 [p. 12]
 
 to find a place in the records of history and biography.
-In any case, this book is entirely unreliable, and comments on its various incidents will be found throughout my book."^(1)^
+In any case, this book is entirely unreliable, and comments on its various incidents will be found throughout my book."[^p12-1]
 
 In his account of Shah Ismail, Mehr Sahib has written:
 
 "Likewise, in my view, the detailed accounts of the Shah Sahib's sermons and of his tour of the Punjab printed in *Hayat-e Tayyiba* are entirely baseless."
-"A tour of the Punjab is certainly not improbable, but no proof of it is found, and some of the details given are certainly^(Tr.2)^ open to question."^(2)^
+"A tour of the Punjab is certainly not improbable, but no proof of it is found, and some of the details given are certainly[^p12-tr2] open to question."[^p12-2]
 
 See also the opinion and comment of Ayub Qadiri Sahib, a well-known historian and biographer of the recent period:
 
 "I have looked at the book *Hayat-e Tayyiba* [the biography of Shah Ismail Shahid] and seen that reference and note of Mirza Hairat. In this connection I submit that I have never come across the *Terah Sadi* tract, nor, apart from this reference, have I seen this tract anywhere else or any reference to it. Moreover, Mirza has named its compiler as Sayyid Ahmad Rampuri and its author as Amir Ahmad.
 I am unacquainted with both these persons, nor have I come across any reference anywhere to the effect that the late Allama Shibli tried to answer this tract. *Tazkira-e Kamilan-e Rampur* is before me: there is no such person in it, whether Sayyid Ahmad or Amir Ahmad, who could be the compiler or author of the *Terah Sadi* tract. I have also looked at *Hayat-e Shibli*, and there too, in the account of Allama Shibli, there is no mention that he attempted to write an answer to the *Terah Sadi* tract. My opinion is that these are all Mirza Hairat's mental inventions. In *Hayat-e Tayyiba* Mirza Hairat has also cited a few other books, for example *Siyar-e Dihli*, *Tazkira-e Mashahir-e Dihli* and *Tawarikh-e Ulama-e Dihli*. In my view these books too have no actual existence."
 
-::: {.footnotes}
-(1) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 22, vol. 1 [Lahore: n.d., probably 1258 AH^(Tr.1)^]; second edition, p. 45 [Deoband: 2008 CE].
+[^p12-1]: *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 22, vol. 1 [Lahore: n.d., probably 1258 AH[^p12-tr1]]; second edition, p. 45 [Deoband: 2008 CE].
 
-(Tr.1) "۱۲۵۸ھ" is clearly printed, but 1258 AH (1842 CE) is impossible for a book by Ghulam Rasul Mehr (1895–1971). It is presumably a misprint for 1358 AH (1939–40 CE); the date is given here as printed.
+[^p12-tr1]: (Tr.) "۱۲۵۸ھ" is clearly printed, but 1258 AH (1842 CE) is impossible for a book by Ghulam Rasul Mehr (1895–1971). It is presumably a misprint for 1358 AH (1939–40 CE); the date is given here as printed.
 
-(Tr.2) The print reads "بے یقینی طور پر" ("uncertainly"), which contradicts the sense of the sentence. It has been taken as a misprint for "یقینی طور پر" ("certainly").
+[^p12-tr2]: (Tr.) The print reads "بے یقینی طور پر" ("uncertainly"), which contradicts the sense of the sentence. It has been taken as a misprint for "یقینی طور پر" ("certainly").
 
-(2) *Jama'at-e Mujahidin*, Ghulam Rasul Mehr, p. [blank in the original] (Shaikh Ghulam Ali and Sons, Lahore: n.d.); also as included in *Tahrik-e Sayyid Ahmad Shahid*, p. 159, vol. 3 [Deoband: 2008].
-:::
-
+[^p12-2]: *Jama'at-e Mujahidin*, Ghulam Rasul Mehr, p. [blank in the original] (Shaikh Ghulam Ali and Sons, Lahore: n.d.); also as included in *Tahrik-e Sayyid Ahmad Shahid*, p. 159, vol. 3 [Deoband: 2008].
 
 [p. 13]
 
-"In any case, this book of Mirza's is very weak as regards historical sources. Likewise *Amir al-Riwayat* too is, in my view, an unreliable source; in it too mostly untrustworthy reports have been collected."^(1)^
+"In any case, this book of Mirza's is very weak as regards historical sources. Likewise *Amir al-Riwayat* too is, in my view, an unreliable source; in it too mostly untrustworthy reports have been collected."[^p13-1]
 
 Some parts of Mulla Wahidi Sahib's writing about Mirza Hairat have already appeared above. Finally, Mulla Wahidi's complete piece is presented here, in the hope that it will be of particular help in knowing and understanding Mirza Hairat. Mulla Wahidi was of the same profession as Mirza Hairat: a journalist of the first rank, a stylist and an author, a resident of Delhi, and one who knew Hairat very well and had taken his measure. Mulla Wahidi's writing on this subject should therefore be regarded as decisive. Mulla Wahidi writes:
 
@@ -3620,25 +3253,19 @@ Mirza Hairat had opened a front against Hakim Ajmal Khan and his party. Mirza Ha
 
 Mirza Hairat is the very gentleman who had denied the martyrdom of our master Hazrat Imam Husain (peace be upon him), and had written a voluminous book on that denial. The remarkable thing was that at the very time he was composing the book denying the martyrdom, he was giving speeches on the martyrdom every Friday, and such speeches that his listeners would weep until they were choked with sobs.
 
-In the end Mirza Hairat's office had moved right near me, to Kalan Mahal. At the time when he was writing the denial of the martyrdom and speaking on the martyrdom, his office was opposite the northern gate of the Jami Masjid, in the Shish Mahal in Paiwalan.^(Tr.1)^ The Shish Mahal is a magnificent house; the whole house and its courtyard would be packed with listeners, and crowds would stand outside on the street in the hope that some sound might reach their ears. There were no microphones (loudspeakers) in those days, otherwise perhaps the roads would have been blocked.
+In the end Mirza Hairat's office had moved right near me, to Kalan Mahal. At the time when he was writing the denial of the martyrdom and speaking on the martyrdom, his office was opposite the northern gate of the Jami Masjid, in the Shish Mahal in Paiwalan.[^p13-tr1] The Shish Mahal is a magnificent house; the whole house and its courtyard would be packed with listeners, and crowds would stand outside on the street in the hope that some sound might reach their ears. There were no microphones (loudspeakers) in those days, otherwise perhaps the roads would have been blocked.
 
-::: {.footnotes}
-(Tr.1) "پائے والوں" is taken as Paiwalan, the bazaar opposite the northern gate of the Jami Masjid, Delhi. The same passage of Mulla Wahidi, quoted on p. 8, prints "پالوں کے پاس", which is also rendered "Paiwalan" there.
+[^p13-tr1]: (Tr.) "پائے والوں" is taken as Paiwalan, the bazaar opposite the northern gate of the Jami Masjid, Delhi. The same passage of Mulla Wahidi, quoted on p. 8, prints "پالوں کے پاس", which is also rendered "Paiwalan" there.
 
-(1) *Baghi Hindustan* [translation of *al-Thawra al-Hindiyya* of Maulana Fazl-e Haqq Khairabadi], Abd al-Shahid Khan Sherwani, introduction, p. 11 [Lahore: 1398 AH / 1978 CE].
-:::
-
+[^p13-1]: *Baghi Hindustan* [translation of *al-Thawra al-Hindiyya* of Maulana Fazl-e Haqq Khairabadi], Abd al-Shahid Khan Sherwani, introduction, p. 11 [Lahore: 1398 AH / 1978 CE].
 
 [p. 14]
 
 Mirza Hairat wrote just as he spoke. Although he had received no formal education, either of the modern kind or of the traditional kind, he had nevertheless translated the Holy Quran and pitted it against the translation of Maulvi Nazir Ahmad, and he claimed to compose poetry in Persian. Everyone, high and low, was overawed merely by the sight of him: Allah Most High had granted him extraordinary manly good looks. An amusing anecdote comes to mind which Sir Abd al-Qadir once told, from the time when Mirza Hairat was at his height and Shaikh Abd al-Qadir was editor of *Makhzan*.
 
-The annual session of the All India Muhammadan Educational Conference was being held somewhere in the Madras region. Shaikh Abd al-Qadir and his friends, Mir Ghulam Bhik Nairang, Mr Abd al-Aziz Falak Paima, Shaikh Khushi Muhammad, Governor of Kashmir, and others, set out from Lahore to take part in the session. All except Mir Nairang were in English dress. As they neared Madras, three or four Muslims of the Seth type came and sat in their compartment, and, as the custom is, began talking with Shaikh Abd al-Qadir and his friends. They asked, "Where are you going?" They told them. They asked, "Where are you coming from?" They said, "From Lahore." No sooner was the name of Lahore spoken than the Seth gentlemen stood up and began kissing their hands. These men were astonished that their hands were being kissed, and asked, "Brothers, what is the matter? Why are you embarrassing us so?" They said, "Because you are coming from Lahore." They asked, "And what if we are coming from Lahore?" They said, "Lahore is near Delhi, and in Delhi there lives such a great man as Mirza Hairat."^(1)^
+The annual session of the All India Muhammadan Educational Conference was being held somewhere in the Madras region. Shaikh Abd al-Qadir and his friends, Mir Ghulam Bhik Nairang, Mr Abd al-Aziz Falak Paima, Shaikh Khushi Muhammad, Governor of Kashmir, and others, set out from Lahore to take part in the session. All except Mir Nairang were in English dress. As they neared Madras, three or four Muslims of the Seth type came and sat in their compartment, and, as the custom is, began talking with Shaikh Abd al-Qadir and his friends. They asked, "Where are you going?" They told them. They asked, "Where are you coming from?" They said, "From Lahore." No sooner was the name of Lahore spoken than the Seth gentlemen stood up and began kissing their hands. These men were astonished that their hands were being kissed, and asked, "Brothers, what is the matter? Why are you embarrassing us so?" They said, "Because you are coming from Lahore." They asked, "And what if we are coming from Lahore?" They said, "Lahore is near Delhi, and in Delhi there lives such a great man as Mirza Hairat."[^p14-1]
 
-::: {.footnotes}
-(1) *Mere Zamane ki Dilli*, pp. 186–190, by Mulla Wahidi.
-:::
-
+[^p14-1]: *Mere Zamane ki Dilli*, pp. 186–190, by Mulla Wahidi.
 
 [p. 1]
 
@@ -3689,13 +3316,13 @@ Several other distinguished scholars and writers also expressed their pleasure a
 [p. 4]
 
 [Boxed text, continued:]
-The conclusions he has drawn leave, to all appearances, no room for disagreement."^(1)^
+The conclusions he has drawn leave, to all appearances, no room for disagreement."[^p4-1]
 
 This same piece or article of Faruqi Sahib is also included in the Persian version of *Makatib-e Hazrat Shah Wali Allah*, where the same thing is said. Faruqi Sahib's words have been translated there as follows:
 
 > ’’تجزیۂ این خواب مولوی نور الحسن راشد کاندھلوی، در تحریر خود تحت عنوان: تعبیری خواب حضرت شاہ ولی اللہ دہلوی رحمۃ اللہ، سید احمد شہید‘‘ نوشتہ کہ در ماہ نامہ الفرقان، از لکھنؤ شمارہ، فوریہ ۱۹۹۰ء میلادی، چاپ شدہ است، نتائج ایشاں برآمدہ کردند، از اختلاف آنہا بہ ظاہر گنجائش نیست۔
 
-"Maulvi Nur al-Hasan Rashid Kandhlawi has written an analysis of this dream in his piece entitled 'The Interpretation of a Dream of Hazrat Shah Wali Allah Dihlawi (Allah have mercy on him): Sayyid Ahmad Shahid', which was printed in the monthly *al-Furqan*, Lucknow, February 1990 CE issue. He has drawn conclusions from which, to all appearances, there is no room for disagreement."^(2)^
+"Maulvi Nur al-Hasan Rashid Kandhlawi has written an analysis of this dream in his piece entitled 'The Interpretation of a Dream of Hazrat Shah Wali Allah Dihlawi (Allah have mercy on him): Sayyid Ahmad Shahid', which was printed in the monthly *al-Furqan*, Lucknow, February 1990 CE issue. He has drawn conclusions from which, to all appearances, there is no room for disagreement."[^p4-2]
 
 It is clear from the letter quoted above and the extracts cited that the present writer's submissions were thought worthy of attention, and that distinguished people of learning and accomplishment encouraged the humble writer by expressing their complete agreement with the contents and aims of this article.
 
@@ -3705,7 +3332,7 @@ It is hoped that at this time, when certain clarifications are coming to light c
 
 > جہانے را دگر گوں کرد، یک مرد خدا گاہے
 >
-> One God-aware man transformed a whole world^(Tr.1)^
+> One God-aware man transformed a whole world[^p4-tr1]
 
 has in practice become sluggish and withered. And it is a matter of regret that those people who ought to have raised its powerful voice in every circumstance, and who ought at all times and in every case to have regarded the call to Allah and His Messenger, raising the banner of tawhid, and the summons to follow the Quran and the Shari'a as their official duty and the first, most important and most necessary task of their lives, are all sitting silent. With heartfelt grief and sorrow it may be said:
 
@@ -3713,14 +3340,11 @@ has in practice become sluggish and withered. And it is a matter of regret that 
 >
 > An apostasy, and no Abu Bakr to face it!
 
-::: {.footnotes}
-(Tr.1) The hemistich is printed "یک مرد خدا گاہے", read here as "خدا آگاہے" ("God-aware"). The line is usually quoted from Iqbal as "جہانے را دگرگوں کرد یک مرد خود آگاہے", "one self-aware man transformed a world".
+[^p4-tr1]: (Tr.) The hemistich is printed "یک مرد خدا گاہے", read here as "خدا آگاہے" ("God-aware"). The line is usually quoted from Iqbal as "جہانے را دگرگوں کرد یک مرد خود آگاہے", "one self-aware man transformed a world".
 
-(1) See: *Nadir Maktubat-e Hazrat Shah Wali Allah*, p. 128, vol. 1 (Delhi/Phulat 1419 AH, 1998 CE).
+[^p4-1]: See: *Nadir Maktubat-e Hazrat Shah Wali Allah*, p. 128, vol. 1 (Delhi/Phulat 1419 AH, 1998 CE).
 
-(2) *Makatib-e Hazrat Shah Wali Allah* [Persian, Arabic], annotations, p. 515 [Rampur 1425 AH / 2004 CE].
-:::
-
+[^p4-2]: *Makatib-e Hazrat Shah Wali Allah* [Persian, Arabic], annotations, p. 515 [Rampur 1425 AH / 2004 CE].
 
 [p. 5]
 
@@ -3735,14 +3359,11 @@ Dust be in my mouth for saying it, but it seems that those who grieved for the c
 
 [ornament]
 
-The godly scholars who know Allah have been called the heirs of the prophets (peace be upon them): "العلماء ورثة الانبياء" ["The scholars are the heirs of the prophets"].^(Tr.1)^ And just as the work of the great and illustrious prophets (peace be upon them) has countless kinds and branching divisions and forms, so too, through the effect of deputising for them and of their grace, the work and services of many noble scholars show great diversity, comprehensiveness and breadth. And just as the helpers and noble followers of many of the noble prophets (peace be upon them) strove to complete their legacy, so too, many times, those attached to great and illustrious scholars and leading figures of the community, their students and devoted followers, have been concerned to complete their unfinished projects. This has been a continuous chain. In the religious, scholarly, mystical, spiritual, reformist and educational history of the Indian Subcontinent too, it has happened again and again that the heirs and adherents of great scholars, imams of religion, hadith scholars, noble shaikhs and reformers carried their work forward with effort and struggle, and continued their journey steadily, with great resolve and courage, along the path laid down by their predecessors.
+The godly scholars who know Allah have been called the heirs of the prophets (peace be upon them): "العلماء ورثة الانبياء" ["The scholars are the heirs of the prophets"].[^p5-tr1] And just as the work of the great and illustrious prophets (peace be upon them) has countless kinds and branching divisions and forms, so too, through the effect of deputising for them and of their grace, the work and services of many noble scholars show great diversity, comprehensiveness and breadth. And just as the helpers and noble followers of many of the noble prophets (peace be upon them) strove to complete their legacy, so too, many times, those attached to great and illustrious scholars and leading figures of the community, their students and devoted followers, have been concerned to complete their unfinished projects. This has been a continuous chain. In the religious, scholarly, mystical, spiritual, reformist and educational history of the Indian Subcontinent too, it has happened again and again that the heirs and adherents of great scholars, imams of religion, hadith scholars, noble shaikhs and reformers carried their work forward with effort and struggle, and continued their journey steadily, with great resolve and courage, along the path laid down by their predecessors.
 
 Among such figures of the community, the choicest of their age and without peer, one great name is that of Hazrat Shah Wali Allah (Allah have mercy on him). The range of Hazrat Shah Sahib's teachings and writings, thought and action encompassed almost every aspect of religion and contained within it most of the needs and demands of the future. Hazrat Shah Sahib himself carried out several very great tasks within this range and brought them to completion, and through them a great highway of action came into being for the later community and the generations to come. There are also some tasks which, although Hazrat Shah Sahib began them,
 
-::: {.footnotes}
-(Tr.1) Part of a hadith narrated from Abu al-Darda (Allah be pleased with him): Abu Dawud, *Sunan*, Kitab al-Ilm, no. 3641; al-Tirmidhi, *Jami*, Abwab al-Ilm, no. 2682; Ibn Majah, *Sunan*, Muqaddima, no. 223. The wording there is "إن العلماء ورثة الأنبياء" (Ibn Majah: "إن العلماء هم ورثة الأنبياء"). The author gives no reference.
-:::
-
+[^p5-tr1]: (Tr.) Part of a hadith narrated from Abu al-Darda (Allah be pleased with him): Abu Dawud, *Sunan*, Kitab al-Ilm, no. 3641; al-Tirmidhi, *Jami*, Abwab al-Ilm, no. 2682; Ibn Majah, *Sunan*, Muqaddima, no. 223. The wording there is "إن العلماء ورثة الأنبياء" (Ibn Majah: "إن العلماء هم ورثة الأنبياء"). The author gives no reference.
 
 [p. 6]
 
@@ -3775,44 +3396,38 @@ Kashmiri, in *al-Qawl al-Jali*. Khwaja Muhammad Amin used to say that Hazrat Sha
 > دریں اثناء جوانے را بعمر شانزدہ سالہ حاضر ساختند، واز آں جناب ارشاد می شود بجانب ما، کہ ایں جوان را لباس خرقہ می باید نمود، برحسب ارشاد، ردائے خود را بالائے آں جوان پوشانیدیم، از آں جناب نیز لباس خرقہ بروئے ظاہر میگردد۔ وآں جوان معلوم نشد کہ کیست؟ مصرع:
 > تا دوست کرا خواہد میلش بکہ باشد!
 
-^(1)^
+[^p8-1]
 
 [The author's Urdu translation follows; its English is given below and continues on p. 9.]
 
-Translation: On 16 Jumada al-Akhira, a Thursday,^(2)^^(Tr.1)^ I saw in a dream that it was as though I were sitting in a mosque, that mosque being the Jami Masjid of Delhi or the mosque of Akbarabadi Begum. Suddenly people
+Translation: On 16 Jumada al-Akhira, a Thursday,[^p8-2][^p8-tr1] I saw in a dream that it was as though I were sitting in a mosque, that mosque being the Jami Masjid of Delhi or the mosque of Akbarabadi Begum. Suddenly people
 
-::: {.footnotes}
-(1) *Al-Qawl al-Jali*, Persian (facsimile of the copy preserved in the Khanqah-e Kazimiyya, Kakori, copied 1229 AH), pp. 222–223 (Delhi: 1410 AH, 1989 CE).
+[^p8-1]: *Al-Qawl al-Jali*, Persian (facsimile of the copy preserved in the Khanqah-e Kazimiyya, Kakori, copied 1229 AH), pp. 222–223 (Delhi: 1410 AH, 1989 CE).
 
-(2) Unfortunately *al-Qawl al-Jali* does not give the year of this dream and vision.
+[^p8-2]: Unfortunately *al-Qawl al-Jali* does not give the year of this dream and vision.
 
-(Tr.1) The Persian has "شب پنجشنبہ", i.e. the night before Thursday (Wednesday night), whereas the author's Urdu translation has "روز پنجشنبہ", "on Thursday". The Persian also has "we are in a mosque" (در مسجدے ہستیم) without "sitting", and leaves open which mosque it was ("be it the Jami mosque or the mosque of Begum Akbarabadi"); the Urdu adds "of Delhi".
-:::
-
+[^p8-tr1]: (Tr.) The Persian has "شب پنجشنبہ", i.e. the night before Thursday (Wednesday night), whereas the author's Urdu translation has "روز پنجشنبہ", "on Thursday". The Persian also has "we are in a mosque" (در مسجدے ہستیم) without "sitting", and leaves open which mosque it was ("be it the Jami mosque or the mosque of Begum Akbarabadi"); the Urdu adds "of Delhi".
 
 [p. 9]
 
 began saying that the noble form of the Master of the Universe ﷺ would appear in this place. Hearing this, a crowd of eager people is standing in rows, longing for his heart-illuminating appearance, and I too, longing to behold that perfect beauty, am turned towards the direction that had been pointed out.
 What do I see but that, in a mirror, the noble form of the Prophet ﷺ began to appear little by little, until it was fully visible. Then it came out of the mirror and became manifest outside it.
-We submitted that the favour and attention of the Prophet ﷺ might accompany us, and that high resolve might be granted us in spreading and promoting the science of hadith. He said, "It will be!"^(Tr.1)^ Then we submitted that the spreading of this science might be by our hands, and also by the hands of our children and brothers. He said: "So it shall be."^(Tr.2)^
-Then that noble form withdrew from sight, and we had just set off towards the mosque for prayer when a voice came saying that his noble form would appear again. We turned once more in that direction and saw that this time too that form began to shine forth in the mirror, until the whole form became visible.^(Tr.3)^
-Meanwhile a youth of sixteen was brought forward, and from His Eminence came an indication to us: "Clothe this youth in the khirqa [the Sufi robe of investiture]." In accordance with his command I put my own cloak over this youth, and from the Prophet ﷺ too a khirqa was bestowed on him (the youth). It could not be learned who that youth was.^(1)^
-Who is it the Friend desires; towards whom will His favour turn!^(2)^
+We submitted that the favour and attention of the Prophet ﷺ might accompany us, and that high resolve might be granted us in spreading and promoting the science of hadith. He said, "It will be!"[^p9-tr1] Then we submitted that the spreading of this science might be by our hands, and also by the hands of our children and brothers. He said: "So it shall be."[^p9-tr2]
+Then that noble form withdrew from sight, and we had just set off towards the mosque for prayer when a voice came saying that his noble form would appear again. We turned once more in that direction and saw that this time too that form began to shine forth in the mirror, until the whole form became visible.[^p9-tr3]
+Meanwhile a youth of sixteen was brought forward, and from His Eminence came an indication to us: "Clothe this youth in the khirqa [the Sufi robe of investiture]." In accordance with his command I put my own cloak over this youth, and from the Prophet ﷺ too a khirqa was bestowed on him (the youth). It could not be learned who that youth was.[^p9-1]
+Who is it the Friend desires; towards whom will His favour turn![^p9-2]
 
 This important dream has several distinct parts, which are also imperceptibly linked to one another. Some detail is necessary in order to know the interpretation of the dream and to confirm and investigate the relevant parts. If one analyses it, it will be seen that the dream consists of the following parts:
 
-::: {.footnotes}
-(1) Urdu translation, *Qawl-e Jali, Athar al-Wali*, by Maulvi Taqi Anwar Sahib Alawi Kakorawi, p. 288 (Kakori: 1988 CE).
+[^p9-1]: Urdu translation, *Qawl-e Jali, Athar al-Wali*, by Maulvi Taqi Anwar Sahib Alawi Kakorawi, p. 288 (Kakori: 1988 CE).
 
-(2) There is probably some scribal error in this hemistich, but the scribe of the copy of *al-Qawl al-Jali* under consideration and the learned translator have reproduced it in this form. Despite this scribal error, however, it is full of meaning, and that is why the present writer has attempted to translate it.
+[^p9-2]: There is probably some scribal error in this hemistich, but the scribe of the copy of *al-Qawl al-Jali* under consideration and the learned translator have reproduced it in this form. Despite this scribal error, however, it is full of meaning, and that is why the present writer has attempted to translate it.
 
-(Tr.1) The Persian (p. 8) reads: "with entreaty and a plea for help we requested of him: for the spreading of the science of hadith strong and lofty himma [spiritual resolve and attention] is needed. He said: It will be." The Persian does not say whose himma is meant (most naturally the Prophet's spiritual attention); the author's Urdu divides it into the Prophet's "favour and attention" accompanying "us" and "high resolve" being granted to "us".
+[^p9-tr1]: (Tr.) The Persian (p. 8) reads: "with entreaty and a plea for help we requested of him: for the spreading of the science of hadith strong and lofty himma [spiritual resolve and attention] is needed. He said: It will be." The Persian does not say whose himma is meant (most naturally the Prophet's spiritual attention); the author's Urdu divides it into the Prophet's "favour and attention" accompanying "us" and "high resolve" being granted to "us".
 
-(Tr.2) The Urdu leaves out the end of this second request in the Persian: "in this matter too help is needed; may you accept [it]!" (دریں باب نیز مددے درکار است، قبول فرمایند!). In the next sentence, "for prayer" is the Urdu's addition; the Persian says only "we set off towards the mosque".
+[^p9-tr2]: (Tr.) The Urdu leaves out the end of this second request in the Persian: "in this matter too help is needed; may you accept [it]!" (دریں باب نیز مددے درکار است، قبول فرمایند!). In the next sentence, "for prayer" is the Urdu's addition; the Persian says only "we set off towards the mosque".
 
-(Tr.3) The Persian says that this time the same form began to shine forth within the mirror, "until the whole form was seen in that same mirror" (تا آنکہ تمام صورت در ہماں آئینہ مشہود گشت): unlike the first appearance, it did not come out of the mirror. The Urdu has "this time too" and leaves out "in that same mirror".
-:::
-
+[^p9-tr3]: (Tr.) The Persian says that this time the same form began to shine forth within the mirror, "until the whole form was seen in that same mirror" (تا آنکہ تمام صورت در ہماں آئینہ مشہود گشت): unlike the first appearance, it did not come out of the mirror. The Urdu has "this time too" and leaves out "in that same mirror".
 
 [p. 10]
 
@@ -3865,18 +3480,13 @@ At the time when Sayyid Ahmad Sahib, having left the company and service of Nawa
 > ’’کہ اے عبدالعزیز! ایں عصا را بستاں و بر در مسجد بنشیں، خلائق برائے زیارت می آیند، حال ہر کس پیش ما عرض دار، ہر کہ را اجازت بخشم، بگذار!‘‘
 > جناب امام المحدثین بموجب فرمودہ حضرت سید المرسلین صلی اللہ علیہ وسلم، عصا گرفتہ بر در مسجد نشستند، وخلائق موفور ومتکاثر کہ از ہر طرف ہجوم آوردہ استیذان می طلبند، وامام المحدثین بخدمت سید الانبیاء رفتند۔ حال ہر کس معروض میدارند، وبموجب حکم شریف گروہے را میگذارند، وگروہے را باز می دارند
 
-^(1)^
+[^p12-1]
 
 [The author's Urdu translation of this passage follows on p. 13, where its English is given.]
 
-
+[^p12-1]: *Makhzan-e Ahmadi* [Persian], p. 34, first edition (Mufid-e Am, Agra: 1299 AH).
 See also: *Sayyid Ahmad Shahid* by Janab Ghulam Rasul Mehr, vol. 1, p. 113; the same book under the title *Tahrik-e Sayyid Ahmad Shahid*, p. 167, vol. 1 [Deoband: 2008 CE];
 and *Sirat-e Sayyid Ahmad Shahid*, Hazrat Maulana Sayyid Abu al-Hasan Ali Nadwi, may his shadow long remain, p. 142, vol. 1 (Lucknow: 1397).
-
-::: {.footnotes}
-(1) *Makhzan-e Ahmadi* [Persian], p. 34, first edition (Mufid-e Am, Agra: 1299 AH).
-:::
-
 
 [p. 13]
 
@@ -3888,26 +3498,23 @@ After seeing this dream, early in the morning the Shah Sahib went to Hazrat Shah
 
 > ارادت حضرت سید المرسلین علیہ الصلوۃ والتسلیم بخلائق، از وقت وفات سید حسن، رسول نما کہ مدت یک صد وپنجاہ سال گذشتہ، موقوف ومسدود است، اینک ایں حال غریبہ از دست شما یا یکے از مریدان شما ظاہر ومنتشر خواہد شد۔
 
-[The author's Urdu rendering, which begins here and continues on p. 14:] The favour and kindness (the special grace) of Hazrat the Messenger of Allah ﷺ^(Tr.1)^ which, since the death of Hazrat Sayyid Hasan
+[The author's Urdu rendering, which begins here and continues on p. 14:] The favour and kindness (the special grace) of Hazrat the Messenger of Allah ﷺ[^p13-tr1] which, since the death of Hazrat Sayyid Hasan
 
-::: {.footnotes}
-(Tr.1) The Persian has "ارادت حضرت سید المرسلین ... بخلائق", "the *irada* of the Master of the Messengers towards people", i.e. his directly taking people as disciples (the Sufi relation of *irada*, discipleship), not favour in general. The Persian then says this "has been suspended and closed" (موقوف ومسدود است) and that "this rare state" (ایں حال غریبہ) will now appear and spread; the author's Urdu (p. 14) has "restricted and (almost) closed" and "it". The Urdu thus softens both the technical term and the claim.
-:::
-
+[^p13-tr1]: (Tr.) The Persian has "ارادت حضرت سید المرسلین ... بخلائق", "the *irada* of the Master of the Messengers towards people", i.e. his directly taking people as disciples (the Sufi relation of *irada*, discipleship), not favour in general. The Persian then says this "has been suspended and closed" (موقوف ومسدود است) and that "this rare state" (ایں حال غریبہ) will now appear and spread; the author's Urdu (p. 14) has "restricted and (almost) closed" and "it". The Urdu thus softens both the technical term and the claim.
 
 [p. 14]
 
-Rasul-numa, about one hundred and fifty years ago,^(1)^ had been restricted and (almost) closed, will now become manifest and general through you or through one of your disciples."
+Rasul-numa, about one hundred and fifty years ago,[^p14-1] had been restricted and (almost) closed, will now become manifest and general through you or through one of your disciples."
 
 > حضرت امام المحدثین فرمودند کہ من ہمیں تعبیر گفتہ ام، اما برائے اطمینان خود استشہاد از جناب شریف، کہ پے بدیں مطلب ومقصد لطیف بردہ اند میخواہم
 
-^(2)^
+[^p14-2]
 
-Hazrat Shah Sahib said: "I too have understood this same interpretation, but for my own reassurance I wish to learn it from you, who are a master of this field and perfect in this art."^(Tr.1)^
+Hazrat Shah Sahib said: "I too have understood this same interpretation, but for my own reassurance I wish to learn it from you, who are a master of this field and perfect in this art."[^p14-tr1]
 
 A few days after this event the Sayyid came to Delhi and, in accordance with the Shah Sahib's command and instruction, took up residence in the Akbarabadi mosque and began his work of teaching and spiritual guidance. In the words of Janab Ghulam Rasul Mehr:
 
-"The Shah Sahib became certain that the chain of guidance whose launching had been foretold in the dream would, God willing, be set going through the Sayyid himself."^(3)^
+"The Shah Sahib became certain that the chain of guidance whose launching had been foretold in the dream would, God willing, be set going through the Sayyid himself."[^p14-3]
 
 Accordingly, Shah Abd al-Aziz advised his relatives and associates to turn to the Sayyid and benefit from him, and in his gatherings he repeatedly spoke of the Sayyid in the highest terms. Several of the Shah Sahib's students and associates have recorded various sayings and remarks (malfuzat) of the Shah Sahib about the Sayyid; there is neither occasion nor need for their details here! Only two reports are quoted. In answer to a question of Shah Muhammad Ismail Shahid, Hazrat Shah Abd al-Aziz said:
 
@@ -3915,45 +3522,36 @@ Accordingly, Shah Abd al-Aziz advised his relatives and associates to turn to th
 I (Shah Ismail) submitted: "The Messenger of Allah ﷺ was the beloved of the Lord of the Worlds."
 He said: "The rank of being beloved is not like messengerhood, such that it came to an end with the Prophet ﷺ." I submitted: "For example, the Beloved of the All-Glorious, Sayyid Abd al-Qadir Jilani."
 
-::: {.footnotes}
-(1) Hazrat Shah Ghulam Ali probably stated this period by estimate. The correct figure is that at that time one hundred and thirty years had passed since the death of Shah Rasul [d. 1103 AH].
+[^p14-1]: Hazrat Shah Ghulam Ali probably stated this period by estimate. The correct figure is that at that time one hundred and thirty years had passed since the death of Shah Rasul [d. 1103 AH].
 
-(2) *Makhzan-e Ahmadi*, p. 34 (Agra: 1299 AH).
+[^p14-2]: *Makhzan-e Ahmadi*, p. 34 (Agra: 1299 AH).
 
-(3) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 114, vol. 1 (Lahore: n.d.); b: p. 167, vol. 1 [Deoband, 2008 CE].
+[^p14-3]: *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 114, vol. 1 (Lahore: n.d.); b: p. 167, vol. 1 [Deoband, 2008 CE].
 
-(Tr.1) The Persian reads: "I have myself arrived at this same interpretation, but for my own reassurance I seek corroboration (استشہاد) from your noble self, who have grasped this subtle meaning and purpose." The Urdu has "learn" for "seek corroboration", and "a master of this field and perfect in this art" for "who have grasped this subtle meaning and purpose". On the Urdu rendering of Shah Ghulam Ali's statement just above ("restricted and (almost) closed"), see the (Tr.) note on p. 13.
-:::
-
+[^p14-tr1]: (Tr.) The Persian reads: "I have myself arrived at this same interpretation, but for my own reassurance I seek corroboration (استشہاد) from your noble self, who have grasped this subtle meaning and purpose." The Urdu has "learn" for "seek corroboration", and "a master of this field and perfect in this art" for "who have grasped this subtle meaning and purpose". On the Urdu rendering of Shah Ghulam Ali's statement just above ("restricted and (almost) closed"), see the (Tr.) note on p. 13.
 
 [p. 15]
 
-He said: "The rank of being beloved did not come to an end even with Sayyid Abd al-Qadir Jilani. Lovers always remain in trial, toil, grief and hardship; by contrast, no one causes the beloved any pain; rather, their ease and comfort are cherished with heart and soul. Those who love the Lord of the worlds are mostly beset by wandering and distress, but the beloved ones of the Most Holy Court are distinguished in this world by fine garments, delicious foods, and retinues and servants, and in the Hereafter they receive a reward greater still."^(1)^
+He said: "The rank of being beloved did not come to an end even with Sayyid Abd al-Qadir Jilani. Lovers always remain in trial, toil, grief and hardship; by contrast, no one causes the beloved any pain; rather, their ease and comfort are cherished with heart and soul. Those who love the Lord of the worlds are mostly beset by wandering and distress, but the beloved ones of the Most Holy Court are distinguished in this world by fine garments, delicious foods, and retinues and servants, and in the Hereafter they receive a reward greater still."[^p15-1]
 
 And in answer to a query from Maulana Shah Abd al-Hayy Budhanawi, he declared:
 
-"Miyan! Such people are not dependent on any [Sufi] way. Whatever such people say with their tongue, that is the way. Such people are themselves masters of a way, and such people bring forth a way."^(2)^
+"Miyan! Such people are not dependent on any [Sufi] way. Whatever such people say with their tongue, that is the way. Such people are themselves masters of a way, and such people bring forth a way."[^p15-2]
 
 On this occasion Shah Abd al-Hayy had mentioned to Shah Abd al-Aziz that he had taken bay'a with the Sayyid. On hearing it Shah Sahib said:
 
-"Barak Allah! Barak Allah! [God bless you!] Well done. Miyan, that is exactly why I used to tell you. Well, Miyan! Did you see the perfection of Mir Sahib?"^(3)^
+"Barak Allah! Barak Allah! [God bless you!] Well done. Miyan, that is exactly why I used to tell you. Well, Miyan! Did you see the perfection of Mir Sahib?"[^p15-3]
 
 Further, Hazrat Shah Abd al-Aziz said in one of his general assemblies:
 
-> سید احمد از سادات قطبی ساکن رائے بریلی، بزرگ زادہ مرید وخلیفۂ حضرت، کہ در حقش حضرت می فرمودند، کہ در خاندان مجددی نسبت آدمی باستقرار خدا، اورا کرامت کردہ، وبسیار کساں در دہلی ازو منتفع می شوند^(4)^
+> سید احمد از سادات قطبی ساکن رائے بریلی، بزرگ زادہ مرید وخلیفۂ حضرت، کہ در حقش حضرت می فرمودند، کہ در خاندان مجددی نسبت آدمی باستقرار خدا، اورا کرامت کردہ، وبسیار کساں در دہلی ازو منتفع می شوند[^p15-4]
 
 Sayyid Ahmad, who is of the Qutbi Sayyids, a resident of Rae Bareli, of noble lineage, a disciple and khalifa of Hazrat [Shah Abd al-Aziz]: concerning him Hazrat used to say that the "nisbat-e adami ba-istiqrar-e Khuda" [the spiritual affiliation of a man established in God] that exists in the Mujaddidi family has been granted to him, and that countless people in Delhi will derive benefit from him.
 
-::: {.footnotes}
-(1) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, first edition, Lahore, p. 118, vol. 1.
-
-(2) [Notes 2–3:] *Sirat-e Sayyid Ahmad Shahid*, p. 149, vol. 1.
-
-(3) [See note 2.]
-
-(4) See: *Nadir Maktubat Hazrat Shah Wali Allah*, p. 128, vol. 1 (Delhi/Phulat, 1419 AH – 1998 CE).
-:::
-
+[^p15-1]: *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, first edition, Lahore, p. 118, vol. 1.
+[^p15-2]: [Notes 2–3:] *Sirat-e Sayyid Ahmad Shahid*, p. 149, vol. 1.
+[^p15-3]: [See note 2.]
+[^p15-4]: See: *Nadir Maktubat Hazrat Shah Wali Allah*, p. 128, vol. 1 (Delhi/Phulat, 1419 AH – 1998 CE).
 
 [p. 16]
 
@@ -3961,34 +3559,27 @@ This saying (malfuz) of Hazrat Shah Abd al-Aziz dates from some day in Shaban 12
 
 Those who have any acquaintance with the personality of Hazrat Sayyid Ahmad Shahid, his virtues and accomplishments, and with the welcome, acceptance and respect he received in the gatherings and assemblies of the family of Shah Wali Allah, especially of Hazrat Shah Abd al-Aziz and his companions and students, need no further explanation or detail. For new readers, a few aspects of this dream's correspondence with the Sayyid, and a few brief related indications, are offered here.
 
-When Sayyid Ahmad of Rae Bareli first came into the presence of Hazrat Shah Abd al-Aziz, the Sayyid's age, according to the reports, was between sixteen and eighteen years,^(1)^ and its correspondence with this dream is plainly evident.
+When Sayyid Ahmad of Rae Bareli first came into the presence of Hazrat Shah Abd al-Aziz, the Sayyid's age, according to the reports, was between sixteen and eighteen years,[^p16-1] and its correspondence with this dream is plainly evident.
 
-
+[^p16-1]: Birth of Sayyid Ahmad Shahid: 6 Safar 1201 AH, 29 November 1786 CE. Some biographers have given this date as 1 Muharram, but this information is not correct. For details see: *Sayyid Ahmad Shahid* by Janab Ghulam Rasul Mehr, p. 56, vol. 1 (first edition, Lahore, n.d.). The Sayyid came into the presence of Hazrat Shah Abd al-Aziz in 1217 or 1218 AH; the exact date and month are not known, but various reports and circumstantial indications support and confirm the years mentioned.
 The Sayyid, on reaching Delhi, had begun reading *Mizan al-Sarf*. *Arwah-e Salasa*, p. 126 (Imdad al-Ghuraba, Saharanpur, n.d.). At that time his beard and moustache had not yet grown, and when he returned to Rae Bareli he had a thick beard. Further, according to several reports, the Sayyid spent four or five years in Delhi on that occasion and reached Rae Bareli at the end of 1222 AH or the beginning of 1223 AH (*Sayyid Ahmad*, Mehr, pp. 64–79, vol. 1). Hence, if he stayed four years in Delhi, the journey to Delhi will have taken place in 1217 AH, and if he spent four years in the service of Shah Sahib, he will have left his homeland in 1218 AH. In either case it is clear that the Sayyid's age at that time was close to the age of the youth shown in this dream. It is also appropriate to point out here that the age of the youth in this dream is Shah Sahib's own estimate, as appears from the context of the report; had this age been told to Shah Sahib, Shah Sahib would himself have mentioned it. And everyday observation makes clear that sixteen or seventeen is an age at which a small difference either way is entirely possible. Besides this, the other correspondences between the Sayyid and this glad tiding also show clearly that this difference does not deserve much attention.
-
-::: {.footnotes}
-(1) Birth of Sayyid Ahmad Shahid: 6 Safar 1201 AH, 29 November 1786 CE. Some biographers have given this date as 1 Muharram, but this information is not correct. For details see: *Sayyid Ahmad Shahid* by Janab Ghulam Rasul Mehr, p. 56, vol. 1 (first edition, Lahore, n.d.). The Sayyid came into the presence of Hazrat Shah Abd al-Aziz in 1217 or 1218 AH; the exact date and month are not known, but various reports and circumstantial indications support and confirm the years mentioned.
-:::
-
 
 [p. 17]
 
-Further, among the many thousands of students and seekers of guidance of Hazrat Shah Abd al-Aziz, Sayyid Ahmad Shahid is the one and only personality whom Shah Sahib advised to give up study and devote himself to another service; for whom he made a special modification in his own method of guidance and training;^(1)^ whom he honoured with a special khilafa; and whom he honoured to the point of commanding his own students, khalifas and family relatives to turn to him and benefit from him. This command of Hazrat Shah Sahib was obeyed without hesitation throughout that entire circle. It was acted upon to such an extent that even those who had been classmates and intimate companions of Hazrat Shah Rafi al-Din and Shah Abd al-Qadir,^(2)^ and of whose learning and discipleship Hazrat Shah Abd al-Aziz himself was proud,^(3)^ and likewise men who had been benefiting from Hazrat Shah Abd al-Aziz for twenty and thirty years and were constant attendants at his gatherings,^(4)^ turned to the Sayyid and took bay'a with him without hesitation. All of them honoured the Sayyid as one honours the great shaykhs, while Hazrat Shah Abd al-Aziz for his part continued to praise and approve this step and this bay'a and affiliation. From this it becomes clear that Shah Abd al-Aziz had perceived, indeed had decided, that Sayyid Ahmad of Rae Bareli was himself the interpretation of "my dream and that of Hazrat Shah Wali Allah" and the herald of a new future for the Muslim community of India,
+Further, among the many thousands of students and seekers of guidance of Hazrat Shah Abd al-Aziz, Sayyid Ahmad Shahid is the one and only personality whom Shah Sahib advised to give up study and devote himself to another service; for whom he made a special modification in his own method of guidance and training;[^p17-1] whom he honoured with a special khilafa; and whom he honoured to the point of commanding his own students, khalifas and family relatives to turn to him and benefit from him. This command of Hazrat Shah Sahib was obeyed without hesitation throughout that entire circle. It was acted upon to such an extent that even those who had been classmates and intimate companions of Hazrat Shah Rafi al-Din and Shah Abd al-Qadir,[^p17-2] and of whose learning and discipleship Hazrat Shah Abd al-Aziz himself was proud,[^p17-3] and likewise men who had been benefiting from Hazrat Shah Abd al-Aziz for twenty and thirty years and were constant attendants at his gatherings,[^p17-4] turned to the Sayyid and took bay'a with him without hesitation. All of them honoured the Sayyid as one honours the great shaykhs, while Hazrat Shah Abd al-Aziz for his part continued to praise and approve this step and this bay'a and affiliation. From this it becomes clear that Shah Abd al-Aziz had perceived, indeed had decided, that Sayyid Ahmad of Rae Bareli was himself the interpretation of "my dream and that of Hazrat Shah Wali Allah" and the herald of a new future for the Muslim community of India,
 
-::: {.footnotes}
-(1) See: *Arwah-e Salasa*, *Sirat-e Shahid Ahmad*, etc.
-
-(2) For example Mufti Ilahi Bakhsh Kandhlawi. Mufti Ilahi Bakhsh (born 1162 AH) was a fellow student and companion of Shah Rafi al-Din in particular, from the intermediate books of the curriculum to the end, and of Shah Abd al-Qadir as well in some books. Several writings of Shah Rafi al-Din recorded in the Mufti Sahib's notebooks (bayaz) give the impression that Shah Rafi al-Din was an intimate companion of the Mufti Sahib. Despite this distinction and special standing, the Mufti Sahib took bay'a with Sayyid Ahmad Shahid during the lifetime of Shah Abd al-Aziz, received khilafa and permission, and composed a book on the Sayyid's method of guidance and training, *Mulhamat-e Ahmadiyya*. This book has been published twice; the opening leaves of the copy written by the author are preserved in our collection of books.
-
-(3) Hazrat Shah Abd al-Aziz used to say: > در شاگرداں من دو کس خوب بودند، چنانچہ مولوی رفیع الدین ومولوی الٰہی بخش۔  *Malfuzat-e Shah Abd al-Aziz*, Persian, p. 40 [printed Meerut, 1314 AH]. "Among my students two men are very excellent (of the highest rank): Maulvi Rafi al-Din and Maulvi Ilahi Bakhsh."
-
-(4) For example Maulana Sayyid Mahbub Ali Jafari (born 1201 AH), who was a classmate of Shah Ismail Shahid from the elementary books to the advanced ones, and after that remained in attendance on Shah Abd al-Aziz for about 30 years; likewise Maulana Haidar Ali Rampuri and others.
-:::
-
+[^p17-1]: See: *Arwah-e Salasa*, *Sirat-e Shahid Ahmad*, etc.
+[^p17-2]: For example Mufti Ilahi Bakhsh Kandhlawi. Mufti Ilahi Bakhsh (born 1162 AH) was a fellow student and companion of Shah Rafi al-Din in particular, from the intermediate books of the curriculum to the end, and of Shah Abd al-Qadir as well in some books. Several writings of Shah Rafi al-Din recorded in the Mufti Sahib's notebooks (bayaz) give the impression that Shah Rafi al-Din was an intimate companion of the Mufti Sahib. Despite this distinction and special standing, the Mufti Sahib took bay'a with Sayyid Ahmad Shahid during the lifetime of Shah Abd al-Aziz, received khilafa and permission, and composed a book on the Sayyid's method of guidance and training, *Mulhamat-e Ahmadiyya*. This book has been published twice; the opening leaves of the copy written by the author are preserved in our collection of books.
+[^p17-3]: Hazrat Shah Abd al-Aziz used to say:
+    > در شاگرداں من دو کس خوب بودند، چنانچہ مولوی رفیع الدین ومولوی الٰہی بخش۔
+    
+    *Malfuzat-e Shah Abd al-Aziz*, Persian, p. 40 [printed Meerut, 1314 AH].
+    "Among my students two men are very excellent (of the highest rank): Maulvi Rafi al-Din and Maulvi Ilahi Bakhsh."
+[^p17-4]: For example Maulana Sayyid Mahbub Ali Jafari (born 1201 AH), who was a classmate of Shah Ismail Shahid from the elementary books to the advanced ones, and after that remained in attendance on Shah Abd al-Aziz for about 30 years; likewise Maulana Haidar Ali Rampuri and others.
 
 [p. 18]
 
-and that in this age the revival of Islam, and the renewal and spread of the Prophetic Sunna and the Muhammadan way, are to be expected through this very "Sayyid of exalted lineage".^(1)^ This view of Shah Sahib is confirmed by many of Shah Sahib's statements and recorded sayings.
+and that in this age the revival of Islam, and the renewal and spread of the Prophetic Sunna and the Muhammadan way, are to be expected through this very "Sayyid of exalted lineage".[^p18-1] This view of Shah Sahib is confirmed by many of Shah Sahib's statements and recorded sayings.
 
 In the early days of the Sayyid's journey of spiritual knowledge, in answer to a question from the Sayyid, Shah Abd al-Aziz embraced his dear disciple, kissed his forehead and said:
 
@@ -3996,16 +3587,12 @@ In the early days of the Sayyid's journey of spiritual knowledge, in answer to a
 
 "The person who is granted the sainthood of the saints remains occupied night and day in spiritual exercises and strivings, fasting and prayer, and abundant supererogatory worship. He does not like the company of people and wishes to go on taking delight in the remembrance of God in a corner of solitude. He has no concern with admonishing and counselling the sinful and the wicked. In the terminology of the noble Sufis this is called *qurb bi'l-nawafil* [nearness through supererogatory works].
 
-"As for the fortunate one who is granted the rank of the sainthood of the prophets, the love of God so fills his heart that no room remains in it for anything else. At every moment he strives to set the servants of God on the path of goodness, and in any work pleasing to Allah Most High he pays no heed to the taunts and reproaches of worldly people. He is fearless in spreading tawhid and bold in reviving the Sunnas of the Messenger ﷺ. When the need arises, he does not hesitate to sacrifice wealth and life in striving against opponents. For the sake of God and in the way of God he goes to every gathering and assembly and delivers admonition and counsel to all, and bears with patience whatever hardships and injuries befall him in this good work. In the terminology this is called *qurb bi'l-fara'id* [nearness through obligatory works]."^(2)^
+"As for the fortunate one who is granted the rank of the sainthood of the prophets, the love of God so fills his heart that no room remains in it for anything else. At every moment he strives to set the servants of God on the path of goodness, and in any work pleasing to Allah Most High he pays no heed to the taunts and reproaches of worldly people. He is fearless in spreading tawhid and bold in reviving the Sunnas of the Messenger ﷺ. When the need arises, he does not hesitate to sacrifice wealth and life in striving against opponents. For the sake of God and in the way of God he goes to every gathering and assembly and delivers admonition and counsel to all, and bears with patience whatever hardships and injuries befall him in this good work. In the terminology this is called *qurb bi'l-fara'id* [nearness through obligatory works]."[^p18-2]
 
 These words of Hazrat Shah Abd al-Aziz make it plainly clear how lofty [an opinion] he held concerning the Sayyid
 
-::: {.footnotes}
-(1) Hazrat Shah Abd al-Aziz used to refer to the Sayyid with these very words. See: *Sayyid Ahmad Shahid* by Mehr, p. 87, vol. 1.
-
-(2) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, pp. 77–78, vol. 1.
-:::
-
+[^p18-1]: Hazrat Shah Abd al-Aziz used to refer to the Sayyid with these very words. See: *Sayyid Ahmad Shahid* by Mehr, p. 87, vol. 1.
+[^p18-2]: *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, pp. 77–78, vol. 1.
 
 [p. 19]
 
@@ -4013,33 +3600,26 @@ views he held and what expectations he had of him. And the truth is that the Say
 
 What connection do these events, or this personality, have with the Jami Masjid of Delhi or the Akbarabadi Masjid? Whenever Hazrat Sayyid Ahmad Shahid stayed in Delhi, it was the Akbarabadi Masjid that was chosen for his stay. This choice was Hazrat Shah Abd al-Aziz's. When the Sayyid first came to Delhi, Hazrat Shah Abd al-Qadir too was staying in this same Akbarabadi Masjid, and the Sayyid's first stay was under his supervision and patronage. After that, every time the Sayyid went to Delhi he stayed in this same mosque. It was from this mosque that, through the Sayyid's movement and with the cooperation of his distinguished noble companions Shah Muhammad Ismail and Maulana Abd al-Hayy Budhanawi, the call was raised for the revival of the Shari'a, adherence to the Sunna, and the refutation of innovations. At that time, on the advice of Sayyid Ahmad Shahid, Maulana Abd al-Hayy began a lesson on the Quran in the Jami Masjid, in which grave-worship and innovations were refuted. In the words of Nawab Qutb al-Din:
 
-"In this all the scholars had come to agree with him."^(1)^
+"In this all the scholars had come to agree with him."[^p19-1]
 
 This lesson took place once a week, on Tuesday. Some days later, on the same pattern, Shah Muhammad Ismail's sermon began. This sermon took place twice a week, on Friday and Tuesday. It was through this very sermon that the call for the revival of Islam resounded in India, the way to practising the religion and the Shari'a opened, a taste for following the Sunna became widespread, and the opportunity arose to recognise the reality of innovations and customs and to be wary of them and avoid them. The story of the effects of this sermon is the subject of detailed books and a golden chapter in the religious history of the Muslim community of India. In the words of Sir Sayyid Ahmad:
 
-"People were granted the grace to adopt the Prophetic Sunna and abandon innovations and novelties to such a degree that a light of quite another kind began to shine from the brow of everyone's condition, the market of those misleading mischief-makers became slack, and people came to know that these elders had until today been concealing matters of truth out of greed for taking and extorting."^(2)^
+"People were granted the grace to adopt the Prophetic Sunna and abandon innovations and novelties to such a degree that a light of quite another kind began to shine from the brow of everyone's condition, the market of those misleading mischief-makers became slack, and people came to know that these elders had until today been concealing matters of truth out of greed for taking and extorting."[^p19-2]
 
-::: {.footnotes}
-(1) *Tanbih al-Zallin wa Hidayat al-Salihin*, in the margin of *Nizam al-Islam*, pp. 98–99 (Matba Ganesh Prakash, Lahore, n.d.).
-
-(2) *Athar al-Sanadid*, Sir Sayyid Ahmad, chapter four, p. 57 (Nawal Kishore, Lucknow, 1900 CE); edited by Dr Khaliq Anjum, p. 89, vol. 2 (Delhi, 1990 CE).
-:::
-
+[^p19-1]: *Tanbih al-Zallin wa Hidayat al-Salihin*, in the margin of *Nizam al-Islam*, pp. 98–99 (Matba Ganesh Prakash, Lahore, n.d.).
+[^p19-2]: *Athar al-Sanadid*, Sir Sayyid Ahmad, chapter four, p. 57 (Nawal Kishore, Lucknow, 1900 CE); edited by Dr Khaliq Anjum, p. 89, vol. 2 (Delhi, 1990 CE).
 
 [PDF p. 206]
 
 Sir Sayyid Ahmad says:
 
-"It was seen with my own eyes that the humble and the noble alike were granted such grace for prayer that in the Jami Masjid such crowds began to gather for the Friday prayer as gather at the Idgah for the prayers of the two Ids."^(1)^
+"It was seen with my own eyes that the humble and the noble alike were granted such grace for prayer that in the Jami Masjid such crowds began to gather for the Friday prayer as gather at the Idgah for the prayers of the two Ids."[^p206-1]
 
 These particulars and details make evident the truth that the struggle of Hazrat Sayyid Ahmad Shahid, Shah Muhammad Ismail's movement of jihad, and the campaign of calling to and following the Sunna and refuting innovations were the outpouring of the teachings of Hazrat Shah Wali Allah and the interpretation of his dream; they were the voice of the beliefs and views of Hazrat Shah Abd al-Aziz and his illustrious brothers, the voice of their hearts, and the cry of the grieving hearts of these men, pained by the corrupt beliefs of society and by innovations and customs. And it was the effect of the favour and attention of these very elders, and the fruit of their extraordinary attachment to this movement, that within weeks and months this movement spread to every corner of the country, and rendered throughout the whole country that magnificent and precious service of spreading among ordinary Muslims a sound taste for the religion and the Shari'a and the unadulterated teachings of Islam, a service which has no parallel, at the very least, in the Islamic history of the subcontinent of India and Pakistan. One clearly feels that:
 
 Someone has just now passed along this road
 
-::: {.footnotes}
-(1) *Athar al-Sanadid*, Sir Sayyid Ahmad, chapter four, p. 57 (Nawal Kishore, Lucknow, 1900 CE); edited by Dr Khaliq Anjum, p. 89, vol. 2 (Delhi, 1990 CE).
-:::
-
+[^p206-1]: *Athar al-Sanadid*, Sir Sayyid Ahmad, chapter four, p. 57 (Nawal Kishore, Lucknow, 1900 CE); edited by Dr Khaliq Anjum, p. 89, vol. 2 (Delhi, 1990 CE).
 
 [p. 1]
 
@@ -4173,7 +3753,7 @@ there were several other workers too, who were neither inferior to him in learni
 
 After the death of Maulana Abd al-Hayy, Shah Sahib remained with the Sayyid for thirty-eight months and was martyred together with him. In this entire period he did not once disagree with the Sayyid's being imam and Amir al-Mu'minin, nor did he anywhere show even a trace of such disagreement, although on certain matters he continued to disagree with the Sayyid quite freely.
 
-Once Shah Sahib was sent to Pakhli (Hazara district),^(1)^ and from there he wrote several letters to the Sayyid, which are preserved in Shah Sahib's collection of letters. Look at how they begin:
+Once Shah Sahib was sent to Pakhli (Hazara district),[^p9-1] and from there he wrote several letters to the Sayyid, which are preserved in Shah Sahib's collection of letters. Look at how they begin:
 
 > (۱) از فدویان جاں نثار، وعقیدت مندان خدمت گذار، بندۂ درگاہ رب جلیل، محمد اسماعیل ...... بحضور لامع النور، حضرت امام المسلمین امیر المومنین عظیم المجاہدین۔
 >
@@ -4188,29 +3768,22 @@ Moreover, it was he who dictated most of the letters issued on the Sayyid's beha
 
 Maulana Abd al-Hayy and Shah Ismail studied everything with Shah Abd al-Aziz (Allah have mercy on him), but for the deeds on account of which they became the crowning glory of their age, all their training took place at the Sayyid's feet. This is why, after [taking] bay'a with the Sayyid in 1818 CE,
 
-::: {.footnotes}
-(1) The text prints "ضلع مزارہ" ("Mazara district"), which is a misprint for "ضلع ہزارہ" (Hazara district): Pakhli is the old name of the Hazara region (later Hazara district), and there is no district called Mazara; ہ and م differ only slightly in this typeface. The translation reads "Hazara". (Tr.)
-:::
-
+[^p9-1]: The text prints "ضلع مزارہ" ("Mazara district"), which is a misprint for "ضلع ہزارہ" (Hazara district): Pakhli is the old name of the Hazara region (later Hazara district), and there is no district called Mazara; ہ and م differ only slightly in this typeface. The translation reads "Hazara". (Tr.)
 
 [p. 10]
 
-these elders left house and home and joined the Sayyid. Although Shah Abd al-Aziz was still alive at the time, these two drew their last breath in the Sayyid's company.^(1)^ What is astonishing is that, instead of making their course of action the basis of credibility and trust, a picture should be drawn on the basis of conjectures that is of an entirely different colour.
+these elders left house and home and joined the Sayyid. Although Shah Abd al-Aziz was still alive at the time, these two drew their last breath in the Sayyid's company.[^p10-1] What is astonishing is that, instead of making their course of action the basis of credibility and trust, a picture should be drawn on the basis of conjectures that is of an entirely different colour.
 
 **The question of an Afghan amir.** The matter of making an Afghan the amir of the Afghans is nothing remarkable. In an assembly the question of an amir came up; the Afghans, among whom scholars and khans took part, made the Sayyid imam. The Afghan chiefs and rulers too considered this right and took bay'a with the Sayyid. Later disagreement arose for entirely different reasons. The Sayyid did not seize the government of any ruler, nor lay hands on anyone's chiefdom. Sardar Painda Khan, ruler of Amb, resisted without reason; when, after being defeated, he accepted the Sayyid's terms, he was made an ally. The Sardars of Peshawar, after taking bay'a, adopted a two-faced policy out of fear of the threats of the Sikhs and for a long time continued to oppose the Sayyid. The Sayyid conquered Peshawar, but when Sardar Sultan Muhammad Khan, expressing remorse for his mistakes, requested peace, he returned the government of Peshawar to him, thus keeping his chiefdom intact as well.
 
-**The question of handing over Peshawar.** But the Maulana is displeased even at this. He says that the "Hizb Wali Allah" [the party of Wali Allah]^(2)^ had obtained the government of a province, but the Sayyid gave it back.
+**The question of handing over Peshawar.** But the Maulana is displeased even at this. He says that the "Hizb Wali Allah" [the party of Wali Allah][^p10-2] had obtained the government of a province, but the Sayyid gave it back.
 
 "On this occasion the common people and the elite of the community of mujahidin were all of one voice that this decision was wrong. Maulana Ismail and the Afghan men of judgement exerted all their strength to keep the Amir Shahid from making this mistake, but he listened to no one."
 
 This is not the place to discuss this decision of the Sayyid, nor can all the considerations behind it be made clear in a few words. But it is entirely wrong that the common people and the elite were all of one voice that this decision was wrong. Some people asked Maulana Shah Ismail to submit to the Sayyid that the Sardar of Peshawar should not be trusted; he refused. But who can deny the fact that the Sayyid made this decision because, in Maulana Ubayd Allah's own words, an Afghan should have been kept as amir of the Afghans, so that no one should get the opportunity to inflame prejudices of race and blood
 
-::: {.footnotes}
-(1) The text prints "ان دنوں کے آخری سانس" ("the last breaths of those days"), which yields no sense; it is a misprint for "ان دونوں کے" ("of these two"), i.e. Maulana Abd al-Hayy and Shah Ismail, the two men under discussion, both of whom died in the Sayyid's camp. The translation follows the corrected reading. (Tr.)
-
-(2) The text prints "حضرت ولی اللہ" ("Hazrat Wali Allah") in quotation marks. Shah Wali Allah died in 1762, decades before these events, so he cannot be the subject; the quoted term is Maulana Sindhi's own "حزب ولی اللہ" (Hizb Wali Allah, "the party of Wali Allah"), his name for the Wali Allahi movement, and "حضرت" is taken as a misprint for "حزب". (Tr.)
-:::
-
+[^p10-1]: The text prints "ان دنوں کے آخری سانس" ("the last breaths of those days"), which yields no sense; it is a misprint for "ان دونوں کے" ("of these two"), i.e. Maulana Abd al-Hayy and Shah Ismail, the two men under discussion, both of whom died in the Sayyid's camp. The translation follows the corrected reading. (Tr.)
+[^p10-2]: The text prints "حضرت ولی اللہ" ("Hazrat Wali Allah") in quotation marks. Shah Wali Allah died in 1762, decades before these events, so he cannot be the subject; the quoted term is Maulana Sindhi's own "حزب ولی اللہ" (Hizb Wali Allah, "the party of Wali Allah"), his name for the Wali Allahi movement, and "حضرت" is taken as a misprint for "حزب". (Tr.)
 
 [p. 11]
 
@@ -4234,16 +3807,12 @@ For your ways have no acquaintance with one another.
 
 (5) Shah Abd al-Aziz (Allah have mercy on him) had not made Shah Muhammad Ishaq responsible for raising funds. When the Sayyid went to the Frontier, among those to whom ordinary people were instructed to send money was Shah Muhammad Ishaq, but he was not the only one; other men too collected money and sent it.
 
-(6) The Sayyid was imam of the jihad. The Indian mujahidin called him Amir al-Mu'minin, the people of the Frontier "Sayyid Badshah", and the Sikhs "Khalifa Sahib".^(1)^ But he was not the caliph of the Muslims of the whole world; he never made such a claim, nor did he interfere with any Muslim ruler's right to govern. He certainly did want every Muslim ruler to enforce the commands of the Shari'a within his own domain and to arrange regular assistance for jihad in the path of Allah.
+(6) The Sayyid was imam of the jihad. The Indian mujahidin called him Amir al-Mu'minin, the people of the Frontier "Sayyid Badshah", and the Sikhs "Khalifa Sahib".[^p11-1] But he was not the caliph of the Muslims of the whole world; he never made such a claim, nor did he interfere with any Muslim ruler's right to govern. He certainly did want every Muslim ruler to enforce the commands of the Shari'a within his own domain and to arrange regular assistance for jihad in the path of Allah.
 
-I feel that many things in this connection have been left incomplete, and that I could not write anything either about the other mistakes the Maulana made in his book.^(2)^ But these discussions are not such that they could all be gathered into one article. I wished to make clear the true standing of the Maulana's views, and with this I content myself. And Allah knows best what is right.
+I feel that many things in this connection have been left incomplete, and that I could not write anything either about the other mistakes the Maulana made in his book.[^p11-2] But these discussions are not such that they could all be gathered into one article. I wished to make clear the true standing of the Maulana's views, and with this I content myself. And Allah knows best what is right.
 
-::: {.footnotes}
-(1) The text prints "اہل سرحد سید بادشاہ اور سکھ صاحب خلیفہ صاحب", with "صاحب" displaced after "سکھ" (literally "the Sikhs Sahib Khalifa Sahib"). This is taken as a typesetting slip for "the people of the Frontier [called him] Sayyid Badshah (Sahib) and the Sikhs Khalifa Sahib". (Tr.)
-
-(2) The text prints "ان پر بھی کچھ نہ کچھ لکھ سکا", literally "I was able to write something or other on them too", which contradicts the following "but these discussions cannot all be gathered into one article". A word has evidently dropped out or been altered: either "کچھ نہ لکھ سکا" ("could not write anything") or "کچھ نہ کچھ لکھ سکتا" ("I could have written something"). Both give the same sense, that the other mistakes are left undiscussed here; the translation follows the first. (Tr.)
-:::
-
+[^p11-1]: The text prints "اہل سرحد سید بادشاہ اور سکھ صاحب خلیفہ صاحب", with "صاحب" displaced after "سکھ" (literally "the Sikhs Sahib Khalifa Sahib"). This is taken as a typesetting slip for "the people of the Frontier [called him] Sayyid Badshah (Sahib) and the Sikhs Khalifa Sahib". (Tr.)
+[^p11-2]: The text prints "ان پر بھی کچھ نہ کچھ لکھ سکا", literally "I was able to write something or other on them too", which contradicts the following "but these discussions cannot all be gathered into one article". A word has evidently dropped out or been altered: either "کچھ نہ لکھ سکا" ("could not write anything") or "کچھ نہ کچھ لکھ سکتا" ("I could have written something"). Both give the same sense, that the other mistakes are left undiscussed here; the translation follows the first. (Tr.)
 
 [p. 12]
 
@@ -4257,17 +3826,14 @@ This catalogue needs to be arranged by subject as well as by language. Besides t
 
 Mirza Hairat wrote just as he spoke. Although he had received no regular education, of either the modern or the traditional kind, he had nevertheless translated the Holy Quran and pitted it against the translation of Maulvi Nazir Ahmad, and he claimed to compose poetry in Persian. Every Tom, Dick and Harry was overawed merely by the sight of him; Allah Most High had granted him extraordinary manly good looks. An anecdote comes to mind, which Sir Abd al-Qadir once told, from the time when Mirza Hairat was at his zenith and Shaikh Abd al-Qadir was editor of *Makhzan*.
 
-The All India Muhammadan Educational Conference was holding its annual session somewhere in the Madras region. Shaikh Abd al-Qadir and his friends, Mir Ghulam Bhik Nairang, Mr Abd al-Aziz Falak Paima, and Shaikh Khushi Muhammad, Governor of Kashmir, and others set out from Lahore to attend the session. All except Mir Nairang were in English dress. As they neared Madras, three or four Muslims with the look of Seths [wealthy merchants] came and sat in their compartment and, as is the custom, began conversing with Shaikh Abd al-Qadir and his friends. They asked, "Where are you going?" and were told. They asked, "Where are you coming from?" They said, "From Lahore." No sooner was the name of Lahore mentioned than the Seths stood up and began kissing these men's hands. These men were astonished at why their hands were being kissed, and asked, "Brothers! What is the matter? Why are you embarrassing us so?" They said, "Because you are coming from Lahore." They asked, "So what if we are coming from Lahore?" They said, "Lahore is near Delhi, and in Delhi there are elders like Mirza Hairat."^(1)^
+The All India Muhammadan Educational Conference was holding its annual session somewhere in the Madras region. Shaikh Abd al-Qadir and his friends, Mir Ghulam Bhik Nairang, Mr Abd al-Aziz Falak Paima, and Shaikh Khushi Muhammad, Governor of Kashmir, and others set out from Lahore to attend the session. All except Mir Nairang were in English dress. As they neared Madras, three or four Muslims with the look of Seths [wealthy merchants] came and sat in their compartment and, as is the custom, began conversing with Shaikh Abd al-Qadir and his friends. They asked, "Where are you going?" and were told. They asked, "Where are you coming from?" They said, "From Lahore." No sooner was the name of Lahore mentioned than the Seths stood up and began kissing these men's hands. These men were astonished at why their hands were being kissed, and asked, "Brothers! What is the matter? Why are you embarrassing us so?" They said, "Because you are coming from Lahore." They asked, "So what if we are coming from Lahore?" They said, "Lahore is near Delhi, and in Delhi there are elders like Mirza Hairat."[^p13-1]
 
 From Mulla Wahidi's detailed opinion and the quotations given above it is plainly clear that Mirza Hairat was extremely self-serving, an opportunist, and so selfish a man that for his own petty advantage and for fame and renown he was always ready to do anything, however wrong and improper, and to write and have printed writings and books. There was a strange contradiction and hypocrisy in his character and conduct. Neither the eminent and illustrious departed personalities of the community, old and new, were safe from his pen, nor his contemporaries, the living and present men of excellence and accomplishment, the scholars and the servants of the community. He was brazen in levelling accusations against everyone, in fabricating baseless, unfounded and unproven things and attributing them to great personalities, and in citing imaginary books to embellish his tale, and he felt not the slightest hesitation or shame in this. Therefore it is not right to rely on his books and references, especially *Hayat-e Tayyiba*. This book neither meets scholarly requirements nor are its reports and references correct. It is best to keep away from this book and its author and to pass by keeping one's skirts clear.
 
 Wayfarer, guide, fellow-traveller: God protect us! Mercy! Beware!
 Highwaymen, take care you are not robbed yourselves: we have seen some guides!
 
-::: {.footnotes}
-(1) *Mere Zamane ki Dilli*, pp. 186–190, by Mulla Wahidi.
-:::
-
+[^p13-1]: *Mere Zamane ki Dilli*, pp. 186–190, by Mulla Wahidi.
 
 [p. 14]
 

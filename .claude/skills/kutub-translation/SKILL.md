@@ -33,8 +33,11 @@ For a whole Urdu book, the method that worked (see `translations/ahwal-o-asar/` 
 repo: `STYLE.md`, `TASK-translate.md`, `TASK-verify.md`, `build.py`): lock a style guide
 and glossary first; translators in parallel write one file per page (Urdu transcription
 + English + notes); independent checkers re-read every page against the image and log
-fixes; a final pass fixes the joins between batches; `build.py` assembles an English PDF
-with page-bottom footnotes, Naskh for Arabic and Nastaliq for Persian/Urdu quotations.
+fixes; a final pass fixes the joins between batches; `build.py` typesets the English as a
+book with WeasyPrint (`pip install weasyprint`; fonts: `apt-get install fonts-ebgaramond
+fonts-noto-core fonts-noto-extra fonts-hosny-amiri`) using `book.css`: title page, contents
+with page numbers, running heads, real page-bottom footnotes, inline original-page markers,
+Naskh for Arabic and Nastaliq for Persian/Urdu quotations.
 
 Never copy Arabic out of a PDF with plain `pdftotext` and trust it: joined letters
 come out reversed (`في` → `يف`). Use Tarjumah's extractor, the
