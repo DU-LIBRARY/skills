@@ -131,7 +131,11 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     pages = load_pages()
 
-    en = "\n\n".join(s.get("English", f"[PDF p. {n}: English missing]") for n, s in pages)
+    # Printed page numbers restart in later articles, so footnote keys are made unique
+    # by prefixing the PDF page number.
+    def rekey(n: int, text: str) -> str:
+        return re.sub(r"\[\^([^\]]+)\]", lambda m: f"[^{n:03d}-{m.group(1)}]", text)
+    en = "\n\n".join(rekey(n, s.get("English", f"[PDF p. {n}: English missing]")) for n, s in pages)
     ur = "\n\n".join(f"**[PDF p. {n}]**\n\n" + s.get("Urdu", "[missing]") for n, s in pages)
     notes = "\n\n".join(f"## PDF p. {n}\n\n{s['Notes']}" for n, s in pages
                         if s.get("Notes") and s["Notes"].strip().lower().rstrip(".") not in {"none", "-", ""})
