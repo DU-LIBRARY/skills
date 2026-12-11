@@ -125,23 +125,33 @@ def mark_rtl(fragment: str) -> str:
 
 
 CSS = """
-@page { size: A4; margin: 22mm 20mm 24mm 20mm; }
-body { font-family: 'Noto Serif', 'DejaVu Serif', serif; font-size: 11pt; line-height: 1.55; color: #111; }
-h1 { font-size: 20pt; margin: 0 0 6pt; } h2 { font-size: 15pt; margin-top: 22pt; }
-h3 { font-size: 12.5pt; margin-top: 14pt; }
-.titlepage { text-align: center; margin-top: 60mm; page-break-after: always; }
-.titlepage p { font-size: 12pt; }
-.nastaliq { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif; line-height: 2.3; font-size: 12pt; text-align: right; }
-.naskh { font-family: 'Amiri', 'Noto Naskh Arabic', serif; line-height: 2.0; font-size: 13pt; text-align: right; }
-blockquote { margin: 8pt 18pt; } table { border-collapse: collapse; width: 100%; font-size: 10pt; }
-td, th { border: 1px solid #999; padding: 3pt 5pt; vertical-align: top; }
-.footnotes { font-size: 9.5pt; border-top: 1px solid #999; margin-top: 18pt; }
-.pagemark { color: #777; font-size: 8.5pt; }
+@page { size: A4; }
+body { font-family: 'Noto Serif', 'DejaVu Serif', serif; font-size: 11.5pt; line-height: 1.62; color: #1a1a1a;
+       text-align: justify; hyphens: auto; }
+h1 { font-size: 21pt; line-height: 1.3; margin: 0 0 10pt; }
+h2 { font-size: 16pt; line-height: 1.3; margin: 26pt 0 8pt; color: #12324f; page-break-after: avoid; }
+h3 { font-size: 13pt; margin: 18pt 0 6pt; color: #12324f; page-break-after: avoid; }
+p { margin: 0 0 8pt; }
+.titlepage { text-align: center; margin-top: 55mm; page-break-after: always; }
+.titlepage h1 { font-size: 24pt; color: #12324f; }
+.titlepage p { font-size: 12.5pt; text-align: center; margin-bottom: 12pt; }
+.nastaliq { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif; line-height: 2.4; font-size: 13pt;
+            text-align: right; }
+.naskh { font-family: 'Amiri', 'Noto Naskh Arabic', serif; line-height: 2.0; font-size: 14pt; text-align: right; }
+blockquote { margin: 10pt 22pt; color: #2a2a2a; }
+table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 8pt 0 12pt; text-align: left; }
+td, th { border: 1px solid #b8b8b8; padding: 3pt 6pt; vertical-align: top; }
+.footnotes { font-size: 9.5pt; line-height: 1.45; color: #333; border-top: 1px solid #c8c8c8;
+             margin: 10pt 0 14pt; padding-top: 6pt; text-align: left; }
+.footnotes p { margin: 0 0 4pt; }
+.pagemark { display: block; color: #8a8a8a; font-size: 8.5pt; font-family: 'Noto Sans', sans-serif;
+            margin: 14pt 0 4pt; letter-spacing: 0.04em; }
+sup { font-size: 7.5pt; line-height: 0; }
 """
 
 
 def build_html(md_path: Path, html_path: Path, title: str, front: str = "", rtl_doc: bool = False) -> None:
-    frag = subprocess.run(["pandoc", "-f", "markdown-yaml_metadata_block", "-t", "html5", str(md_path)],
+    frag = subprocess.run(["pandoc", "-f", "markdown-yaml_metadata_block-fancy_lists", "-t", "html5", str(md_path)],
                           check=True, capture_output=True, text=True).stdout
     frag = mark_rtl(frag)
     frag = re.sub(r"\[(PDF )?p\. ([0-9a-zA-Z]+)\]", r'<span class="pagemark">[\1p. \2]</span>', frag)
@@ -158,7 +168,7 @@ def to_pdf(html_path: Path, pdf_path: Path) -> None:
         "const p=await b.newPage();await p.goto('file://'+process.argv[1],{waitUntil:'networkidle'});"
         "await p.pdf({path:process.argv[2],format:'A4',printBackground:true,displayHeaderFooter:true,"
         "headerTemplate:'<span></span>',footerTemplate:'<div style=\"font-size:8pt;width:100%;text-align:center\">"
-        "<span class=pageNumber></span></div>',margin:{top:'20mm',bottom:'22mm',left:'18mm',right:'18mm'}});"
+        "<span class=pageNumber></span></div>',margin:{top:'22mm',bottom:'24mm',left:'22mm',right:'22mm'}});"
         "await b.close();})();"
     )
     subprocess.run(["node", "-e", js, str(html_path), str(pdf_path)], check=True)

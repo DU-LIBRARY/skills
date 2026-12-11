@@ -650,56 +650,54 @@
 - Footnote mapping (inferred from content): marker (1) after the Persian quotation from the preface of *Takmil al-Iman* belongs to the footnote printed on p. 82 (*Takmil al-Iman*, p. 1). The footnote printed here (*Arwah-e Thalatha*, pp. 80–81) belongs to the marker closing Amir Shah Khan's long report on p. 86.
 - The Persian passage is followed by the author's Urdu rendering; the English translates the Urdu rendering, which is somewhat fuller than the Persian but not materially different.
 - "زایغہ" transcribed as printed (for زائغہ).
-- The sentence "...پیش نظر ہوگی؟" ends with a question mark in print; as the sentence is a tentative statement ("probably"), the English ends with a full stop.
+- The sentence "...پیش نظر ہوگی؟" ends with a question mark in print; kept in the English as the author's tentative question.
 - The last sentence continues on p. 85; "[has been gained by the view of]" is supplied for natural English.
 
 ## PDF p. 90
 
-- Footnote markers (1), (2), (3) in the body; only (1) printed. *Waqa'i'-e Ahmadi* does not look like the source of Arshi's statement (which cites *Sirat-e Sayyid Ahmad Shahid*); possibly displaced like other footnotes in this article. Kept as printed.
-- In the Arshi quotation the opening parenthesis before "۲ جولائی" is not closed in print; transcribed as printed.
+- Footnote mapping (inferred from content): markers (1), (2), (3) belong to the three footnotes printed on p. 83 (Arshi's Raza Library catalogue; Mushfiq Khwaja and Ayyub Qadiri; Ayyub Qadiri citing Mihr). The footnote printed here (*Waqa'i'-e Ahmadi*) most probably belongs to the marker after Maulana Shah Abd al-Hayy Budhanawi's testimony on p. 87.
+- Arshi's statement is printed as an indented block without quotation marks (the transcription had added them; removed). The opening parenthesis before "۲ جولائی" is not closed in print; transcribed as printed.
 - "شرک خفی / شرک جلی": rendered "hidden shirk / open shirk".
-- Names added: Imtiyaz Ali Arshi, Ghulam Rasul Mihr, Farid al-Din Muradabadi, Momin Khan, Abd Allah Khan Alawi, Imam Bakhsh Sahba'i, Mamluk Ali.
 
 ## PDF p. 91
 
-- Footnote (1) matches marker (1) at the end of the Arwah-e Thalatha quotation only loosely (it cites Nomani's article, which presumably reproduces the report). Kept as printed.
-- Footnote date "۱۴۰۹ھ-۱۹۷۹ء": AH and CE years do not correspond (1409 AH = 1988–89 CE; 1979 CE ≈ 1399 AH); transcribed as printed, possibly a misprint.
-- The last sentence breaks off at "ان میں" and continues on p. 87; the English is left incomplete accordingly.
+- Footnote mapping (verified): marker (1) here (end of Amir Shah Khan's report) belongs to footnote (1) printed on p. 84 (PDF 089, *Arwah-e Thalatha*, pp. 80–81); footnote (1) printed here (Nomani's article in *al-Furqan*) belongs to marker (1) on p. 88 (PDF 093, Nomani's statement). Labelled accordingly.
+- Footnote date "۱۴۰۹ھ-۱۹۷۹ء": re-checked at high zoom; the CE digit is clearly the Urdu ۷ (1979). AH and CE do not correspond (1409 AH = 1988–89 CE); a misprint in the original, transcribed as printed.
+- The last sentence breaks off at "ان میں" and continues on p. 87 ("...سے کوئی ایک بات بھی صادق نہیں آتی"); the English is split so that it reads on across the break.
 - "لڑ بھڑ کر": "after quarrelling and wrangling"; "[people]" supplied as the implied subject.
 - New name: Mianji Muhammadi; Maulvi Abd al-Qayyum.
 
 ## PDF p. 92
 
 - The sentence "دوسرے قرائن و متعلقات بھی اس روایت کے مندرجات کو کمزور ثابت کرتے ہیں" is printed inside the indented quotation block after footnote marker (1), but it is clearly the author's own sentence; in the English it is set as the author's text.
-- Only marker (1) appears in the body; footnotes (1) and (2) are both printed (identical). Kept as printed.
+- Footnote mapping (verified): marker (1) here (Budhanawi's testimony) belongs to footnote (1) printed on p. 85 (PDF 090, *Waqa'i'-e Ahmadi*). Footnote (2) printed here (*Taqwiyat al-Iman*, p. 24) belongs to marker (2) on p. 90 (PDF 094, the quoted fa'ida). Footnote (1) printed here (identical) has no matching marker; it presumably belonged to the ayah/translation reference at the foot of p. 88. Labelled accordingly.
 - "بڈھانوی": Budhanawi (from Budhana); glossary has "Maulvi Abd al-Hayy" — here the author writes "مولانا شاہ عبدالحئی بڈھانوی", rendered "Maulana Shah Abd al-Hayy Budhanawi".
 - "گویا الفاظ": rendered "what are supposedly ... words".
 
 ## PDF p. 93
 
-- Footnote (1) (*Armughan-e Ahbab*, a travelogue of Abd al-Hayy Hasani) does not fit Nomani's statement at marker (1); marker (2) has no printed footnote. Kept as printed.
-- The ayah begun at the foot (إنّ الله لا یغفر أن...) continues on p. 89; it is al-Nisa 4:48 or 4:116 (both begin identically); the reference is given on p. 89 once the full quotation is visible.
+- Footnote mapping (verified): marker (1) here belongs to footnote (1) printed on p. 86 (PDF 091, Nomani's article in *al-Furqan*). Footnote (1) printed here (*Armughan-e Ahbab*, travelogue of Abd al-Hayy Hasani) belongs to the first marker (1) on p. 89 (PDF 095), where Abd al-Hayy Hasani reports from Maulana Muhammad Husain. Marker (2) has no footnote printed anywhere in PDF 089–101 (presumably also Nomani's article).
+- The ayah begun at the foot continues on p. 90 (PDF 094); identified there as al-Nisa 4:116 (checked with the Quran lookup tool). Arabic now transcribed with the vowel signs as printed.
 - "منصوص چیزیں": rendered "matters laid down in the revealed texts".
 - "شرك دون شرك / کفر دون کفر": Arabic technical phrases, glossed in brackets.
 
 ## PDF p. 94
 
 - Printed page numbers: this page's header reads 90 and the next PDF page (095) reads 89, but the text runs continuously 093 → 094 → 095 (the ayah is split across 093/094). The header numbers 89 and 90 are swapped in the print; PDF order is correct.
-- Ayah identification: "إن الله لا يغفر أن يشرك به" opens both al-Nisa 4:48 and 4:116. The fa'ida quoted (on "straying", بھولنا) corresponds to 4:116 ("...ومن يشرك بالله فقد ضل ضلالا بعيدا"), which is the first ayah in the first section of *Taqwiyat al-Iman*; reference given as 4:116 on that basis.
+- Ayah identification (checked with the Quran lookup tool, 4:48 and 4:116): both open "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ"; 4:48 ends "فَقَدِ ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا", 4:116 ends "فَقَدْ ضَلَّ ضَلَٰلًۢا بَعِيدًا". The fa'ida explains "straying from the way of Allah" (راہ بھولنا = ضلال), which answers only 4:116, and *Taqwiyat al-Iman* opens its first chapter with 4:116. 4:116 confirmed.
 - The *Taqwiyat al-Iman* passage is in early-19th-century Urdu ("جاوے، دیوے، ورلے، پرلے"); transcribed as printed.
 - "جس اس سے ورلے درجہ کے شرک ہیں": transcribed as printed ("جس" for "جو").
-- Footnote (1) (*Karwan-e Iman o Azimat*) has no matching marker; marker (2) has no printed footnote. Kept as printed.
-- Last sentence continues on PDF p. 095 (printed 89): "...ممتاز کرنے کی کوشش کی ہو" ("tried to set apart"); the English is split there.
+- Footnote mapping (verified): marker (2) here belongs to footnote (2) printed on p. 87 (PDF 092, *Taqwiyat al-Iman*, p. 24). Footnote (1) printed here (*Karwan-e Iman o Azimat*, a work of Abu al-Hasan Ali Nadwi) belongs to the second marker (1) on p. 89 (PDF 095), the Nadwi quotation about Takiya.
+- Last sentence continues on PDF p. 095 (printed 89): "...ممتاز کرنے کی کوشش کی ہو"; the English now completes the verb here so the sentence reads across the break.
 
 ## PDF p. 95
 
 - Printed page numbers: PDF p. 093 = 88, p. 094 = 90, p. 095 = 89. The text runs continuously 093 → 094 → 095 (p. 094 ends "...اپنی رائے کو، سیّد صاحب کی رائے سے" and this page begins "ممتاز کرنے کی کوشش کی ہو"), so the running-header numbers 90 and 89 are swapped in the print; the page order itself is correct. [p. N] tags follow the printed headers as instructed.
-- The opening words "ممتاز کرنے" complete the sentence from p. 90 ("It never happened that Shah Shahid tried to set his own opinion apart from the Sayyid Sahib's"); the English is split across the break.
-- Footnote markers in the body: (1) and (1); footnotes printed (1)–(3). Footnote (3) (a dating discussion about the departure from Delhi in 1234 AH) does not relate to this page. Kept as printed.
-- "بکھروی": reading of the nisba uncertain (Bakhrawi / Bakhrawi); in square brackets in the original.
+- The opening words "ممتاز کرنے کی کوشش کی ہو" complete the sentence from p. 90; the verb is rendered at the end of p. 90's English so that both halves read naturally.
+- Footnote mapping (verified): first marker (1) (Hasani from Muhammad Husain) belongs to footnote (1) printed on p. 88 (*Armughan-e Ahbab*, Hasani's travelogue); second marker (1) (Nadwi on Takiya) belongs to footnote (1) printed on p. 90 (*Karwan-e Iman o Azimat*, by Nadwi). Footnotes (1)–(3) printed here belong to markers (1)–(3) on p. 91 (PDF 097): Mihr's *Sayyid Ahmad Shahid* for Mihr's quotation, "the work cited" p. 183 for the letters, and the dating note for the Sha'ban 1234 AH departure.
+- "بکھروی": re-checked at high zoom: the kaf has a single stroke (ک, not گ); read Bakhrawi. The brackets are the original's.
 - "شکار بند": saddle-strap (the strap at the saddle); rendered "saddle-strap".
-- "ص:۱۷۹-۱۷۸" printed in that order.
-- Footnote (3) year "۱۳۹۷ھ" read from small type; may be ۱۳۹۴.
+- "ص:۱۷۹-۱۷۸": the visual order of the page range is ambiguous in RTL setting; English gives it ascending, pp. 178–179.
 
 ## PDF p. 96
 
@@ -711,15 +709,18 @@
 ## PDF p. 97
 
 - Page numbering: this page is printed 91, the previous PDF page (096) 92. Together with PDF 094 (printed 90) and 095 (printed 89), the running-header numbers come in swapped pairs (88, 90, 89, 92, 91, ...). The text runs continuously in PDF order (096 ends "سئی ندی کی طرف", this page begins "دیکھ رہے ہیں"), so the PDF order is correct and only the header numbers are swapped.
-- Footnotes: markers (1), (2), (3) in the body; only (1)–(2) printed, and they do not fit (Mihr's quotation would not be sourced to *Sirat-e Mustaqim*). The long footnote (3) printed on PDF 095 (printed 89), about the departure from Delhi in Sha'ban/Jumada al-Akhira 1234 AH, fits marker (3) here exactly.
+- Footnote mapping (verified): markers (1)–(3) here belong to footnotes (1)–(3) printed on p. 89 (PDF 095). Footnote (1) printed here (*Sirat-e Mustaqim*, p. 3) belongs to marker (1) on p. 94 (PDF 098, the *Sirat-e Mustaqim* quotation); footnote (2) (*Masnawi Silk-e Nur*, p. 5) belongs to marker (2) on p. 93 (PDF 099, end of the Masnawi quotation). Labelled accordingly.
 - "ڈھائی سال کا فصل": "a gap of about two and a half years" (Sha'ban 1234 to Muharram 1237).
 
 ## PDF p. 98
 
-- Serious print defect: the opening verses of the *Masnawi Silk-e Nur* quotation (which continues at the top of the next PDF page, printed 93) have been printed on top of the footnotes, so two layers of type overlap in the footnote area. Only fragments of the verses ("کہ اس سے ہنسا باغ دیں، کھل کھلا", "ایک گل ... ہے کھلا", "کہ اس کے بیان سے زباں", "نام خدا", "بے شمار", "گو ہیں ہزار") and of the footnotes can be read. Both are transcribed with [illegible] for the obscured parts; the verse fragments' arrangement into hemistichs is my reconstruction and is uncertain. A clean copy of the journal is needed for this page.
-- Footnote (1) readings: "مکتوب شاہ مخصوص اللہ", the title "شاہ محمد اسماعیل دہلوی اور تقویۃ الایمان", "مولانا زید ابوالحسن", and a page number like "ص:۱۰-۱۳" are visible through the overprint; the content (a letter attributed to Shah Makhsus Allah, called "forged") fits the Shah Makhsus Allah quotation on the next PDF page (printed 93), not this page's marker (1) (the *Sirat-e Mustaqim* quotation).
-- Footnote (3) fits the Hakim Mahmud Ahmad Barakati reference on the next PDF page.
-- Page numbering: printed 94; next PDF page (099) is printed 93 (same swapped-pair pattern as 89/90 and 91/92). Text runs continuously in PDF order.
+- Serious print defect: the opening verses of the *Masnawi Silk-e Nur* quotation (which continues at the top of PDF 099, printed 93) are printed on top of the footnotes, two layers of type overlapping. Re-read in the verification pass from the 300-dpi crops p098-zoom1/2/3. Recovered with reasonable confidence: hemistich 1 "وہ ہیں ... نام خدا ... بے شمار" (the word between ہیں and نام is a kaf/ta-shaped group fused with نام, unreadable); hemistich 2 "اور اک شاخ کے سب ... گو ہیں ہزار" ("شاخ" read from a shin/alif/kha shape with the dots lost; the word after "سب" is a ہ/ط/ے-shaped cluster, perhaps "پتے" or "بوٹے", not confirmed); hemistich 3 "... میں اک گل ... ہے کھلا" (over fn. 2); hemistich 4 "کہ اس سے ہنسا باغ دیں، کھل کھلا" (clear); last visible hemistich "... کے بیان سے زباں" (over fn. 3; the earlier reading "کہ اس کے بیان" is not supported: only "...ل کے بیان سے زباں" is visible). At least one hemistich is wholly lost under the footnote text. I do not know the text of this Masnawi well enough to confirm anything from memory, so nothing has been supplied from outside the page. A clean copy of the journal is still needed.
+- Footnote (1), re-read: "مکتوب شاہ مخصوص اللہ، مشمولہ" ("مشمولہ" fairly clear under the overprint), then a quoted title ending "...اسماعیل دہلوی اور تقویۃ الایمان", "مولانا زید ابوالحسن فاروقی", "ص:۱۰" and "طبع اول". The earlier "ص:۱۰-۱۳" is not supported: only "۱۰" is visible. The first word of the title is obscured; the similar footnote on PDF 018 gives the title as "مولانا اسماعیل دہلوی اور تقویۃ الایمان" (Delhi 1984/1404), which suggests the same here, but it is not legible, so [illegible] is kept.
+- Footnote (2): "شاہ ولی اللہ اور ان کا خاندان، ص" and "لاہور" visible; page number and year illegible under "ایک گل ... ہے کھلا".
+- Footnote (3): fully legible except the word before "حکیم محمود احمد برکاتی" (probably "از", obscured).
+- Footnote (4): only the number is printed.
+- Footnote mapping (verified): marker (1) here (Sirat-e Mustaqim) belongs to footnote (1) printed on p. 91 (PDF 097). Footnotes printed here belong to markers on the following pages: (1) Shah Makhsus Allah letter -> marker (1) on p. 93; (2) Barakati's *Shah Wali Allah aur un ka Khandan* -> second marker (2) on p. 93 ("حکیم محمود احمد برکاتی کی ایک(۲) اطلاع"); (3) Barakati's *Fazl-e Haqq Khairabadi aur San Sattawan* -> marker (3) on p. 96 (the Barakati quotation); (4) -> marker (4) on p. 96 (Badayuni quotation), text missing.
+- Page numbering: printed 94; next PDF page (099) is printed 93 (same swapped-pair pattern). Text runs continuously in PDF order.
 - The *Sirat-e Mustaqim* Persian is translated directly (the author gives no Urdu rendering). "ملازمان" is the Persian honorific way of referring to a great person ("his eminence", lit. "his attendants"). "سبط اکبر": the elder grandson [of the Prophet ﷺ], i.e. Hasan.
 - "تالیف، کو" transcribed with the stray comma as printed.
 
@@ -728,68 +729,70 @@
 - The verses are the continuation of the *Masnawi Silk-e Nur* quotation whose opening couplets are overprinted on the footnote area of PDF p. 098 (printed 94). Transcribed as couplets, hemistichs separated by "۔۔۔".
 - "ولایت ہے جام اور نبوت ہے مُل": "مل" read as mul (wine). "بوم و زاغ": owl and crow; "ہما": the huma, auspicious bird.
 - The boxed heading "تقویۃ الایمان کے شاہ محمد اسماعیل کے زمانۂ حیات کے لکھے ہوئے نسخے" is inset into the paragraph (as on PDF p. 085), interrupting the sentence "نیز شاہ مخصوص اللہ ... سے بھی"; transcribed where printed.
-- Footnotes: markers (2), (1), (2) in the body; only (1) printed (*Sirat-e Sayyid Ahmad Shahid*, p. 177), which fits neither the Shah Makhsus Allah quotation nor this page well (it would fit the Hajj narrative on PDF 096–097). The footnote matching the Shah Makhsus Allah quotation is printed (garbled) as footnote (1) on PDF p. 098.
-- "سیدا صاحب": printed thus (typo for سید صاحب); transcribed as printed.
+- Footnote mapping (verified): marker (2) after the verses -> footnote (2) printed on p. 91 (*Masnawi Silk-e Nur*, p. 5); marker (1) (Shah Makhsus Allah) -> footnote (1) printed on p. 94; marker (2) (Barakati) -> footnote (2) printed on p. 94 (*Shah Wali Allah aur un ka Khandan*, a work of Barakati). Footnote (1) printed here (*Sirat-e Sayyid Ahmad Shahid*, p. 177) belongs to marker (1) on p. 96 (Nadwi's statement on the stay at Muradabad and arrival at Rampur).
+- "سیدا صاحب": printed thus in the second line of the paragraph (the first line has "سید صاحب"); typo, transcribed as printed. Last verse re-checked at zoom: both hemistichs read "آمیں کرو" (repeated rhyme word, as printed).
 - "کُھل گیا": the subject is implicit; "[to him]" supplied. The author marks the attribution "(بعض اصحاب کے بقول)" because he regards the writing as forged (see p. 94 fn. 1).
 - Page numbering: printed 93 after a page printed 94 (swapped pair); text continuous.
 
 ## PDF p. 100
 
-- No footnotes are printed on this page, although the body has markers (3), (4) and (1). Presumably they are printed on a following page (footnotes in this article are repeatedly displaced).
+- No footnotes are printed on this page. Footnote mapping (verified): marker (3) -> footnote (3) printed on p. 94 (Barakati, *Fazl-e Haqq Khairabadi aur San Sattawan*, p. 103); marker (4) -> footnote (4) printed on p. 94 (number only, text missing); marker (1) -> footnote (1) printed on p. 93 (*Sirat-e Sayyid Ahmad Shahid*, p. 177).
 - Page numbering: printed 96 after PDF 099 printed 93; the text runs on without a break from PDF 099 ("حکیم برکاتی صاحب نے" → "اپنی ایک اور تالیف میں"). Following the swapped-pair pattern, PDF 101 is presumably printed 95.
 - "۳۳-۱۲۳۲ھ" printed thus (= 1232–33 AH), although the quotation itself says 1233 AH / 1818 CE.
+- "جمادی الاخریا شروع رجب" printed thus (for "جمادی الاخریٰ یا"); now transcribed as printed (it had been silently normalised).
+- "دو چار روز": idiomatic "a few days" (was "two or four days").
 - "سنہ تالیف ۱۲۳۴ھ۔ خیال کرتے تھے": the full stop after ھ is printed mid-sentence; transcribed as printed.
 - "اس کی تقویۃ الایمان کے نسخے، مکتوبہ رمضان المبارک ۱۲۳۳ھ سے ... تردید": the copy dated Ramadan 1233 AH is presumably the one described later in the article.
 - "ایسے سامانوں سے سیر و سیاحت کرتے پھرتے تھے": Fazl-e Rasul's sentence in archaic, compressed Urdu; translated literally.
 
 ## PDF p. 101
 
-- Printed page number is 95, although the preceding PDF page (100) is printed 96 and the text runs on continuously from PDF p. 100 ("جن کے" → "ذریعہ سے"). The printed number appears to be a misprint or the pages were numbered out of order; I record what is printed.
-- No footnote markers (۱)/(۲) are visible in the body of this page. The footnote blocks in this part of the journal are displaced: footnote (1) here (Matraq al-Hadid by Aziz al-Din Muradabadi) fits marker (1) on PDF p. 103 (printed 97), where the Rampur copy is said to have been seen and described by Maulvi Aziz al-Din Muradabadi; footnote (2) (*Urdu Nasr ke Irtiqa men Ulama ka Hissa*, a work of Muhammad Ayyub Qadiri) fits marker (2) on PDF p. 103 (Prof. Muhammad Ayyub Qadiri's mention of the Badayun copy). Transcribed and translated where printed.
-- "ص:۷۳-۷۴": digits small; read as pp. 73–74.
-- "پہلے ۱۲۲۷ھ کی قطعی تاریخ": translated literally as "a definite date before 1227 AH"; the sense may be "a definite date [of composition], earlier than 1227".
+- Printed page number is 95, although the preceding PDF page (100) is printed 96; the text runs on continuously ("جن کے" → "ذریعہ سے"). Kept as printed; the (Tr.) footnote p95-tr1 tells the reader the original's numbering is out of order (verifier).
+- No footnote markers on this page (checked against the image). Footnote (1) (Matraq al-Hadid of Aziz al-Din Muradabadi) belongs to marker (1) on printed p. 97 (PDF 103), where the Rampur copy is said to have been seen and described by Maulvi Aziz al-Din Muradabadi; footnote (2) (*Urdu Nasr ke Irtiqa men Ulama ka Hissa*, by Muhammad Ayyub Qadiri) belongs to marker (2) on p. 97 (Ayyub Qadiri's mention of the Badayun copy). Each footnote now opens with a (Tr.) pointer.
+- "ص:۷۳-۷۴": printed "۷۴-۷۳", i.e. pp. 73–74.
+- "پہلے ۱۲۲۷ھ کی قطعی تاریخ کا تعین مشکل ہے": rendered "difficult to fix a definite date earlier than 1227 AH"; the sense may also be "difficult to fix 1227 AH itself as definite". 
 - "تالیف کی فوراً بعد" printed so (for "کے"); transcribed as printed.
 
 ## PDF p. 102
 
 - "نواب حسن صدیق حسن" printed so (presumably for نواب صدیق حسن, i.e. Nawab Siddiq Hasan Khan Qannauji); transcribed as printed, English keeps it and adds a bracketed identification.
 - "ذخیرہ مخطوطات دیکھا ہے" (no "میں") transcribed as printed.
-- No footnote markers appear in the body of this page. Footnote (1) (Ghulam Muhammad son of Sayyid Ahmad) belongs to the Lahirpur copy described on PDF p. 103 (printed 97); footnote (2) (copy with Patwari Israr Ahmad of Nakur) belongs to a later description. The footnote blocks in this part of the journal appear displaced relative to their markers.
-- Quran: al-An'am 6:136 (identified; Arabic as printed matches the opening of the verse).
+- No footnote markers in the body of this page (checked). Footnote (1) (Ghulam Muhammad son of Sayyid Ahmad) belongs to the second marker (1) on printed p. 97 (PDF 103), after the Lahirpur colophon; footnote (2) (copy with Patwari Israr Ahmad of Nakur) belongs to marker (2) on the second page printed 98 (PDF 104), the Nakur copy. Both footnotes now open with a (Tr.) pointer; the two pages numbered 98 are distinguished as "first"/"second" in the English.
+- Quran: al-An'am 6:136 (opening words, checked with lookup_quran_ayah; Arabic as printed matches).
 - "لکاتبہ" rendered "li-katibihi [by its scribe]".
-- Footnote mapping (checked across the batch): footnote (2) here (copy held by Patwari Israr Ahmad of Nakur) belongs to marker (2) on PDF p. 104 (the Nakur copy). Footnote (1) (Ghulam Muhammad son of Sayyid Ahmad) fits the colophon marker (1) on PDF p. 103.
+- Ramadan 1233 AH began c. 5 July 1818, so "15 July 1818" is within the month.
 
 ## PDF p. 103
 
-- Footnote displacement: the footnotes printed on this page (Khuda Bakhsh Patna catalogue; Delhi Urdu manuscripts / Naziriyya Library) do not fit this page's markers. The markers here fit the footnotes printed on PDF p. 101 (Matraq al-Hadid → Aziz al-Din Muradabadi; Ayyub Qadiri's book) and p. 102 (fn 1: Ghulam Muhammad son of Sayyid Ahmad → the colophon marker). I have keyed the printed footnotes to this page's markers by number as printed, and flagged the mismatch here; the editor may want to re-attach them.
-- "اصرف یہ الفاظ": printed with what looks like an extra alif (for "صرف"); transcribed as printed, translated "only".
+- Footnote displacement (checked against the images of PDF 101–105): the markers on this page are served by footnotes printed elsewhere: (1) Rampur copy / Aziz al-Din → footnote (1) on p. 95 (PDF 101, *Matraq al-Hadid*); (2) Badayun copy / Ayyub Qadiri → footnote (2) on p. 95; second (1) after the Lahirpur colophon → footnote (1) on the first p. 98 (PDF 102, Ghulam Muhammad son of Sayyid Ahmad). The footnotes printed here (Khuda Bakhsh Patna catalogue; *Dihli ke Urdu Makhtutat* / Naziriyya Library) belong to the first two markers on p. 99 (PDF 105: Patna and Naziriyya copies). The English now says so in (Tr.) pointers.
+- "اصرف یہ الفاظ": printed with an extra alif (for "صرف"); transcribed as printed, translated "only".
 - "باندا من ممالیک دکھن": Banda is in Bundelkhand, not the Deccan; transcribed and translated as written.
-- "صلاح الدین احمدی": reading of the final letter uncertain (may be احمد).
+- "صلاح الدین احمدی": as printed.
 - "مقام" in the colophon translated "residence"; it could also simply mean "place of".
+- Dates as printed: 5 Jumada al-Thani 1239 = "Tuesday 10 February 1824" (tabular conversion gives c. 6 Feb 1824; 10 Feb 1824 was a Tuesday); 10 Shawwal 1240 = "19 May 1825" (tabular c. 28 May 1825). Kept as printed.
 
 ## PDF p. 104
 
-- Printed page number is 98, the same as PDF p. 102. Footnote keys use "p98b" to keep them distinct from PDF p. 102's "p98".
-- Only marker (2) is visible in the body (after the Nakur copy). Footnote (1) has no visible marker on this page; it may belong to the Amroha or another copy description (footnote displacement as on pp. 101–103). The Nakur copy fits footnote (2) on PDF p. 102 (copy held by Patwari Israr Ahmad of Nakur) better than the footnote (2) printed here.
-- "رجب ۱۲۴۱ھ [۲ مارچ ۱۸۲۶ء]": the author's square brackets kept; the colophon itself says 22 Rajab 1241.
-- "یک نیم پاس روز باقی ماندہ": "pas" = a watch (pahar) of about three hours; rendered "one and a half watches of the day remaining".
-- "بست دوم" read as بست دوم (twenty-second).
-- Footnote mapping (checked across the batch): the Nakur marker (2) here is served by footnote (2) on PDF p. 102. The two footnotes printed here fit the second pair of markers on PDF p. 105: (1) Mushfiq Khwaja's *Ja'iza* → the Karachi copy (Ayyub Qadiri's collection); (2) *Tazkira-e Shah Muhammad Ismail* (by Nasim Ahmad Faridi) → the Azad Library copy reported by Maulana Nasim Ahmad Faridi.
+- Printed page number is 98, the same as PDF p. 102. Footnote keys use "p98b"; in the English the two are called "the first/second page numbered 98".
+- Only marker (2) is in the body (after the Nakur copy); it is served by footnote (2) on the first p. 98 (PDF 102: copy held by Patwari Israr Ahmad of Nakur). The two footnotes printed here belong to the second pair of markers on p. 99 (PDF 105): (1) Mushfiq Khwaja's *Ja'iza* → the Karachi copy (Persian couplet marker); (2) *Tazkira-e Shah Muhammad Ismail* (Nasim Ahmad Faridi) → the Azad Library copy reported by Faridi. Checked against the images; (Tr.) pointers added.
+- "رجب ۱۲۴۱ھ [۲ مارچ ۱۸۲۶ء]": the author's square brackets kept; 22 Rajab 1241 = Thursday 2 March 1826 (consistent with the colophon's Thursday).
+- "یک نیم پاس روز باقی ماندہ": "pas" = a watch (pahar) of about three hours.
+- "بست دوم" read as بست دوم (twenty-second), confirmed in the image.
+- 23 Dhu al-Hijja 1354 = c. 17 March 1936: consistent.
 
 ## PDF p. 105
 
-- The first line continues no. 8 (Khuda Bakhsh, Patna copy) from PDF p. 104: "...تقویۃ الایمان کا ۱۲۴۱ھ کا لکھا / ہوا ایک کرم خوردہ نسخہ موجود ہے". The English is shaped to join p. 104's "[there is] a [copy of] Taqwiyat al-Iman written in 1241 AH".
-- No footnotes printed on this page; see footnote displacement note in batch notes.
-- Dates as printed: "(۳ دسمبر ۱۸۲۷ء)" for 11 Jumada II 1243 (the correct equivalent is c. 30 December 1827; possibly "۳۰" with a dropped digit). Karachi copy: body says "۷ ربیع الاول ... [۳ ستمبر ۱۸۲۸ء]", colophon says "ہفتم شہر ربیع الاخر"; I kept both as printed.
+- The first line continues no. 8 (Khuda Bakhsh, Patna copy) from PDF p. 104, whose English now ends "holds a copy of *Taqwiyat al-Iman* written in 1241 AH:".
+- No footnotes are printed on this page. Its four markers are served (checked against the images) by: first (1)/(2) ← footnotes (1)/(2) on p. 97 (PDF 103: Khuda Bakhsh catalogue; *Dihli ke Urdu Makhtutat*/Naziriyya); second (1)/(2) ← footnotes (1)/(2) on the second p. 98 (PDF 104: Mushfiq Khwaja's *Ja'iza*; *Tazkira-e Shah Muhammad Ismail*). The English states this in (Tr.) pointers after each marker.
+- Dates as printed: "(۳ دسمبر ۱۸۲۷ء)" for 11 Jumada II 1243 (tabular conversion: 30 December 1827; possibly "۳۰" with a dropped digit). Karachi copy: body says "۷ ربیع الاول ... [۳ ستمبر ۱۸۲۸ء]", colophon says "ہفتم شہر ربیع الاخر ... یوم جمع"; 7 Rabi al-Akhir 1244 = Friday 17 October 1828, so the colophon is self-consistent and the body's month and Gregorian date are doubtful. Kept as printed.
 - "یوم جمع" (for جمعہ) printed so; translated Friday.
 - Persian couplet transcribed with a wide gap between hemistichs as printed.
-- Footnote mapping (checked across the batch): first (1)/(2) markers ← footnotes on PDF p. 103; second (1)/(2) markers ← footnotes on PDF p. 104 (Mushfiq Khwaja's *Ja'iza*; *Tazkira-e Shah Muhammad Ismail*).
 
 ## PDF p. 106
 
 - The heading "تقویۃ الایمان کے شاہ اسماعیل شہید سے انتساب پر بے بنیاد شبہات" is set in a box inset at the right of lines 3–5; the sub-heading "برسبیل تذکرہ" follows. I treated the box text as a section heading (##), which is how it functions.
-- "مصنف کی حیات کے اور اس کی تالیف پر": syntax slightly elliptical; rendered "since the author's lifetime and since its composition".
-- "چار چار سو مخطوطات": rendered "four hundred manuscripts at a time" (distributive); could mean "collections of four hundred manuscripts each".
+- "مصنف کی حیات کے اور اس کی تالیف پر آج جب کہ تقریباً دوسو سال گزر گئے ہیں اس قدر نسخے موجود ہیں": elliptical; "مصنف کی حیات کے" qualifies the copies (copies from the author's lifetime), and the two hundred years are counted from its composition. Verifier corrected the English accordingly.
+- "چار چار سو مخطوطات": distributive; rendered "manuscripts by the four hundred".
 - The page ends mid-sentence ("...علاوہ خود"); continued on PDF p. 107 ("حضرت شاہ ولی اللہ نے بھی ... پڑھا تھا"). The English is shaped so the subject "Hazrat Shah Wali Allah himself" falls on p. 101.
 
 ## PDF p. 107
@@ -802,90 +805,87 @@
 
 ## PDF p. 108
 
-- No footnote markers visible in the body of this page; footnote (2) clearly relates to this page's account of the Matba'-e Ahmadi edition; footnote (1) (Waqa'i-e Ahmadi, Nadwa copy) probably supports the statement that Sayyid Abd Allah was a companion of Shah Ismail on the Hajj journey.
-- "چار نسخوں کا پہلے علم ہے" printed so (perhaps for "مجھے علم ہے"); translated "I know of".
-- "خط نستعلیق کے اردو ٹائپ پر چھپا ہے": the Matba'-e Ahmadi used Urdu nasta'liq movable type; "مروج اور ہندوستان بھر میں منقول" translated literally.
+- No footnote markers in the body of this page (checked). Footnote (1) (*Waqa'i-e Ahmadi*, Nadwa copy) belongs to marker (1) on p. 103 (PDF 109), after Maulana Muhammad Ja'far Bastawi's words on the Sayyid's printed shajara; footnote (2) (the four known copies of the Matba'-e Ahmadi printing) belongs to marker (2) at the top of p. 104 (PDF 110), on the books of Maulana Shahid being printed in thousands. This follows the pattern of the surrounding pages (footnotes printed one or two pages before their markers); the attachment of (2) is by content and position, and is the only marker (2) available. (Tr.) pointers added.
+- "چار نسخوں کا پہلے علم ہے" printed so (zoomed crop; perhaps for "مجھے علم ہے"); translated "I know of".
+- "مروج اور ہندوستان بھر میں منقول" rendered "current in Calcutta and imitated throughout India".
 - The title-page reproduction begins at the foot of this page ("تقویۃ الایمان", centred, large type) and continues on PDF p. 109.
-- Footnote mapping: footnote (1) (*Waqa'i-e Ahmadi*) may instead serve the Bastawi quotation marker (1) on PDF p. 109; footnote (2) (the four Matba'-e Ahmadi copies) may serve marker (2) at the top of PDF p. 110. Neither attachment is certain.
 
 ## PDF p. 109
 
 - Title page: the first line reads "اس کتاب میں" and the second "اور حدیثوں کا ذکر ہے" — a word (presumably "آیتوں", "verses") seems to be missing between them in this reproduction; transcribed as printed, not supplied in the English.
 - "شجرہ": the printed spiritual genealogy (shajara) of the Sayyid's Sufi line; rendered "genealogy [of the spiritual line]".
-- "جو مولانا نے ... لکھتے ہیں" grammar as printed.
-- Footnote (2) has no marker on this page; it seems to belong to a passage (probably on PDF p. 110) quoting a source about the Royal Asiatic Society printing.
-- "مولانا زید صاحب": presumably Maulana Abu al-Hasan Zayd Faruqi, author of *Maulana Muhammad Ismail aur Taqwiyat al-Iman*; not expanded in the English.
-- Footnote mapping (checked across the batch): footnote (1) here (Qamar al-Nisa's book on Fazl-e Haqq Khairabadi, pp. 187–188) is the source of the Arabic quotation marked (1) on PDF p. 110; footnote (2) (Zayd Faruqi's book, p. 51, on Zayd's partial translation) serves marker (2) on PDF p. 111.
+- "جو مولانا نے ... لکھتے ہیں" grammar as printed; the English is restructured.
+- "مولانا زید صاحب": Maulana Abu al-Hasan Zayd Faruqi, author of *Maulana Muhammad Ismail aur Taqwiyat al-Iman*; not expanded in the English.
+- Footnote mapping (checked against the images of PDF 108–111): the marker (1) here (Bastawi's words) is served by footnote (1) on p. 102 (*Waqa'i-e Ahmadi*). Footnote (1) printed here (Qamar al-Nisa's book on Fazl-e Haqq Khairabadi, pp. 187–188) is the source of the Arabic quotation marked (1) on p. 104 (PDF 110); footnote (2) (Zayd Faruqi's book, p. 51, on Zayd's partial translation) serves marker (2) on p. 105 (PDF 111), after Zayd's Urdu translation. (Tr.) pointers added.
 
 ## PDF p. 110
 
-- Footnote displacement continues: the footnotes printed on PDF p. 109 (printed 103) fit this page's markers — (1) *Al-'Allama Fazl Haqq Khairabadi ma'a Tahqiq Kitab al-Thaura al-Hindiyya*, pp. 187–188, for the Arabic quotation, and (2) Zayd Faruqi's *Maulana Muhammad Ismail aur Taqwiyat al-Iman*, p. 51, which explicitly comments on the translation of this Arabic passage. The footnotes printed here (Sayyid Muhammad Salim's book; "this translation was published again") belong to markers on a following page. I keyed them by their printed numbers to this page's markers, which is mechanically correct but not substantively.
+- Footnote mapping (checked against the images of PDF 108–112): marker (2) at the top of this page is served by footnote (2) on p. 102 (PDF 108: the four known copies of the Matba'-e Ahmadi printing); marker (1) after the Arabic quotation is served by footnote (1) on p. 103 (PDF 109: Qamar al-Nisa's book, pp. 187–188). The two footnotes printed here belong to markers (1) and (2) on p. 106 (PDF 112): (1) Sayyid Muhammad Salim's *Maghribi Zabanon ke Mahir Ulama* → Mir Shahamat Ali's English translation in the Asiatic Society's journal; (2) "this translation was later published two or three more times" → the book edition of that translation. (Tr.) pointers added.
 - "پچھلے بارہ، پندرہ سال (اب سے تیس بتیس) قبل": internally inconsistent as printed (12–15 years vs. 30–32 years, apparently an updated parenthesis); translated literally.
-- Arabic quotation contains Urdu-script words ("رائل ایشیاتك سوسائٹی", "سنگھ") and a Latin-script "Royal Asiatic Society", kept as printed; "قدوزّعوا" printed without a space.
+- Arabic quotation contains Urdu-script words ("رائل ایشیاتك سوسائٹی", "سنگھ") and a Latin-script "Royal Asiatic Society", kept as printed; "قدوزّعوا" printed without a space. Translation checked against the Arabic.
 - "مولانا زید ابوالحسن": the order of the name is as printed (elsewhere "مولانا زید صاحب").
-- Footnote mapping (checked across the batch): the two footnotes printed here belong to the markers on PDF p. 112: (1) Sayyid Muhammad Salim's *Maghribi Zabanon ke Mahir Ulama* → Mir Shahamat Ali's English translation; (2) "this translation was later published two or three more times" → the book edition of that translation.
 
 ## PDF p. 111
 
-- No footnotes printed on this page.
+- No footnotes printed on this page. Marker (2) is served by footnote (2) printed on PDF p. 109 (printed p. 103: Zayd Faruqi, *Maulana Muhammad Ismail aur Taqwiyat al-Iman*, p. 51); marked in the English per the footnote policy.
 - "شعبان ۱۲۴۸ء" printed with ء (CE sign) for a Hijri date; rendered "1248 AH" in English, transcribed as printed.
-- "اسی مطبع سے سب سے پہلے "الفوز الکبیر" تھی" — verb elliptical; rendered "the very first [book] from this press was".
+- "اسی مطبع سے سب سے پہلے "الفوز الکبیر" تھی" — verb elliptical (perhaps چھپی omitted); rendered "it was from this press that *Al-Fauz al-Kabir* first [appeared]".
 - Date of the Matba'-e Ahmadi edition: here "۱۲۴۲ھ/ ۲۸-۱۸۲۷ء", whereas PDF p. 108 has "[مطابق ۲۷-۱۸۲۶ء]"; both transcribed as printed.
-- "میر امّن کی، "گنج خوبی"": stray comma as printed.
+- "میر امّن کی، "گنج خوبی"": the print has a doubled comma (،،) before the title, apparently an opening quotation mark set wrongly; transcribed with one comma.
 
 ## PDF p. 112
 
 - "میر شہادت علی" printed so; the translator is generally known as Mir Shahamat Ali (میر شہامت علی). Rendered "Mir Shahadat Ali [i.e. Mir Shahamat Ali]".
 - "۱۸۲۴ء": clearly printed so. The English translation by Mir Shahamat Ali actually appeared in the Journal of the Royal Asiatic Society in 1852; the author's date may be a misprint. Left as printed.
-- Marker (1) is placed after "۱۸۵۴ء میں" but footnote (1) is about the number of printings (Khokhar Library), which fits the last paragraph instead; kept as placed.
+- "۱۸۲۴ء" and "۱۸۵۴ء" re-checked in a zoomed crop: printed so.
 - "(لاہور ۱۹۸۱ھ)": the Hijri sign is printed with a Gregorian year; marked [sic].
 - "اثر ونفوذ اندازہ کہا جاسکتا ہے" printed so (for "کا اندازہ کیا جاسکتا ہے"); translated by sense.
 - "سوا سو ڈیڑھ سو" = 125–150; the earlier "سو ڈیڑھ سو" = 100–150.
-- Footnote mapping (checked across the batch): this page's markers (1)/(2) are served by the footnotes on PDF p. 110 (Sayyid Muhammad Salim; the translation's later reprints). Of the footnotes printed here, (2) (Shirani's letters, p. 252) fits marker (2) on PDF p. 114 (Shirani's letter to Dr. Sadiq Husain); (1) (Khokhar Library's 150 printings) has no clear marker.
+- Footnote mapping (verified from the images): this page's markers (1)/(2) are served by the footnotes printed on PDF p. 110 = printed p. 104 (Sayyid Muhammad Salim's book on Mir Shahamat Ali; the later reprints of the translation). Footnote (1) printed here (Khokhar Library's 150 printings) belongs to marker (1) on PDF p. 113 = printed p. 107 ("Allah alone knows how many editions..."); footnote (2) (Shirani's letters, p. 252) belongs to marker (2) on PDF p. 114 = printed p. 108 (Shirani's letter to Dr. Sadiq Husain).
 
 ## PDF p. 113
 
-- Footnote (2) has no marker on this page; it refers to a "press referred to above" (Matba'-e Siddiqi), which is presumably discussed on PDF p. 114 (displaced footnote).
+- Footnote mapping (verified from the images): marker (1) on this page is served by footnote (1) printed on PDF p. 112 = printed p. 106 (Khokhar Library's 150 printings). Both footnotes printed here belong to PDF p. 115 (printed "190" for 109): (1) Atiq Siddiqi / Nadir Ali Khan → the Matba'-e Mustafa'i 1853 listing; (2) the first press named Matba'-e Siddiqi → marker (2) after "مطبع صدیقی".
 - "صوبہ شمالی اور مغربی": title printed so (for صوبہ شمال مغربی, North-Western Provinces); translated by sense with the Urdu title transliterated as printed.
 - "شاعتیں" printed so (for اشاعتیں); transcribed as printed.
 - "کارخانوں": rendered "factories" in quotation marks since the author flags it as a period term.
 
 ## PDF p. 114
 
-- Footnote (1) has no marker on this page; its content (works defending the attribution of *Taqwiyat al-Iman*) fits the discussion of the "doubts" earlier (displaced footnote). Footnote (2) is attached to the marker after "تذکرہ" as printed.
 - "۱۸۵۷ء میں کلکتہ کی مطبوعہ": printed 1857, although the section concerns 1257 AH / 1841 CE; possibly a misprint for ۱۲۵۷ھ. Transcribed and translated as printed.
 - Heading "مطبع کریم" vs body "مطبع کریمی": both as printed.
-- "۷۴ صفحات": the second digit is small; could be ۷۵. Chose ۷۴.
+- "۷۴ صفحات": confirmed ۷۴ in a zoomed crop.
+- Heading 3: the press name is printed "وحیدة الاخبار" (with ة; zoomed crop), here and on PDF p. 115; rendered "Wahidat al-Akhbar". Batch 121–140 uses "Wahid al-Akhbar": check what PDF pp. 121ff. actually print before harmonising.
 - "مترجم (Our Indian Muslim) "ہمارے ہندوستانی مسلمان"": W. W. Hunter's *The Indian Musalmans*; the author's Latin title kept as printed.
-- Footnote mapping (checked across the batch): marker (2) here (Shirani's letter) is served by footnote (2) on PDF p. 112 (*Maktubat-e Mahmud Ahmad Khan Shirani*, p. 252). The footnotes printed here belong to PDF p. 116: (1) works by Zayd Faruqi, Manzur Nomani, Akhlaq Husain Qasmi → "several scholars have mentioned this printing"; (2) Mushfiq Khwaja's *Ja'iza*, p. 123 → the Mushfiq Khwaja quotation on the Matba'-e Muhsini edition.
+- Footnote mapping (verified from the images): marker (2) here (Shirani's letter) is served by footnote (2) on PDF p. 112 (*Maktubat-e Mahmud Ahmad Khan Shirani*, p. 252). The footnotes printed here belong to PDF p. 116: (1) works by Zayd Faruqi, Manzur Nomani, Akhlaq Husain Qasmi → "several scholars have mentioned this printing"; (2) Mushfiq Khwaja's *Ja'iza*, p. 123 → the Mushfiq Khwaja quotation on the Matba'-e Muhsini edition.
 
 ## PDF p. 115
 
-- Printed page number reads "۱۹۰" — evidently a misprint for 109 (follows 108, precedes 110). Recorded as printed in the header comment; footnote keys use "p109sic" to avoid clashing with the real p. 190.
-- Dates as printed: "۲۸ شوال ۱۲۷۰ھ/ ۲۵ جولائی ۱۸۵۵ء" — 28 Shawwal 1270 corresponds to July 1854, not 1855; left as printed.
+- Printed page number reads "۱۹۰" (confirmed in the image) — evidently a misprint for 109. Kept as printed in the [p. 190] marker with a (Tr.) footnote; footnote keys use "p109sic" to avoid clashing with the real p. 190.
+- Markers (1) and (2) are served by the footnotes printed on PDF p. 113 = printed p. 107 (Atiq Siddiqi / Nadir Ali Khan; the first Matba'-e Siddiqi); marked in the English per the footnote policy. No footnotes are printed on this page.
+- Press name printed "وحیدة الاخبار" (with ة) → "Wahidat al-Akhbar".
+- Dates as printed: "۲۸ شوال ۱۲۷۰ھ/ ۲۵ جولائی ۱۸۵۵ء" — 28 Shawwal 1270 corresponds to about 24 July 1854, not 1855; left as printed.
 - "مطبع مطصفائی" printed so in the body (metathesis for مصطفائی); transcribed as printed, translated "Matba'-e Mustafa'i".
 - "راقمہ" (feminine form) printed in the first colophon; rendered "Written by".
 - "چھتہ موم گراں": a locality (Chhatta Mom Garan) in Shahjahanabad/Delhi; transliterated.
 
 ## PDF p. 116
 
-- Footnote (1) printed here concerns the Matba'-e Nizami and does not fit marker (1) on this page (the Matba'-e Siddiqi printing); it belongs to a later page (displaced footnote). Footnote (2) (*Qamus al-Kutub*, a catalogue of the Anjuman-e Taraqqi-e Urdu, Karachi) fits the Mushfiq Khwaja quotation and marker (2) here. Footnote (3) has no marker on this page.
+- Footnote mapping (verified from the images): marker (1) here (several scholars mention the Matba'-e Siddiqi printing) ← footnote (1) printed on PDF p. 114 = printed p. 108 (Zayd Faruqi, Manzur Nomani, Akhlaq Husain Qasmi); marker (2) (Mushfiq Khwaja quotation) ← footnote (2) on PDF p. 114 (*Ja'iza-e Makhtutat-e Urdu*, p. 123). The footnotes printed here belong elsewhere: (1) Matba'-e Nizami → marker (1) on PDF p. 117 = printed p. 111; (2) *Qamus al-Kutub* → marker (2) on PDF p. 118 = printed p. 112 ("known from *Qamus al-Kutub*"); (3) Khalid Saif → marker (3) on PDF p. 118 (Muhyi al-Din Qasuri edition, "according to Muhammad Khalid Saif").
 - "دوسری اشاعت جو اسی ۱۲۹۱ھ میں": the sentence introduces two copies of 1302 AH, but the second is said to be "of this same 1291 AH"; inconsistent as printed (۱۲۹۱ is clear). Translated as printed.
 - "مثل نظامی، نقل نظامی": names under which reprints of the Nizami Quran circulated; transliterated.
-- "یاد ش بخیر" printed with a space; transcribed so.
 - "شائع قرآن مجید کا صحیح ترین نسخہ" ("the most accurate copy of the Quran published") as printed.
-- Footnote mapping (checked across the batch; supersedes the first bullet where they differ): marker (1) here ← footnote (1) on PDF p. 114; marker (2) (Mushfiq Khwaja quotation) ← footnote (2) on PDF p. 114 (*Ja'iza*, p. 123). The footnotes printed here belong elsewhere: (1) Matba'-e Nizami → marker (1) on PDF p. 117; (2) *Qamus al-Kutub* → marker (2) on PDF p. 118 ("known from *Qamus al-Kutub*"); (3) Khalid Saif → marker (3) on PDF p. 118.
 
 ## PDF p. 117
 
-- No footnotes printed on this page.
+- No footnotes printed on this page. Marker (1) is served by footnote (1) printed on PDF p. 116 = printed p. 110 (the Matba'-e Nizami and its Quran); marked in the English per the footnote policy.
 - "فیما یجب حفظ للناظر": title as printed (probably for فیما یجب حفظہ للناظر); transliterated as printed ("Hifz").
-- "مجموعہ رسائل اربعہ ... کے سرورق کا آخری صفحہ": i.e. the back cover; rendered "the last page of the cover".
+- "مجموعہ رسائل اربعہ ... کے سرورق کا آخری صفحہ": i.e. the back cover; rendered "the back cover".
 
 ## PDF p. 118
 
-- No footnotes printed on this page.
-- Dates as printed: heading "قبل ۱۳۳۴ھ" and "وفات ذیقعدہ: ۱۳۳۴ھ", but the body says "۱۳۳۳ھ ... جو مولانا کا سنہ وفات ہے" (clearly ۱۳۳۳ on zoom). Kept both. Heading 13: "۱۳۵۳ھ" and *Ta'id-e Muhammadi* "مؤلفہ ۱۳۵۳ھ", but first publication "۵ ربیع الاول ۱۳۵۲ھ/ جون ۱۹۳۴ء" (June 1934 = 1353 AH). Kept as printed.
+- No footnotes printed on this page. Markers (2) and (3) are served by footnotes (2) *Qamus al-Kutub* and (3) Khalid Saif printed on PDF p. 116 = printed p. 110; marked in the English per the footnote policy.
+- Dates as printed: heading "قبل ۱۳۳۴ھ" and "وفات ذیقعدہ: ۱۳۳۴ھ", but the body says "۱۳۳۳ھ ... جو مولانا کا سنہ وفات ہے" (clearly ۱۳۳۳ on zoom). Kept both. Heading 13: "۱۳۵۳ھ" and *Ta'id-e Muhammadi* "مؤلفہ ۱۳۵۳ھ", but first publication "۵ ربیع الاول ۱۳۵۲ھ/ جون ۱۹۳۴ء" (confirmed in a zoomed crop; 5 Rabi al-Awwal 1352 = 28 June 1933, whereas June 1934 = Rabi al-Awwal 1353). Kept as printed.
 - "پیوستۂ اشاعت ہوئی" printed so (for پیوستۂ اشاعت / زیور اشاعت); translated "was published".
 - Heading 13 calls him "مولانا محمد محمدی" (after his paper *Akhbar-e Muhammadi*); kept.
 - "علماء حنفیہ کے فتاویٰ، شاہ محمد اسماعیل اور تقویۃ الایمان کے متعلق اور خود ..." punctuation ambiguous; read as "fatwas of Hanafi scholars about Shah Muhammad Ismail and Taqwiyat al-Iman, and [a treatise] by Junagarhi himself".
@@ -972,7 +972,7 @@
 ## PDF p. 129
 
 - Footnote displacement verified from the images: marker (1) here is served by the Ghulam Muhammad footnote printed on PDF p. 127 (printed p. 121). The three footnotes printed here belong to markers (1)–(3) on PDF p. 131 (printed p. 125): Shahabadi vs Shahjahanpuri, Khalid Saif's claim, and Abd al-Jabbar Khan.
-- Death date of Din Muhammad Wafa'i re-read in a strongly zoomed crop: the print has ۱۳۲۹ھ (the third digit is ۲, not ۶). He is generally recorded as d. 1369 AH / 1950 CE, so this is probably a misprint. Marked [sic] in English.
+- Death date of Din Muhammad Wafa'i re-read in a strongly zoomed crop: the print has ۱۳۲۹ھ (the third digit is ۲, not ۶). He is generally recorded as d. 1369 AH / 1950 CE, so this is a misprint. Kept as printed, with a (Tr.) footnote [^p123-tr1] (added by the verifier of pp. 131–140 at the caller's request; date checked against published biographies: d. Sukkur, 10 April 1950).
 - "بھانجا راندیری" rendered "Bhanja Randeri" (of Rander, Gujarat; cf. "راندیر" in footnotes).
 - The colon-introduced signature line quoted from the manuscript ("نگاشتہ ...") continues p. 128's sentence.
 
@@ -986,67 +986,50 @@
 
 ## PDF p. 131
 
-- Footnote displacement (two pages) confirmed clearly here: PDF p. 129's notes (1)–(3) match this page's content exactly. The boxed side heading here (*Rashid al-Mu'minin*) probably belongs to PDF p. 133.
-- "اسلوبی عقائد کی تصحیح و تلقین" — "اسلوبی" is odd (perhaps a misprint for "اسلامی"); translated tentatively as "[sound] beliefs [in an accessible] style". Alternative: "Islamic beliefs".
-- "محلّہ احاطہ" rendered Mohalla Ahata (a quarter of Shahabad).
-- Footnote (1) "بعینہٖ" printed as "بعینہ"; transcribed with standard form.
+- "اسلوبی عقائد کی تصحیح و تلقین": "اسلوبی" is printed (checked in a zoomed crop); it makes no sense here and is probably a misprint for "اسلامی". Translated "[Islamic] beliefs".
 
 ## PDF p. 132
 
-- Footnote displacement confirmed again: PDF p. 130's "(1 to 4)" and "(5)" match this page's markers (1)–(5). The Arshi catalogue footnote printed here probably belongs to PDF p. 134.
-- Item numbers in the second list are marked with a printed flower ornament (❁) before the numeral; reproduced with ❁.
-- Item (3) "زینت مستنبطین (کذا)": the author's "(کذا)" = "sic"; rendered "(thus [in the source])".
-- Item 4 title differs between the list ("فی احوال الاصفیاء") and the paragraph ("و احوال الاصفیاء"); transcribed as printed in each.
+- The numbering of the detailed notes (❁) does not follow the first list (e.g. ❁4 is *Qisas al-Anbiya*, list no. 8; ❁5 is the *Sharh-e Aqa'id* translation, list no. 4); kept as printed.
+- Item 8's title differs between the list ("فی احوال الاصفیاء") and ❁4 ("و احوال الاصفیاء"); transcribed as printed in each.
+- "زینت مستنبطین": the letter after ب could be ط or ظ in the print; read ط.
 
 ## PDF p. 133
 
-- Footnote displacement continues (PDF p. 131's notes fit here).
-- The numbering of the detailed notes (❁6 *Nur al-Iman*, ❁7 *Zinat al-Iman*, ❁8 *Rashid al-Mu'minin*) does not follow the numbered list on p. 132 (where *Nur al-Iman* is 5, *Rashid al-Mu'minin* 6, *Zinat al-Iman* 7); kept as printed.
-- Dates read: ۵۰-۱۲۴۵ھ, ۱۸۷۴ء, ۴۹-۱۲۴۸ھ, ۱۲۲۴ھ (all partly overlaid by underline strokes but legible).
-- The quotation from the altered manuscript continues on p. 134.
+- The ❁ numbering (❁6 *Nur al-Iman*, ❁7 *Zinat al-Iman*, ❁8 *Rashid al-Mu'minin*) does not follow the list on p. 126 (5, 7, 6); kept as printed.
+- Two empty L-shaped heading frames are printed on this page (beside the first line and beside "تحریر ہے کہ:"); they are not transcribed.
 
 ## PDF p. 134
 
-- Footnote displacement continues.
-- "تعلیمات شاہ محمد اسماعیل کے ہمنوا" translated "in accord with the teachings of Shah Muhammad Ismail".
 - "ان ترمیمات کی وجہ" (expected "کی وجہ سے"), transcribed as printed.
-- First paragraph after the quotation: the author lists "two reasons" but the second sentence begins "قرین قیاس ہے" without "یا"; translated with "[But]".
 
 ## PDF p. 135
 
-- No footnote block on this page; marker (1) matched to the note printed on PDF p. 133 (displacement pattern).
-- "ہندی ترجمہ": in this 19th-century usage "Hindi" means Urdu; translated "Hindi [i.e. Urdu]".
-- "سلام سنت الاسلام" rendered "the greeting of peace that is the Sunna of Islam".
-- The *Tuhfat al-Ajam* quotation continues on p. 136.
+- No footnotes are printed on this page.
+- An empty L-shaped heading frame is printed beside the quotation from the Raza Library manuscript; not transcribed.
 
 ## PDF p. 136
 
-- Footnote displacement continues.
-- The *Tuhfat al-Ajam* quotation (begun on p. 135) has no opening mark on this page; its closing ”“ printed after "محفوظ رکھے".
+- The *Tuhfat al-Ajam* quotation (begun on p. 135 with "...یہ عرض کرتا ہے کہ، جب") continues here without opening marks; its "جب" (when) clause is never completed in the print. The English keeps the incomplete construction.
 - "تحفة العجم في فقه الامام الاعظم" printed in Arabic (naskh) type within the Urdu.
 - "من حیث المجموعہ" printed thus (for "من حیث المجموع").
-- The Nanautawi quotation has no source reference on this page.
 
 ## PDF p. 137
 
-- No marker in body; the printed footnote (Salar Jung Museum photocopy) likely belongs to PDF p. 139.
-- "بدر منیر" rendered "full moon".
-- "۱۲۵۰ھ [۳۵-۱۸۳۴ء]" — square brackets are the author's.
-- Quotation continues onto p. 138.
+- No footnote marker in this page's body.
+- Empty L-shaped heading frames are printed beside the first paragraph and the first paragraph under the *Tazkir al-Ikhwan* heading; not transcribed.
+- "۱۲۵۰ھ [۳۵-۱۸۳۴ء]": the square brackets are the author's.
 
 ## PDF p. 138
 
-- No footnote block on this page; marker (1) matched to the note printed on PDF p. 136.
-- Quran: "إنّا للّٰه وإنّا اليه راجعون" = al-Baqara 2:156 (well-known; printed form "إنّا للّٰه" for "إنّا لله"). Not checked with a connector.
-- Salar Jung copy date read as "۱۲۶۶ھ/۱۸۵۰ء" (digits partly overlaid by underline); Mirza'i copy "۱۲۶۵ھ/۱۸۵۰ء" (clear). Note the author calls the Mirza'i edition the oldest known, though both give 1850 CE.
-- "ہندی بولی" = Hindi [Urdu] tongue.
-- The final sentence continues onto p. 139 ("قطعۂ [تاریخ]").
+- No footnotes are printed on this page.
+- "اتمام کو پہچانا": printed thus (confirmed in a zoomed crop), evidently a misprint for "پہنچانا"; translated "to bring it to completion".
+- The Mirza'i edition is dated here "۱۲۶۵ھ/۱۸۵۰ء" (clear in a zoomed crop), but its chronogram on p. 139 gives completion on 22 Rabi al-Thani 1266 AH (6 March 1850 CE, which matches 1266, not 1265). Kept as printed; the author's 1265 is probably a slip.
 
 ## PDF p. 139
 
-- End of the article on the copies and editions of *Radd al-Ishrak*, *Taqwiyat al-Iman* and *Tazkir al-Ikhwan* (closing Persian half-verse, from Sa'di's *Gulistan* preface tradition: "لذیذ بود حکایت دراز تر گفتم").
-- No footnote block on this page; marker (1) matched to the footnote printed on PDF p. 137.
-- Heading date "۱۲۷۰ھ" for Matba'-e Siddiqi read with "سنہ" ligature ("سنہ ۱۲۷۰ھ").
+- No footnotes are printed on this page.
+- End of the article on the copies and editions of *Radd al-Ishrak*, *Taqwiyat al-Iman* and *Tazkir al-Ikhwan*. The closing Persian hemistich is a well-known proverbial line; its source was not verified.
 - "(میرٹھ، یوپی) کے ایک ذاتی ذخیرہ": parenthesis placement as printed.
 
 ## PDF p. 140

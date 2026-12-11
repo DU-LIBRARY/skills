@@ -51,7 +51,7 @@
 | زین العابدین (مصحح) | Zain al-Abidin (corrector) |
 | ڈاکٹر صادق حسین / ہمارے ہندوستانی مسلمان (Our Indian Muslim) | Dr. Sadiq Husain / *Hamare Hindustani Musalman* |
 | ازالة الشكوك والأوهام فی العقائد الحقة لأهل الإسلام / شاہ فخر الدین خلف شاہ رفیع الزماں الٰہ آبادی / مطبع قیصری | *Izalat al-Shukuk wa al-Awham fi al-'Aqa'id al-Haqqa li-Ahl al-Islam* / Shah Fakhr al-Din son of Shah Rafi al-Zaman Ilahabadi / Matba'-e Qaisari |
-| مطبع محمدی، وحیدۃ الاخبار / چھتہ موم گراں | Matba'-e Muhammadi, Wahidat al-Akhbar (batch 121–140 has "Wahid al-Akhbar"; harmonise) / Chhatta Mom Garan |
+| مطبع محمدی، وحیدۃ الاخبار / چھتہ موم گراں | Matba'-e Muhammadi, Wahidat al-Akhbar (print has وحیدة with ة on PDF pp. 114, 115 and 121, checked in the images; batch 121–140 should change "Wahid al-Akhbar" to "Wahidat al-Akhbar") / Chhatta Mom Garan |
 | حافظ محمد پیر خاں / عنایت علی، میر امام علی | Hafiz Muhammad Pir Khan / Inayat Ali, Mir Imam Ali |
 | مطبع مصطفائی / میر محمد حسین | Matba'-e Mustafa'i / Mir Muhammad Husain |
 | مطبع صدیقی / سیّد محمد عنایت اللہ / بشارت علی | Matba'-e Siddiqi / Sayyid Muhammad Inayat Allah / Basharat Ali |
@@ -83,7 +83,7 @@ Convention used: presses as "Matba'-e X" (matching batch 121–140); Maulana Zay
   - p102 fn (1) → p103 colophon marker (1); p102 fn (2) → p104 marker (2) (Nakur copy).
   - p103 fns (1),(2) → p105 first markers (1),(2) (Patna / Naziriyya copies).
   - p104 fns (1),(2) → p105 second markers (1),(2) (Karachi / Aligarh copies).
-  - p108 fns: uncertain (perhaps p109 Bastawi marker, p110 top marker (2)).
+  - p108 fn (1) → p109 marker (1) (Bastawi / *Waqa'i-e Ahmadi*); p108 fn (2) → p110 top marker (2) (verifier, PDF 101–110: confirmed from the images; the English on pp. 101–110 now carries the (Tr.) pointers required by the footnote policy, and a (Tr.) note on p101 explains the out-of-order page numbers).
   - p109 fn (1) → p110 marker (1) (Arabic quotation); p109 fn (2) → p111 marker (2).
   - p110 fns (1),(2) → p112 markers (1),(2) (Mir Shahamat Ali translation).
   - p112 fn (2) → p114 marker (2) (Shirani's letter); p112 fn (1) unattached.
