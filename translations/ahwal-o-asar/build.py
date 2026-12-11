@@ -1,0 +1,170 @@
+"""Assemble per-page translation files into the finished book.
+
+Reads work/pNNN.md (sections: ### Urdu / ### English / ### Notes) and writes:
+  out/ahwal-o-athar-20-21-en.md      English translation
+  out/ahwal-o-athar-20-21-en.html    styled HTML (input for the PDF)
+  out/ahwal-o-athar-20-21-en.pdf     English PDF (Chromium)
+  out/ahwal-o-athar-20-21-en.docx    Word (pandoc)
+  out/ahwal-o-athar-20-21-ur.md/.pdf Urdu transcription, for checking the reading
+  out/open-notes.md                  unresolved notes left on any page
+
+Usage: python3 build.py [--no-pdf]
+"""
+from __future__ import annotations
+
+import collections
+import html
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+WORK, OUT = ROOT / "work", ROOT / "out"
+SLUG = "ahwal-o-athar-20-21"
+
+ARABIC_SCRIPT = re.compile(r"[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]")
+URDU_PERSIAN_LETTERS = re.compile(r"[پچژگکیےہٹڈڑھۃۂ]")
+SECTION = re.compile(r"^### (Urdu|English|Notes)\s*$", re.M)
+
+TITLE = "Ahwal o Athar, Kandhla — Issue 20–21 (October 2008 – March 2009)"
+SUBTITLE = ("Special issue: Shah Muhammad Ismail Shahid and <em>Taqwiyat al-Iman</em> — "
+            "the agitation raised against them, in the mirror of history and fact")
+EDITOR = "Compiled by Nur al-Hasan Rashid Kandhlawi · Hazrat Mufti Ilahi Bakhsh Academy, Kandhla"
+
+
+def sections(text: str) -> dict[str, str]:
+    parts = SECTION.split(text)
+    out = {}
+    for i in range(1, len(parts) - 1, 2):
+        out[parts[i]] = parts[i + 1].strip()
+    return out
+
+
+def load_pages() -> list[tuple[int, dict[str, str]]]:
+    pages = []
+    missing = []
+    for n in range(1, 221):
+        f = WORK / f"p{n:03d}.md"
+        if not f.exists():
+            missing.append(n)
+            continue
+        pages.append((n, sections(f.read_text(encoding="utf-8"))))
+    if missing:
+        print(f"WARNING: missing pages: {missing}", file=sys.stderr)
+    return pages
+
+
+def check_footnotes(md: str) -> list[str]:
+    problems = []
+    refs = re.findall(r"\[\^([^\]]+)\](?!:)", md)
+    defs = re.findall(r"^\[\^([^\]]+)\]:", md, re.M)
+    dup = [k for k, c in collections.Counter(defs).items() if c > 1]
+    if dup:
+        problems.append(f"duplicate footnote definitions: {dup}")
+    undefined = sorted(set(refs) - set(defs))
+    if undefined:
+        problems.append(f"footnote references without text: {undefined}")
+    unused = sorted(set(defs) - set(refs))
+    if unused:
+        problems.append(f"footnote texts never referenced: {unused}")
+    return problems
+
+
+def mark_rtl(fragment: str) -> str:
+    """Give block elements that are mostly Arabic-script text dir=rtl and a font class."""
+    def fix(m: re.Match) -> str:
+        tag, attrs, inner = m.group(1), m.group(2), m.group(3)
+        text = re.sub(r"<[^>]+>", "", html.unescape(inner))
+        letters = [c for c in text if c.isalpha()]
+        if not letters:
+            return m.group(0)
+        share = sum(bool(ARABIC_SCRIPT.match(c)) for c in letters) / len(letters)
+        if share < 0.6:
+            return m.group(0)
+        cls = "nastaliq" if URDU_PERSIAN_LETTERS.search(text) else "naskh"
+        return f'<{tag}{attrs} dir="rtl" class="{cls}">{inner}</{tag}>'
+    return re.sub(r"<(p|li|td|th|h[1-6])((?:\s[^>]*)?)>(.*?)</\1>", fix, fragment, flags=re.S)
+
+
+CSS = """
+@page { size: A4; margin: 22mm 20mm 24mm 20mm; }
+body { font-family: 'Noto Serif', 'DejaVu Serif', serif; font-size: 11pt; line-height: 1.55; color: #111; }
+h1 { font-size: 20pt; margin: 0 0 6pt; } h2 { font-size: 15pt; margin-top: 22pt; }
+h3 { font-size: 12.5pt; margin-top: 14pt; }
+.titlepage { text-align: center; margin-top: 60mm; page-break-after: always; }
+.titlepage p { font-size: 12pt; }
+.nastaliq { font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif; line-height: 2.3; font-size: 12pt; text-align: right; }
+.naskh { font-family: 'Amiri', 'Noto Naskh Arabic', serif; line-height: 2.0; font-size: 13pt; text-align: right; }
+blockquote { margin: 8pt 18pt; } table { border-collapse: collapse; width: 100%; font-size: 10pt; }
+td, th { border: 1px solid #999; padding: 3pt 5pt; vertical-align: top; }
+.footnotes { font-size: 9.5pt; border-top: 1px solid #999; margin-top: 18pt; }
+.pagemark { color: #777; font-size: 8.5pt; }
+"""
+
+
+def build_html(md_path: Path, html_path: Path, title: str, front: str = "", rtl_doc: bool = False) -> None:
+    frag = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5", str(md_path)],
+                          check=True, capture_output=True, text=True).stdout
+    frag = mark_rtl(frag)
+    frag = re.sub(r"\[(PDF )?p\. ([0-9a-zA-Z]+)\]", r'<span class="pagemark">[\1p. \2]</span>', frag)
+    dir_attr = ' dir="rtl"' if rtl_doc else ""
+    html_path.write_text(
+        f'<!doctype html><html lang="{"ur" if rtl_doc else "en"}"{dir_attr}><head><meta charset="utf-8">'
+        f"<title>{html.escape(title)}</title><style>{CSS}</style></head><body>{front}{frag}</body></html>",
+        encoding="utf-8")
+
+
+def to_pdf(html_path: Path, pdf_path: Path) -> None:
+    js = (
+        "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();"
+        "const p=await b.newPage();await p.goto('file://'+process.argv[1],{waitUntil:'networkidle'});"
+        "await p.pdf({path:process.argv[2],format:'A4',printBackground:true,displayHeaderFooter:true,"
+        "headerTemplate:'<span></span>',footerTemplate:'<div style=\"font-size:8pt;width:100%;text-align:center\">"
+        "<span class=pageNumber></span></div>',margin:{top:'20mm',bottom:'22mm',left:'18mm',right:'18mm'}});"
+        "await b.close();})();"
+    )
+    subprocess.run(["node", "-e", js, str(html_path), str(pdf_path)], check=True)
+
+
+def main() -> None:
+    OUT.mkdir(exist_ok=True)
+    pages = load_pages()
+
+    en = "\n\n".join(s.get("English", f"[PDF p. {n}: English missing]") for n, s in pages)
+    ur = "\n\n".join(f"**[PDF p. {n}]**\n\n" + s.get("Urdu", "[missing]") for n, s in pages)
+    notes = "\n\n".join(f"## PDF p. {n}\n\n{s['Notes']}" for n, s in pages
+                        if s.get("Notes") and s["Notes"].strip().lower().rstrip(".") not in {"none", "-", ""})
+
+    en_md, ur_md = OUT / f"{SLUG}-en.md", OUT / f"{SLUG}-ur.md"
+    en_md.write_text(f"# {TITLE}\n\n{en}\n", encoding="utf-8")
+    ur_md.write_text(f"# احوال و آثار، شمارہ ۲۰–۲۱ — اردو متن (پڑھائی کی جانچ کے لیے)\n\n{ur}\n", encoding="utf-8")
+    (OUT / "open-notes.md").write_text(f"# Open notes left on pages\n\n{notes or 'None.'}\n", encoding="utf-8")
+
+    for p in check_footnotes(en):
+        print("FOOTNOTES:", p, file=sys.stderr)
+
+    words = len(re.findall(r"[A-Za-z]+", en))
+    print(f"pages: {len(pages)}  English words: {words}")
+
+    front = f'<div class="titlepage"><h1>{html.escape(TITLE)}</h1><p>{SUBTITLE}</p><p>{EDITOR}</p>' \
+            '<p style="margin-top:30mm;font-size:10pt">English translation. Page markers [p. N] give the ' \
+            'printed page numbers of the Urdu original.</p></div>'
+    body_md = OUT / f".{SLUG}-en-body.md"
+    body_md.write_text(en, encoding="utf-8")
+    build_html(body_md, OUT / f"{SLUG}-en.html", TITLE, front)
+    build_html(ur_md, OUT / f"{SLUG}-ur.html", "Urdu transcription", rtl_doc=True)
+    body_md.unlink()
+
+    subprocess.run(["pandoc", "-f", "markdown", str(en_md), "-o", str(OUT / f"{SLUG}-en.docx")], check=True)
+    # Not RTL-hardened: the book is English with Arabic-script quotations, and hardening
+    # would make every paragraph right-to-left.
+
+    if "--no-pdf" not in sys.argv:
+        to_pdf(OUT / f"{SLUG}-en.html", OUT / f"{SLUG}-en.pdf")
+        to_pdf(OUT / f"{SLUG}-ur.html", OUT / f"{SLUG}-ur.pdf")
+    print("done:", *sorted(p.name for p in OUT.iterdir()))
+
+
+if __name__ == "__main__":
+    main()

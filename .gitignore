@@ -7,3 +7,6 @@ league/weeks/*/preview-*.jpg
 league/weeks/*/*.silent.mp4
 league/weeks/*/*.joined.mp4
 league/launch/preview-*.jpg
+
+# kutub translation page renders (large, regenerable from the source PDF)
+translations/*/pages/
