@@ -84,9 +84,11 @@ def page_notes(text: str) -> str:
             body = re.sub(r"^\(Tr\.\)\s*", "", body)
         else:
             labels[key] = fn_label(key)
-        defs.append(f"({labels[key]}) {body}")
+        defs.append((labels[key], body))
+    ref = lambda m: f"^({labels.get(m.group(1), fn_label(m.group(1)))})^"
+    defs = [f"({lab}) " + FN_REF.sub(ref, body) for lab, body in defs]
     text = FN_DEF.sub("", text)
-    text = FN_REF.sub(lambda m: f"^({labels.get(m.group(1), fn_label(m.group(1)))})^", text).rstrip()
+    text = FN_REF.sub(ref, text).rstrip()
     if defs:
         text += "\n\n::: {.footnotes}\n" + "\n\n".join(defs) + "\n:::\n"
     return text

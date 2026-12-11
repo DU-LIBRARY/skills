@@ -23,6 +23,19 @@ Ask only what you cannot see for yourself. Then pick one route:
 | Scanned pages, no text layer (`pdffonts` shows `uni=no` or no fonts) | Render pages to images (`pdftoppm -r 200 -png`) and read them; for whole Arabic books Tarjumah's extract stage already does this |
 | Output must be a Word file or PDF with Arabic/Urdu in it | Finish with the `arabic-rtl-docs` skill |
 
+Urdu books typeset in **InPage** (most Pakistani/Indian Urdu PDFs; `pdfinfo` shows
+Creator: InPage) have no usable text layer, and poppler (`pdftoppm`) draws their fonts
+as empty boxes. Render pages with MuPDF instead (`pymupdf`: `page.get_pixmap(dpi=170,
+clip=...)`), as two overlapping half-page crops so footnotes are legible, and read the
+images.
+
+For a whole Urdu book, the method that worked (see `translations/ahwal-o-asar/` in this
+repo: `STYLE.md`, `TASK-translate.md`, `TASK-verify.md`, `build.py`): lock a style guide
+and glossary first; translators in parallel write one file per page (Urdu transcription
++ English + notes); independent checkers re-read every page against the image and log
+fixes; a final pass fixes the joins between batches; `build.py` assembles an English PDF
+with page-bottom footnotes, Naskh for Arabic and Nastaliq for Persian/Urdu quotations.
+
 Never copy Arabic out of a PDF with plain `pdftotext` and trust it: joined letters
 come out reversed (`في` → `يف`). Use Tarjumah's extractor, the
 `bilingual-facing-pdf` extractor, or read the page image.

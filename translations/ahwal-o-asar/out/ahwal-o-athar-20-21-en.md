@@ -1633,7 +1633,7 @@ A copy of it is also preserved in the Dyal Singh Library. Written in nasta'liq s
 
 (Tr.2) This marker is printed as (1). Its note is footnote (1) printed at the foot of p. 73, in which the author says he has leafed through both the Nadwa copies described above.
 
-(1) (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64. (Tr.) No markers for this note are printed on this page; its markers (1), (2) and (3) stand on p. 76, after the first three passages quoted from Maulana Zaid Abul Hasan Faruqi's book.
+(1) [(Tr.): belongs to the first markers (1), (2) and (3) on p. 76] (1-2-3) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
 :::
 
 
@@ -1664,19 +1664,19 @@ In his work *Shah Muhammad Ismail aur Taqwiyat al-Iman*, Maulana Zaid Abul Hasan
 
 (Tr.3) This marker is printed as (4). Its note is footnote (4) printed at the foot of p. 73 ("The same reference").
 
-(1) (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64. (Tr.) No markers for this note are printed on this page; its markers (1) and (2) stand on p. 76, after the fourth and fifth passages quoted from Maulana Zaid Abul Hasan Faruqi (the second series of markers numbered (1) and (2) on that page).
+(1) [(Tr.): belongs to the second markers (1) and (2) on p. 76] (1-2) The references, in order, are as follows: *Shah Muhammad Ismail aur Taqwiyat al-Iman*, pp. 9–14, 21, 57, 64.
 
-(3) *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc. (Tr.) No marker for this note is printed on this page; its marker (3) stands on p. 77, after the statement that several important sources naming Shah Muhammad Ismail as the author of *Radd al-Ishrak* were before Maulana Zaid.
+(3) [(Tr.): belongs to marker (3) on p. 77] *Nuzhat al-Khawatir*, *Ithaf al-Nubala*, *al-Yani' al-Jani*, etc.
 
-(4) *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH). (Tr.) No marker for this note is printed on this page; its marker (4) stands on p. 77, after the statement that Maulana Zaid reproduced the list of Shah Muhammad Ismail's works on Faridi's authority.
+(4) [(Tr.): belongs to marker (4) on p. 77] *Shah Muhammad Ismail aur Taqwiyat al-Iman*, p. 46 (2nd printing, Delhi, 1404 AH).
 
-(5) *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE). (Tr.) No marker for this note is printed on this page; its marker (5) stands on p. 77, after the quotation from Maulana Faridi ("The base text of this book ... is *Radd al-Ishrak*").
+(5) [(Tr.): belongs to marker (5) on p. 77] *Tazkira-e Shah Muhammad Ismail*, pp. 33–34 (Lucknow, 1977 CE).
 :::
 
 
 [p. 76]
 
-...was derived from *Radd al-Ishrak*. The Maulana has repeated this idea of his again and again. A few extracts may be seen:
+was derived from *Radd al-Ishrak*. The Maulana has repeated this idea of his again and again. A few extracts may be seen:
 
 "Now Maulana Ismail Dihlawi appeared. He was the grandson of Shah Wali Allah and the nephew of Shah Abd al-Aziz, Shah Rafi al-Din and Shah Abd al-Qadir. His inclination turned towards Muhammad b. Abd al-Wahhab Najdi; the Najdi's treatise *Radd al-Ishrak* passed before his eyes, and he wrote *Taqwiyat al-Iman*."(1) [(Tr.): footnote (1-2-3) is printed on p. 74]
 
@@ -1893,7 +1893,7 @@ When was *Taqwiyat al-Iman* written? What is its date of composition? This quest
 
 Most cataloguers and historians since then have relied on this.(2) [(Tr.): footnote (2) is printed on p. 83] But Janab Ghulam Rasul Mihr holds that *Taqwiyat al-Iman* was written after the return from the Hajj journey.(3) [(Tr.): footnote (3) is printed on p. 83] The same information is also recorded on a manuscript copy of *Taqwiyat al-Iman* in the manuscript collection of Nadwat al-Ulama, Lucknow. But it is not easy to verify these reports from reliable sources; we do not know the source of Mihr Sahib or of the Nadwa manuscript. Arshi Sahib and several biographers, however, have relied, for the composition of *Taqwiyat al-Iman*, on a report of Amir Shah Khan [*Arwah-e Thalatha*], which runs as follows. Amir Shah Khan Khurjawi used to say:
 
-"Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it was with me, one copy with Maulana Gangohi, and one copy was also in the library of Maulvi Nasr Allah Khan Khurjawi. After that the Maulana wrote it in Urdu, and after writing it he gathered his close associates, among whom were the Sayyid, Maulvi Abd al-Hayy Sahib, Shah Ishaq Sahib, Maulana Muhammad Yaqub Sahib, Maulvi Farid al-Din Sahib Muradabadi, Momin Khan, and Abd Allah Khan Alawi (teacher of Imam Bakhsh Sahba'i and of Maulana Mamluk Ali Sahib). He presented *Taqwiyat al-Iman* before them and said: 'I have written this book, and I know that in some places harsh words have come into it, and in some places there is also excessive severity; for example, matters that were hidden shirk have been written down as open shirk. For these reasons I fear that its publication will certainly cause an uproar. If I were staying here, I would set out these matters gradually over eight or ten years; but at present my intention is to go for Hajj, and after returning from there...
+"Maulvi Ismail Sahib first wrote *Taqwiyat al-Iman* in Arabic. Accordingly, one copy of it was with me, one copy with Maulana Gangohi, and one copy was also in the library of Maulvi Nasr Allah Khan Khurjawi. After that the Maulana wrote it in Urdu, and after writing it he gathered his close associates, among whom were the Sayyid, Maulvi Abd al-Hayy Sahib, Shah Ishaq Sahib, Maulana Muhammad Yaqub Sahib, Maulvi Farid al-Din Sahib Muradabadi, Momin Khan, and Abd Allah Khan Alawi (teacher of Imam Bakhsh Sahba'i and of Maulana Mamluk Ali Sahib). He presented *Taqwiyat al-Iman* before them and said: 'I have written this book, and I know that in some places harsh words have come into it, and in some places there is also excessive severity; for example, matters that were hidden shirk have been written down as open shirk. For these reasons I fear that its publication will certainly cause an uproar. If I were staying here, I would set out these matters gradually over eight or ten years; but at present my intention is to go for Hajj, and after returning from there
 
 ::: {.footnotes}
 (1) [(Tr.): belongs to marker (1) on p. 87] *Waqa'i'-e Ahmadi*, p. 313, vol. 2 (Nadwa, Lucknow copy, a transcript of the Tonk copy).
@@ -1902,7 +1902,7 @@ Most cataloguers and historians since then have relied on this.(2) [(Tr.): footn
 
 [p. 86]
 
-...my resolve is for jihad. I am therefore unable to do this work, and I see that no one else will take up this burden. So I have written this book. Although it will cause an uproar, I expect that after quarrelling and wrangling [people] will set themselves right. This is my view. If your opinion is for publication, let it be published; otherwise let it be torn up.'
+my resolve is for jihad. I am therefore unable to do this work, and I see that no one else will take up this burden. So I have written this book. Although it will cause an uproar, I expect that after quarrelling and wrangling [people] will set themselves right. This is my view. If your opinion is for publication, let it be published; otherwise let it be torn up.'
 
 "At this one person said that it should certainly be published, but that there should be amendment in such-and-such places. Maulvi Abd al-Hayy Sahib, Shah Ishaq Sahib, Abd Allah Khan Alawi and Momin opposed this and said that no amendment was needed. There was then a discussion among them, and after the discussion it was unanimously settled that no amendment was needed and that it should be published just as it was. Accordingly it was published in that form. After its publication Maulana Shahid went for Hajj, and after returning from Hajj he stayed in Delhi for six months. During that time Maulana Ismail would preach in the streets and lanes, and Maulvi Abd al-Hayy Sahib in the mosques. After six months he left for jihad.
 
@@ -1965,7 +1965,7 @@ This view of Maulana Nomani is also incidentally confirmed by Shah Shahid's own 
 :::
 
 
-[p. 90]
+[p. 90]^(Tr.1)^
 
 یُشرَكَ بِهٖ الخ] ["Indeed Allah does not forgive that partners be associated with Him..." (al-Nisa 4:116)], after giving its translation he writes in the comment (fa'ida):
 
@@ -1981,6 +1981,8 @@ There is no doubt that Shah Muhammad Ismail was the mainstay and right hand of t
 
 ::: {.footnotes}
 (1) [(Tr.): belongs to the second marker (1) on p. 89] *Karwan-e Iman o Azimat*, p. 35 (first edition, Lahore, 1400 AH).
+
+(Tr.1) From this page on, the original's page numbers are out of order (88, 90, 89, 92, 91, 94, 93, 96, 95, 98, 97, 98, 99, with 98 used twice); normal numbering resumes at p. 99. The text nevertheless runs on continuously in the order given here; each page keeps the number printed on it.
 :::
 
 
@@ -2115,9 +2117,9 @@ In these words Badayuni Sahib is saying that Shah Muhammad Ismail was the Sayyid
 
 The Sayyid Sahib probably left Delhi in Jumada al-Akhira or early Rajab 1234 AH (April–May 1819 CE). After fifteen or twenty days he reached Muradabad and, as Maulana Sayyid Abu al-Hasan Ali Nadwi states explicitly, after staying a few days in Muradabad he came to Rampur.(1) [(Tr.): footnote (1) is printed on p. 93] In Badayuni Sahib's words, it was here that Maulana Shah Ismail obtained *Kitab al-Tawhid*, and the Maulana at once translated it under the name *Taqwiyat al-Iman*. In any case, Fazl-e Rasul Badayuni Sahib considered the date of composition of *Taqwiyat al-Iman* to be 1234 AH. But this information is not correct, for several reasons. Moreover, *Taqwiyat al-Iman* is neither a translation nor a summary of *Kitab al-Tawhid*; this is a fact so well known to all that it is pointless to say anything more about it. As for *Taqwiyat al-Iman* having been composed in 1234 AH, this is refuted by the copy of *Taqwiyat al-Iman* written in Ramadan al-Mubarak 1233 AH, and by the indications that show it to be a work from before 1232 AH.
 
-The upshot is that, regarding the date of composition of *Taqwiyat al-Iman*, there are several conjectures and reports, of which...
+The upshot is that, regarding the date of composition of *Taqwiyat al-Iman*, there are several conjectures and reports, by
 
-[p. 95]^(Tr.1)^
+[p. 95]
 means of which attempts have been made to fix its date of composition between 1232 AH and 1235 AH. In reality, however, *Taqwiyat al-Iman* is a work of earlier date: to all appearances it was composed in 1227 AH, or even before that. Since no clear and reliable information exists, it is difficult to fix a definite date earlier than 1227 AH.
 
 Whether *Taqwiyat al-Iman* was written at some point between 1227 AH and 1232–33 AH, or at some time before that, there is no doubt that immediately after its composition the copying and study of it had begun. After the movement of Sayyid Ahmad Shahid (Allah have mercy on him) became known, its fame and the copying of it increased extraordinarily: countless copies were prepared and it was read in house after house. How many times the book was copied is not easy even to estimate; yet if it were said that hundreds of copies of it were prepared, that would be correct without hesitation. This is also borne out by the manuscripts that are still extant and available today. Among them are copies written during the lifetime of Shah Muhammad Ismail (martyred Dhu al-Qa'da 1246 AH), and also copies made after the martyrdom of Shah Shahid.
@@ -2129,8 +2131,6 @@ At the time of writing, the present writer knows of eleven copies written during
 By the order of the dates of copying, this copy ought to have come last of all, but its distinctive character and uniqueness require that it be
 
 ::: {.footnotes}
-(Tr.1) The original's page numbers are out of order at this point (93, 96, 95, 98, 97, 98, 99, with 98 used twice). The text nevertheless runs on continuously in the order given here; each page keeps the number printed on it.
-
 (1) [(Tr.): belongs to marker (1) on p. 97] *Matraq al-Hadid 'ala Sahib al-Tasnif al-Shahid*, by Hafiz Aziz al-Din Muradabadi, pp. 73–74 (1st ed., Delhi, 1351 AH); also *Akmal al-Bayan*, p. 800 (1st ed., Lahore, 1385 AH / 1965 CE).
 
 (2) [(Tr.): belongs to marker (2) on p. 97] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], p. 126 (Lahore, 1988 CE).
@@ -2514,15 +2514,15 @@ After 1947 CE too the publication of *Taqwiyat al-Iman* continued in abundance i
 
 ### The marginal commentaries on *Taqwiyat al-Iman*
 
-Since the contents of *Taqwiyat al-Iman* relate entirely to discussions of beliefs and practices, and works on this subject inevitably contain passages and discussions that some readers' minds do not reach, there remains a need for marginal notes and further explanations to clarify them and to set out the proofs and sources in detail. *Taqwiyat al-Iman* too needed this service. Several scholars wrote marginal notes on it, explained its condensed statements, and showed the baselessness of the objections that, out of misunderstanding or merely [because of opposition to] Shah
+Since the contents of *Taqwiyat al-Iman* relate entirely to discussions of beliefs and practices, and works on this subject inevitably contain passages and discussions that some readers' minds do not reach, there remains a need for marginal notes and further explanations to clarify them and to set out the proofs and sources in detail. *Taqwiyat al-Iman* too needed this service. Several scholars wrote marginal notes on it, explained its condensed statements, and showed the baselessness of the objections that, out of misunderstanding or merely out of opposition to Shah
 
 [p. 115]
 
-... were made against it on account of opposition to Shah Shahid, and some of which are repeated even today.
+Shahid, were made against it, some of which are repeated even today.
 
-**(a)** Among the old glosses, the one mentioned above under the editions of *Taqwiyat al-Iman* printed at the Matba'-e Muhammadi Wahid al-Akhbar Press (1267 AH) and at the Matba'-e Siddiqi, Shahjahanabad, is the most widely accepted and widely circulated gloss. It appears in most of the later printings, and until forty or forty-five years ago it was the regular practice to copy and print it. Later, the practice of reproducing it gradually died out, and a selection from it, or new glosses, began to be printed instead.
+**(a)** Among the old glosses, the one mentioned above under the editions of *Taqwiyat al-Iman* printed at the Matba'-e Muhammadi Wahidat al-Akhbar Press (1267 AH) and at the Matba'-e Siddiqi, Shahjahanabad, is the most widely accepted and widely circulated gloss. It appears in most of the later printings, and until forty or forty-five years ago it was the regular practice to copy and print it. Later, the practice of reproducing it gradually died out, and a selection from it, or new glosses, began to be printed instead.
 
-**(b)** In the Wahid al-Akhbar and Matba'-e Siddiqi printings there are extracts from the gloss of Maulana Sayyid Mahbub Ali Ja'fari. But from these, and from the later editions of this gloss as well (those that have come before me), it has not been possible to learn what the nature of Maulana Ja'fari's gloss was. Was this gloss only as much as has been published by the presses mentioned above, or was it a detailed gloss on the whole book, a summary of which these publishers included in their copies?
+**(b)** In the Wahidat al-Akhbar and Matba'-e Siddiqi printings there are extracts from the gloss of Maulana Sayyid Mahbub Ali Ja'fari. But from these, and from the later editions of this gloss as well (those that have come before me), it has not been possible to learn what the nature of Maulana Ja'fari's gloss was. Was this gloss only as much as has been published by the presses mentioned above, or was it a detailed gloss on the whole book, a summary of which these publishers included in their copies?
 
 Whether this gloss was detailed, or only as extensive as what is within our reach, in either case its importance cannot be overlooked. The reason is that the author of this gloss, Maulana Sayyid Mahbub Ali Ja'fari (born 1201 AH), was one of the distinguished students of the later period of Hazrat Shah Abd al-Qadir, Shah Rafi al-Din and Shah Abd al-Aziz (Allah have mercy on him). By Maulana Ja'fari's own account, he also studied some books together with Maulana Shah Muhammad Ismail as a fellow student. Besides this, for about 30 years he had the good fortune of constant attendance upon, and learning from, the Hazrat Shah Sahibs, especially Hazrat Shah Abd al-Aziz. Maulana Ja'fari was also thoroughly well acquainted with the views and teachings of the scholars of the Wali Allahi family. It is also known that Maulana Ja'fari had travelled to take part in the jihad caravan of Sayyid Ahmad Shahid, but returned because of a disagreement with the Sayyid over the question of leadership (imarat), and after reaching Delhi remained active against the jihad movement. Yet at the same time, towards Shah Shahid, he
 
@@ -2731,7 +2731,7 @@ In English, Mir Shahamat Ali's translation of *Taqwiyat al-Iman* has gained cons
 
 This is a very brief and incomplete account of the translations of *Taqwiyat al-Iman* into various languages. Besides these, translations have been made and printed in a number of other international and regional languages, several of which are in the present writer's possession. An introduction to all of them will, God willing, be included in the book edition of this writing. Even from the brief introduction to the copies and translations mentioned above, the fact is plainly evident that the field of *Taqwiyat al-Iman*'s usefulness was extremely wide, and that the influence of its teachings spread very, very far, and in such a way that no other book in Urdu has been granted so wide a reach.
 
-Hazrat Shah Muhammad Ismail had arranged his momentous work "*Radd al-Ishrak*" in two chapters. The first was on the reality of tawhid, its protection and safeguarding, and the evil of shirk and avoiding it. The second chapter dealt with care in following the Sunna and with shunning and guarding against innovations. The author himself had compiled a comprehensive commentary on the first chapter, with necessary alterations and additions, under the name *Taqwiyat al-Iman*; but the author did not turn his attention to commenting on and translating the second chapter. People were aware of the need for its translation and explanation, yet during Shah Muhammad Ismail's lifetime no one else took up the pen for it, [thinking] that perhaps the author himself would write a commentary on it too, which would be something else altogether. But that occasion did not come: in 1246 AH Shah Muhammad Ismail was martyred and vindicated in the battle of Balakot and went into the presence of the Originator of the heavens and the earth, and this work remained exactly as it was. Then one of Shah Shahid's associates, Maulana ...
+Hazrat Shah Muhammad Ismail had arranged his momentous work "*Radd al-Ishrak*" in two chapters. The first was on the reality of tawhid, its protection and safeguarding, and the evil of shirk and avoiding it. The second chapter dealt with care in following the Sunna and with shunning and guarding against innovations. The author himself had compiled a comprehensive commentary on the first chapter, with necessary alterations and additions, under the name *Taqwiyat al-Iman*; but the author did not turn his attention to commenting on and translating the second chapter. People were aware of the need for its translation and explanation, yet during Shah Muhammad Ismail's lifetime no one else took up the pen for it, [thinking] that perhaps the author himself would write a commentary on it too, which would be something else altogether. But that occasion did not come: in 1246 AH Shah Muhammad Ismail was martyred and vindicated in the battle of Balakot and went into the presence of the Originator of the heavens and the earth, and this work remained exactly as it was. Then one of Shah Shahid's associates, Maulana
 
 ::: {.footnotes}
 (1) [(Tr.): belongs to markers (1)–(4) on p. 126] *Urdu Nasr ke Irtiqa men Ulama ka Hissa* [The Contribution of Scholars to the Development of Urdu Prose], Professor Muhammad Ayyub Qadiri, p. 364 (Lahore, 1988 CE). [Printed as note "(1 to 4)".]
@@ -2742,7 +2742,7 @@ Hazrat Shah Muhammad Ismail had arranged his momentous work "*Radd al-Ishrak*" i
 
 [p. 125]
 
-... Muhammad Sultan Khan Shahabadi wrote a commentary on "the second chapter of *Radd al-Ishrak*", following the same method and arrangement as *Taqwiyat al-Iman*; it is named and known as *Tazkir al-Ikhwan*.
+Muhammad Sultan Khan Shahabadi wrote a commentary on "the second chapter of *Radd al-Ishrak*", following the same method and arrangement as *Taqwiyat al-Iman*; it is named and known as *Tazkir al-Ikhwan*.
 
 Maulana Muhammad Sultan was a native^(1)^ [(Tr.): footnote (1) is printed on p. 123] of Shahabad, Hardoi district, eastern U.P. He belonged to a Pathan family there, as the suffix Khan in his name shows. His year of birth has not been established. Of his education it is known in outline that he acquired the standard sciences from Maulana Abd al-Jabbar Khan (d. Muharram 1252 AH / April 1836 CE), a quite distinguished scholar of Shahjahanpur, and that he had completed his study of the standard sciences by the age of eighteen. Muhammad Khalid Saif Sahib has written that Maulana Muhammad Sultan was a student of Shah Muhammad Ismail;^(2)^ [(Tr.): footnote (2) is printed on p. 123] where he took this information from is not known, and the present writer hesitates to confirm it.
 
@@ -3600,7 +3600,7 @@ See also the opinion and comment of Ayub Qadiri Sahib, a well-known historian an
 I am unacquainted with both these persons, nor have I come across any reference anywhere to the effect that the late Allama Shibli tried to answer this tract. *Tazkira-e Kamilan-e Rampur* is before me: there is no such person in it, whether Sayyid Ahmad or Amir Ahmad, who could be the compiler or author of the *Terah Sadi* tract. I have also looked at *Hayat-e Shibli*, and there too, in the account of Allama Shibli, there is no mention that he attempted to write an answer to the *Terah Sadi* tract. My opinion is that these are all Mirza Hairat's mental inventions. In *Hayat-e Tayyiba* Mirza Hairat has also cited a few other books, for example *Siyar-e Dihli*, *Tazkira-e Mashahir-e Dihli* and *Tawarikh-e Ulama-e Dihli*. In my view these books too have no actual existence."
 
 ::: {.footnotes}
-(1) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 22, vol. 1 [Lahore: n.d., probably 1258 AH[^p12-tr1]]; second edition, p. 45 [Deoband: 2008 CE].
+(1) *Sayyid Ahmad Shahid*, Janab Ghulam Rasul Mehr, p. 22, vol. 1 [Lahore: n.d., probably 1258 AH^(Tr.1)^]; second edition, p. 45 [Deoband: 2008 CE].
 
 (Tr.1) "۱۲۵۸ھ" is clearly printed, but 1258 AH (1842 CE) is impossible for a book by Ghulam Rasul Mehr (1895–1971). It is presumably a misprint for 1358 AH (1939–40 CE); the date is given here as printed.
 

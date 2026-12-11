@@ -747,7 +747,7 @@
 
 ## PDF p. 101
 
-- Printed page number is 95, although the preceding PDF page (100) is printed 96; the text runs on continuously ("جن کے" → "ذریعہ سے"). Kept as printed; the (Tr.) footnote p95-tr1 tells the reader the original's numbering is out of order (verifier).
+- Printed page number is 95, although the preceding PDF page (100) is printed 96; the text runs on continuously ("جن کے" → "ذریعہ سے"). Kept as printed; the single (Tr.) footnote explaining the out-of-order numbering is on PDF 094 (p. 90, [^p90-tr1]), the first out-of-order page.
 - No footnote markers on this page (checked against the image). Footnote (1) (Matraq al-Hadid of Aziz al-Din Muradabadi) belongs to marker (1) on printed p. 97 (PDF 103), where the Rampur copy is said to have been seen and described by Maulvi Aziz al-Din Muradabadi; footnote (2) (*Urdu Nasr ke Irtiqa men Ulama ka Hissa*, by Muhammad Ayyub Qadiri) belongs to marker (2) on p. 97 (Ayyub Qadiri's mention of the Badayun copy). Each footnote now opens with a (Tr.) pointer.
 - "ص:۷۳-۷۴": printed "۷۴-۷۳", i.e. pp. 73–74.
 - "پہلے ۱۲۲۷ھ کی قطعی تاریخ کا تعین مشکل ہے": rendered "difficult to fix a definite date earlier than 1227 AH"; the sense may also be "difficult to fix 1227 AH itself as definite". 
@@ -855,7 +855,7 @@
 - "۱۸۵۷ء میں کلکتہ کی مطبوعہ": printed 1857, although the section concerns 1257 AH / 1841 CE; possibly a misprint for ۱۲۵۷ھ. Transcribed and translated as printed.
 - Heading "مطبع کریم" vs body "مطبع کریمی": both as printed.
 - "۷۴ صفحات": confirmed ۷۴ in a zoomed crop.
-- Heading 3: the press name is printed "وحیدة الاخبار" (with ة; zoomed crop), here and on PDF p. 115; rendered "Wahidat al-Akhbar". Batch 121–140 uses "Wahid al-Akhbar": check what PDF pp. 121ff. actually print before harmonising.
+- Heading 3: the press name is printed "وحیدة الاخبار" (with ة; zoomed crop), here and on PDF p. 115; rendered "Wahidat al-Akhbar". PDF p. 121 also prints وحیدۃ الاخبار; its English is now harmonised to "Wahidat al-Akhbar" (seam check).
 - "مترجم (Our Indian Muslim) "ہمارے ہندوستانی مسلمان"": W. W. Hunter's *The Indian Musalmans*; the author's Latin title kept as printed.
 - Footnote mapping (verified from the images): marker (2) here (Shirani's letter) is served by footnote (2) on PDF p. 112 (*Maktubat-e Mahmud Ahmad Khan Shirani*, p. 252). The footnotes printed here belong to PDF p. 116: (1) works by Zayd Faruqi, Manzur Nomani, Akhlaq Husain Qasmi → "several scholars have mentioned this printing"; (2) Mushfiq Khwaja's *Ja'iza*, p. 123 → the Mushfiq Khwaja quotation on the Matba'-e Muhsini edition.
 
@@ -904,7 +904,7 @@
 - "تعلق وعقائد اعمال" printed so (transposed "و"; sense: عقائد واعمال); translated "beliefs and practices".
 - "مطبوعہ مطبع صدیقی (یہ اس مطبع کے علاوہ ہے ...)": refers back to footnote (2) on PDF p. 113 about the several presses named Matba'-e Siddiqi.
 - Arabic saying "كلام الملوك ملوك الكلام" (a proverb, not Quran/hadith).
-- Page ends mid-sentence ("جو غلط فہمی یا صرف شاہ"); PDF p. 121 continues "شہید کی مخالفت کی وجہ سے، اس پر کیے جاتے تھے"; the bracket "[because of opposition to]" anticipates that continuation so the sentence reads across the break.
+- Page ends mid-sentence ("جو غلط فہمی یا صرف شاہ"); PDF p. 121 continues "شہید کی مخالفت کی وجہ سے، اس پر کیے جاتے تھے"; the English now ends "merely out of opposition to Shah" and PDF 121 continues "Shahid, were made against it", so the sentence reads across the break without repetition (seam check).
 
 ## PDF p. 121
 
