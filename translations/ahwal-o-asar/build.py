@@ -196,7 +196,8 @@ def main() -> None:
             '<p style="margin-top:30mm;font-size:10pt">English translation. Page markers [p. N] give the ' \
             'printed page numbers of the Urdu original.</p></div>'
     body_md = OUT / f".{SLUG}-en-body.md"
-    body_md.write_text(en, encoding="utf-8")
+    preface = (ROOT / "PREFACE.md").read_text(encoding="utf-8") if (ROOT / "PREFACE.md").exists() else ""
+    body_md.write_text(preface + '\n\n<div style="page-break-after: always"></div>\n\n' + en, encoding="utf-8")
     build_html(body_md, OUT / f"{SLUG}-en.html", TITLE, front)
     build_html(ur_md, OUT / f"{SLUG}-ur.html", "Urdu transcription", rtl_doc=True)
     body_md.unlink()
