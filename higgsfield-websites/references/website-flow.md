@@ -42,8 +42,8 @@ whether to publish to the community feed when ready — remember that for Phase
 6). This single intake round carries the two website-specific questions worth
 asking; put both in the ONE batched round and never ask a second round.
 
-1. **Animation — MANDATORY, ALWAYS ask on every `--type website` build.** This
-   question is NEVER skipped — ask it even when the request seems to imply a
+1. **Animation — mandatory, always ask on every `--type website` build.** This
+   question is never skipped — ask it even when the request seems to imply a
    choice ("an animated site", "a plain static page"), even for a "simple" or
    "quick" site, even when you think you already know the answer. The user must
    make this call, not you. Offer exactly two options:
@@ -96,8 +96,8 @@ clean", "Inter", "blue accent") means the brief is not done:
   See `references/reference-boards.md` for what to reach for instead.
 - **Locked type** — pairing from the recipe's tables; serif only with a written
   brand justification.
-- **`Animation mode` — MANDATORY explicit state, set from the intake answer.
-  HARD STOP.** The brief MUST contain a literal line `Animation mode: <value>`
+- **`Animation mode` — mandatory explicit state, set from the intake answer.
+  HARD STOP.** The brief must contain a literal line `Animation mode: <value>`
   (the value the user picked at intake — see "Before Phase 0"; default Animated
   if they skipped) and you may not leave Phase 0 without it. Only two values are
   legal:
@@ -264,7 +264,7 @@ the only verification.
 
 ## Design references — read order
 
-1. **`references/design-recipe.md`** — craft floor (ALWAYS read; short).
+1. **`references/design-recipe.md`** — craft floor (always read; short).
 2. **`references/scroll-scrub.md`** — the **animated website**, which is the
    DEFAULT Tier-1 experience for every website: read it in Phase 0. It owns the
    specialized boards/assets/runtime sequence and bundled Markdown code
@@ -360,7 +360,7 @@ the user explicitly asks to publish, list, or share the site. Never hard-code
 `HF_DESIGN_INSPECTOR=1` into the `build` script and never hand-edit the build
 script to toggle it — the deploy build is CI-owned.
 ### 1. SSR-safe rendering
-Every route renders on the server per request. NEVER touch browser-only globals
+Every route renders on the server per request. Never touch browser-only globals
 (`window`, `document`, `localStorage`, `navigator`) at module top level or during
 render — only inside `useEffect`/event handlers, or guarded with
 `typeof window !== "undefined"`. A top-level `window` reference crashes SSR.

@@ -179,7 +179,7 @@ error with retry. Never render a bare axis frame.
 Apps render INSIDE Higgsfield — they must be indistinguishable from Higgsfield's
 own products.
 
-1. **NEVER customize Quanta styles, and NEVER modify Quanta itself.** No
+1. **Never customize Quanta styles, and never modify Quanta itself.** No
    className overrides that change a component's look, no color/size/font
    overrides on quanta components, no re-theming, and never edit the vendored
    `@higgsfield/quanta` package. Compose, don't restyle. If a Quanta component
@@ -472,7 +472,7 @@ default is `sm`, which reads too small on app surfaces, so pass `md` explicitly
 - Main/generate action: `variant="marketingPrimary" size="md"` — the accent CTA
 every Higgsfield product uses for the generate/main action (like the composer's
 GENERATE button).
-- Generate buttons ALWAYS show the credit cost INSIDE the button, formatted
+- Generate buttons always show the credit cost INSIDE the button, formatted
 `{label} {sparkles icon} {credits}` — the sparkle is the branded asset
 (`import Sparkles from "@/assets/icon-sparkles-soft.svg?react"`, 14px) and
 the credits number inherits the label's font (no smaller/other typography) —

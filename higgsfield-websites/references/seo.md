@@ -2,7 +2,7 @@
 
 ## Meta tags & OG
 
-The `__root.tsx` template ships with placeholder meta (`<App Title>`, generic description). This skill ensures those placeholders NEVER reach production. Every deploy must have real, keyword-targeted meta tags.
+The `__root.tsx` template ships with placeholder meta (`<App Title>`, generic description). This skill ensures those placeholders never reach production. Every deploy must have real, keyword-targeted meta tags.
 
 ### Global Meta in `__root.tsx`
 

@@ -98,7 +98,7 @@ Check each item; fix every hit before deploying.
 9f. **Animation mode gate (machine-verifiable — HARD, every website).** This is
    the completion gate for the animated-website default; a site that passes every
    other check but this one is NOT done. Steps:
-   1. `grep -n "^Animation mode:" app/design-brief.md` — there MUST be exactly
+   1. `grep -n "^Animation mode:" app/design-brief.md` — there must be exactly
       one such line. Zero matches → FAIL (the brief never declared the state).
    2. If the value is **`animated-website`**, ALL of these must hold, or FAIL:
       - the scroll-scrub component exists —
@@ -113,7 +113,7 @@ Check each item; fix every hit before deploying.
       A website on this path with no scroll-scrub component or no scene MP4s is
       the failure mode this gate exists to catch — do NOT deploy it; go build the
       camera journey.
-   3. If the value is **`non-animated`**, the line MUST record the user's choice
+   3. If the value is **`non-animated`**, the line must record the user's choice
       (an intake pick or a verbatim request). No scroll-scrub artifacts are
       required; instead confirm the site clears the `wow-maker.md` craft floor and
       any chosen `wow-catalog.md` technique is actually built (9d). A

@@ -86,7 +86,7 @@ Consumers and their obligations:
 | Consumer | Obligation |
 |---|---|
 | Static asset generation (sprites, tiles, backgrounds, UI) | formula verbatim in every prompt (assembly in section 4) |
-| Character animation (sprite-sheet generation from a base sprite) | formula verbatim in sheet prompts; the animation view parameter MUST match the formula's perspective word (`side-view` → sidescroller view, `top-down` → top-down view) |
+| Character animation (sprite-sheet generation from a base sprite) | formula verbatim in sheet prompts; the animation view parameter must match the formula's perspective word (`side-view` → sidescroller view, `top-down` → top-down view) |
 | Environment textures | formula verbatim + seamless suffix (section 4) |
 | 3D (image-to-3D, e.g. Meshy/Tripo) | formula verbatim in concept/reference image prompts; formula (or token if limited) in `texture_prompt`; style fixes via retexture, not mesh regeneration (section 8) |
 | Level/map presentation sheets | formula or token in the sheet prompt so map icons match the asset kit |

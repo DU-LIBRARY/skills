@@ -141,7 +141,7 @@ Quality limits to state honestly: skinning quality depends on donor/target
 proportion similarity; humanoid T-pose targets only; thin dangling parts
 (capes, skirts) inherit approximate weights.
 
-## Step 5 — Meshy clip merge + root-scale check (MANDATORY for Meshy)
+## Step 5 — Meshy clip merge + root-scale check (mandatory for Meshy)
 
 Meshy returns one GLB per animation. Two merge options:
 
@@ -229,5 +229,5 @@ white canvas screenshot.
 - `scripts/proc_weights.py` — distance-based skin weights (ARMATURE_AUTO is broken headless).
 - `scripts/proc_anim_dragon.py` — sine-based idle/fly clips baked to keyframes.
 - `meshy-api.md` — verified Meshy API pipeline: image→3D→rig→animations, endpoints, action_id catalog, stuck-refine recovery, costs.
-- `meshy-input-rules.md` — MANDATORY pre-submit rules: input-image validation (character sheets MUST be cropped to one figure or split into multi-image views; pose_mode), low-poly paths (`model_type: lowpoly` vs `target_polycount`), polycount budgets per asset class, payload templates. Read BEFORE building any Meshy request.
+- `meshy-input-rules.md` — mandatory pre-submit rules: input-image validation (character sheets must be cropped to one figure or split into multi-image views; pose_mode), low-poly paths (`model_type: lowpoly` vs `target_polycount`), polycount budgets per asset class, payload templates. Read BEFORE building any Meshy request.
 - `procedural-animation.md` — non-humanoid branch: skeleton/weights/clip recipes per creature type, vision-QC loop, phase-sampling pitfall.

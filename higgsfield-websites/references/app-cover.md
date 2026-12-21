@@ -8,7 +8,7 @@ model, feature or app announcement.
 
 ## The one rule that makes or breaks this skill
 
-**The image model NEVER renders text. Not the title, not the wordmark, not
+**The image model never renders text. Not the title, not the wordmark, not
 labels, not UI. It renders ONLY the scene.** Every glyph on the cover is drawn
 by `compose_cover.py` from the bundled Inter font — that is why the type is
 identical and crisp on every cover, like the official ones. If a generated
@@ -21,7 +21,7 @@ Division of labor:
   Nothing else. (`higgsfield generate create`.)
 - **`image_background_remover`** → subject cutout for the capsule break-out.
 - **`compose_cover.py`** → capsule, frame, dots, wordmark, TITLE, CTA pill,
-  scrim, break-out compositing. All geometry and typography. Text is ALWAYS the
+  scrim, break-out compositing. All geometry and typography. Text is always the
   topmost layer.
 
 **Outputs** (one compose run makes all three, same pixels/scene in each):
@@ -48,7 +48,7 @@ Division of labor:
    is wordmark → title → CTA, three rows, nothing else. Tight, aligned, flat
    white. It reads as ONE unit, not scattered captions.
 3. **Text is the LAST layer — always.** The full lockup renders on top of
-   everything; the subject NEVER covers a letter. Type may sit over the
+   everything; the subject never covers a letter. Type may sit over the
    subject's body/props — keep it OFF the face: position with `--block-x/y` so
    the title crosses shoulders, arms or background, not eyes/mouth.
 4. **The capsule variant**: solid frame color from the approved palette,
@@ -172,7 +172,7 @@ BREAKS OUT of the stadium capsule onto the frame color instead of being
 amputated by the window edge (the official pop-out look). The window shrink is
 ADAPTIVE — it only kicks in when the subject actually reaches the window's
 top/side edges; a subject sitting fully inside keeps the full scene, no fat
-frame ring. The cutout MUST come from the same job as `--art` or it silently
+frame ring. The cutout must come from the same job as `--art` or it silently
 misaligns.
 
 ### 5. Compose

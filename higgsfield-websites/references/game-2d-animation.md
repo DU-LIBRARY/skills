@@ -56,7 +56,7 @@ the project requires explicit control over extracted frames.
 
 Hard rules (each one is a known failure when violated):
 
-- **The subject is NEVER cropped.** Full body in frame at every stage, with
+- **The subject is never cropped.** Full body in frame at every stage, with
   visible empty margin above the head and below the feet. A key pose, a video
   frame, or a sheet cell that clips the subject is a rejected asset —
   regenerate, do not "fix in post".
@@ -100,7 +100,7 @@ action.
 
 **How:** `higgsfield generate create` with model `flux_2`, the source image as media
 reference, the STYLE FORMULA verbatim in the prompt, plus the pose
-instruction. The prompt MUST demand:
+instruction. The prompt must demand:
 
 - *full body / full object in frame* — head to feet visible;
 - *empty margin above and below the subject* — the motion needs headroom and

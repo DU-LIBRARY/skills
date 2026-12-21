@@ -33,7 +33,7 @@ Before any other command:
 
 ## UX Rules
 
-1. Be concise. No raw IDs in chat. Just say "Soul ready" with a name reference.
+1. No raw IDs in chat. Just say "Soul ready" with a name reference.
 2. Detect language and respond in it. CLI flags stay English.
 3. Ask for the smallest set of inputs: name + photos. Pick a sensible model variant.
 4. Polling is silent — training takes minutes. Don't repeat status updates.

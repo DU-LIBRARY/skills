@@ -145,7 +145,7 @@ Rules:
 
 Apps may run inside a cross-origin authenticated iframe. Native download
 navigation may not preserve that embedded authentication context and can return
-`401 Unauthorized`. For a protected app-local `/api/...` file, NEVER use:
+`401 Unauthorized`. For a protected app-local `/api/...` file, never use:
 
 - `<a href="/api/..." download>`
 - `window.location`

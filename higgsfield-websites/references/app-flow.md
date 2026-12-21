@@ -17,7 +17,7 @@ there.
 ## What you have to build with
 
 - **Quanta** (`@higgsfield/quanta`) — Higgsfield's design system, vendored in
-  the template. MANDATORY: use its components before writing custom chrome.
+  the template. Mandatory: use its components before writing custom chrome.
   `references/quanta-design.md` is the working guide (tokens, components,
   UX-craft rules, the Higgsfield integration rules); the canonical API
   reference is `app/packages/quanta/ai/AGENTS.md` — RELY ON IT for props/APIs;
@@ -120,7 +120,7 @@ have read the guides + the chosen code layout, you have enough — start writing
    for the composition; list the screens/states (including first-run/empty
    state) and the app's own product state for D1.
 4. **Build with Quanta** — adapt the chosen code layout using
-   Quanta components per `references/quanta-design.md`. NEVER customize or
+   Quanta components per `references/quanta-design.md`. Never customize or
    modify Quanta; when a component doesn't exist or doesn't fit as-is, build a
    small custom component from Quanta primitives in `app/src/components/`
    (`quanta-design.md` rule 5). Real copy in every state (empty, busy, error)
@@ -133,7 +133,7 @@ have read the guides + the chosen code layout, you have enough — start writing
    public site immediately). Report the live URL (from
    `higgsfield website status`) in product terms, no repo/commit/deploy jargon
    (see the SKILL.md "Talking to the user" rule).
-7. **Cover + metadata — ALWAYS, as part of building (not just at publish).**
+7. **Cover + metadata — always, as part of building (not just at publish).**
    Every app ships with a launch cover and filled feed-card metadata. Generate
    them per `references/app-cover.md`: the branded 3:2 cover + stadium-capsule
    OG image, then fill `app/src/app-meta.json` — `og_title`, `og_description`,
@@ -207,7 +207,7 @@ public site immediately; never hard-code `HF_DESIGN_INSPECTOR=1` into the
 `build` script or hand-edit the build scripts to toggle the inspector.
 
 ### 1. SSR-safe rendering
-Every route renders on the server per request. NEVER touch browser-only
+Every route renders on the server per request. Never touch browser-only
 globals (`window`, `document`, `localStorage`, `navigator`) at module top
 level or during render — only inside `useEffect`/event handlers, or guarded
 with `typeof window !== "undefined"`. A top-level `window` reference crashes
@@ -219,14 +219,14 @@ module (the `.server.ts` suffix keeps it out of the client bundle). Secrets
 and bindings are read **server-side, per request** — never shipped to the
 browser.
 
-### 3. Higgsfield (fnf) calls are BACKEND-ONLY — and auth is MANDATORY
+### 3. Higgsfield (fnf) calls are BACKEND-ONLY — and auth is mandatory
 
 Call Higgsfield internal services exclusively from server code at
 `https://fnf.internal/*` (the platform attaches the user's identity on server
-egress, so tokens never live in app code). NEVER call `https://fnf.internal/*`
+egress, so tokens never live in app code). Never call `https://fnf.internal/*`
 from client components.
 
-Every app is an authenticated surface. Before shipping you MUST implement the
+Every app is an authenticated surface. Before shipping you must implement the
 Higgsfield auth contract exactly as written in `references/auth.md`: the
 `GET /api/user` server proxy (returns the upstream status and JSON unchanged),
 a signed-out state that links to `/__auth/login?return=<path>`,
@@ -274,7 +274,7 @@ typed `confirmation_rejected` error — render it as a cancelled state. See
 
 ### 3a. An app is end-to-end — real backend + real DB, never a mock
 
-An app MUST ship as a real, end-to-end product — NOT a front-end mock,
+An app must ship as a real, end-to-end product — NOT a front-end mock,
 prototype, or "demo" that fakes the backend. All three are required:
 
 - **A real backend.** Every data operation runs through a TanStack **server
@@ -388,7 +388,7 @@ longer deploys — it lists what's already live); (f) only then run
    with `higgsfield upload create`. One generation fills both this and
    `og_image_url` — there is never a reason to have one without the other.
 5. `favicon_url` — the card's logo/icon (generate one if none exists yet).
-6. `og_video_url` — the **cover video**, OPTIONAL and permission-gated: ALWAYS
+6. `og_video_url` — the **cover video**, OPTIONAL and permission-gated: always
    SUGGEST it (offer it every time — "want a short cover video for the feed
    card? it plays on hover"), but ASK PERMISSION FIRST — generating a video
    costs credits; never generate it unprompted. If they say yes, follow

@@ -60,9 +60,9 @@ question, up front):
   higgsfield website create --type game --category arcade
   ```
 
-**Generation is ALWAYS an app.** Any product that generates images, video,
+**Generation is always an app.** Any product that generates images, video,
 audio, or other AI media runs on Higgsfield — build it as `--type app` (Sign
-in with Higgsfield, generation on the user's Higgsfield credits). NEVER offer
+in with Higgsfield, generation on the user's Higgsfield credits). Never offer
 the user an option to "bring your own image/video API" or plug in their own
 generation key for a website — that path does not exist. `--type website` is
 ONLY for sites with no generation and no tie to Higgsfield or any other
@@ -120,7 +120,7 @@ are rejected — if that happens, try a close variant.
    type, including its own references, hard rules, editing map, and
    deploy/publish gates:
 
-For every `--type website` build the intake ALWAYS asks the user to choose
+For every `--type website` build the intake always asks the user to choose
 between an **Animated (recommended)** website — a scroll-driven journey through
 a generated film (`references/scroll-scrub.md`) — and a **Non-animated** one.
 This question is mandatory: never skip it, even when the request seems to imply
@@ -153,7 +153,7 @@ All three flows share the same platform mechanics (SSR Worker,
 deploy <website_id>`, the cover + metadata requirement below, and the publish
 gate) — each flow restates what it needs, so you never have to read another.
 
-## Cover + metadata — ALWAYS part of building, never publish-only
+## Cover + metadata — always part of building, never publish-only
 
 Every build — website or app, no matter how small — ships with the branded
 launch cover and filled feed-card metadata, generated per
@@ -175,7 +175,7 @@ deferred to `higgsfield website publish`. Hard rules:
 
 ## UX rules
 
-1. Be concise. No raw website IDs, tokens, or JSON dumps in chat. After a
+1. No raw website IDs, tokens, or JSON dumps in chat. After a
    deploy, return the live URL (from `higgsfield website status`) and a
    one-line summary.
 2. Never echo the scoped git token back to the user, and never commit it.

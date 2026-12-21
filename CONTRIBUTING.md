@@ -81,7 +81,7 @@ allowed-tools: Bash
 ## Prerequisites
 
 ## UX Rules
-1. Be concise. ...
+1. <What the final reply contains, e.g. "Print only the result URL">
 2. ...
 
 ## Workflow

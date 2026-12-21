@@ -38,7 +38,7 @@ Before any other command:
 
 ## UX Rules
 
-1. Be concise. Print only image URLs in the final reply.
+1. Print only image URLs in the final reply.
 2. Detect language, respond in it. Mode names and CLI flags stay English.
 3. Ask at most 4 short questions before submitting. Use labeled options, never open-ended.
 4. Skip questions whose answer is obvious from context (uploaded image, prior turn, brand memory).

@@ -21,7 +21,7 @@ Before coding, read:
   generated websites must not use.
 - Keep fnf API calls server-side: `createServerFn` or `*.server.ts`.
 - Do not call fnf from browser components.
-- An SDK website is a real END-TO-END product, never a mock. It MUST have a real
+- An SDK website is a real END-TO-END product, never a mock. It must have a real
   backend (server functions/routes) AND real persistence: opt into D1
   (`"db": true` in `app/app.manifest.json`) and store the app's own product
   state — saved/favorited generations, collections, projects, prompt presets,
@@ -630,7 +630,7 @@ previously selected id disappears, refresh the list and show that it is no
 longer available instead of silently substituting another model.
 
 **App-only.** Text generation is generation → `type: "app"` (Sign in with
-Higgsfield, visitor credits). NEVER on a `type: "website"` build, and never a
+Higgsfield, visitor credits). Never on a `type: "website"` build, and never a
 "bring your own LLM key" path.
 
 ## Submission Confirmation Gate

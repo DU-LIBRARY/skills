@@ -152,7 +152,7 @@ Note: `rigged.glb` may carry a service clip named like
 `Armature|clip0|baselayer` (bind pose) — drop it from the merged file before
 delivery.
 
-**MANDATORY post-merge check — root-bone scale bug (verified):** library
+**Mandatory post-merge check — root-bone scale bug (verified):** library
 animations can bake a scale factor into the root bone's scale channel.
 Observed: `Hips` scale **1.176** baked into `idle` while walk/run were 1.0 —
 the character visibly grew 18% when idle played. Fix (automated in the merge

@@ -14,7 +14,7 @@ Two hard rules, no exceptions:
    custom layout is fine only when the user asks for something none covers.
 2. **Read the code, then build.** After `higgsfield website repo-access` + clone, read
    `app/src/layouts/AGENTS.md` (the layout catalog — anatomy + rules for each)
-   AND `app/src/components/AGENTS.md` (the MANDATORY component contract, with
+   AND `app/src/components/AGENTS.md` (the mandatory component contract, with
    copy-paste wiring), then open the layout/component files you'll use. They are
    the source of truth for structure; build from them, not from memory.
 
@@ -77,7 +77,7 @@ Anything these don't cover, build your own component from Quanta primitives
   scroll container and pin the Generate CTA with `RailFooter`.
 - **Simple app → the right side always shows an example output.** For a
   single-tool ("simple") app — the App detail hero especially — the large right
-  panel is NEVER an empty frame in the default state: seed it with a
+  panel is never an empty frame in the default state: seed it with a
   representative example of the generation output (a real generated sample, or
   the first result once produced) so the user sees what the tool makes before
   they run it.
@@ -115,7 +115,7 @@ Anything these don't cover, build your own component from Quanta primitives
   generation submit + poll, and the app's own product state in D1
   (saved/favorited, collections, presets, history). The signed-out state, auth
   guards, `/api/user`, cost preview, submit/poll routes, and D1 persistence are
-  MANDATORY — see the checklist in `references/fnf-sdk.md`.
+  mandatory — see the checklist in `references/fnf-sdk.md`.
 
 ## Cross-template acceptance outcomes (after clone)
 
